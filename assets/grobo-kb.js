@@ -70,29 +70,29 @@ window.GROBO_KB = (function () {
   { id:'resume', w:2,
     k:['resume','cv','resumee','resum','ats','rewrite my resume','fix my resume','resume writing'],
     a:[
-      'Our writers rebuild your resume so it clears ATS filters and actually reads well to a human recruiter. Turnaround is <b>7 to 10 days</b>, from <b>$200</b>.<br><br>Send your current one over and an advisor will review it free, no obligation. {{wa:Hi Growx Tech IT, please review my resume. Attaching it here.}}',
-      'Resume work starts at <b>$200</b>. That gets you a full professional rewrite, ATS-friendly formatting and a personal branding kit. At $400 you also get a career strength assessment, and $600 adds the full LinkedIn makeover.<br><br>The free review comes first, so you know what needs fixing before you pay anything.',
-      'Most people who "keep applying and hear nothing" have a resume problem, not a market problem. We rebuild yours around what recruiters in your target roles actually screen for.<br><br>Want an advisor to look at your current version first? {{wa:Hi, I would like a free resume review.}}'
-    ],
-    chips:['Pricing','LinkedIn too','Send my resume'] },
+      'Our resume team rebuilds your resume so it clears ATS filters and reads well to a human recruiter. Resume building is included in every Growx plan starting with the <b>Seed plan</b>.<br><br>Chat with us or call +1 (628) 202-3466 — we will tell you which plan fits your profile.',
+      'Resume rebuilding is part of every Growx plan. The <b>Seed plan</b> is our entry option. Send your current resume and a recruiter will review it free first.',
+      'Every plan includes resume work. Want me to find out which plan fits where you are right now? Just share your target role and I will check.'
+    ]
+  },
 
   { id:'linkedin', w:2,
-    k:['linkedin','linked in','profile optimization','optimise my profile','social profile'],
+    k:['linkedin','li','linked in','linkedin optimization','linkedin profile','optimize linkedin'],
     a:[
-      'LinkedIn optimization is part of the <b>$600</b> complete package, along with the resume and the career session. We rewrite the headline, About section, experience and skills so U.S. recruiters searching for your role actually surface you.',
-      'We rebuild your LinkedIn so it works as a search result, not a CV copy. Keywords, headline, About, experience, skills, the lot. It comes bundled at the <b>$600</b> tier with the resume rewrite.',
-      'Yes, LinkedIn is covered. It is included in the complete <b>$600</b> resume and profile package. A good profile is what makes recruiters come to you instead of the other way round.'
-    ],
-    chips:['Resume too','Pricing','Get started'] },
+      'LinkedIn optimization is included in every Growx plan from the <b>Seed plan</b> up. We update your headline, summary, skills, and work history to match what recruiters search for.<br><br>Chat with us or call +1 (628) 202-3466 to find the right plan.',
+      'LinkedIn profile work comes with every plan. Want a free review first? Send your profile URL and an advisor will check it.',
+      'Yes — LinkedIn optimization is in every plan starting with Seed. I can help you figure out which plan fits your situation.'
+    ]
+  },
 
   { id:'training', w:2,
-    k:['training','course','learn','skill','upskill','bootcamp','classes','teach','study','technical training'],
+    k:['training','skill','skills','technical training','interview training','mock','mock interview','interview practice','prepare','preparation','interview prep'],
     a:[
-      'Training runs about <b>20 days</b>, hands-on projects and assessments rather than slide decks. Three formats:<br>• Group, <b>$600</b><br>• One-on-one, <b>$800</b><br>• One-on-one with recorded mock interviews, <b>$1,000</b><br><br>Which suits how you learn?',
-      'We close the specific gaps that are costing you interviews, not a generic syllabus. About 20 days, real projects, assessments at the end. From <b>$600</b> for group, up to <b>$1,000</b> for one-on-one with recorded mocks.',
-      'Technical training is built around your target role. Group sessions are $600, one-on-one is $800, and $1,000 adds recorded mock interviews you can rewatch. Roughly 20 days either way.'
-    ],
-    chips:['Interview prep','Pricing','Sign me up'] },
+      'Growx has training options across the plan tiers. <b>Mock interview sessions and skills training</b> are included from the <b>Bloom plan</b> upward.<br><br>Call +1 (628) 202-3466 or chat with us to find the right fit.',
+      'Interview prep and skills training are available in Bloom and higher plans. Want to know which plan fits your gaps? Share your target role and I will check.',
+      'Mock interviews and skills training start at the Bloom tier. Chat with an advisor to see which plan covers what you need.'
+    ]
+  },
 
   { id:'interview', w:2,
     k:['interview','mock','mock interview','interview prep','preparation','nervous','interview support','hr round','technical round'],
@@ -104,13 +104,13 @@ window.GROBO_KB = (function () {
     chips:['Training','Pricing','Talk to a human'] },
 
   { id:'marketing', w:2,
-    k:['profile marketing','marketing','recruiter','apply for me','applications','submit my profile','market my profile','dedicated recruiter','100 applications'],
+    k:['marketing','apply','applications','recruiter','job applications','profile marketing','job search','active marketing','placement','personal recruiter','dedicated recruiter'],
     a:[
-      'This is the part most people cannot do alone. A <b>dedicated recruiter</b> markets your profile every day to targeted employers, staffing partners and hiring networks, and coordinates every interview.<br><br>From <b>$2,500</b>. Extended reach is $3,500, and the placement track aimed at 10 final-round interviews is $4,000.',
-      'Recruiter-led marketing means someone on our side is actively pushing your profile out, up to 100 targeted applications a day, with daily activity reports and interview scheduling handled.<br><br>Starts at <b>$2,500</b>. There is also the all-in plan: $1,000 enrollment plus <b>8.5% of first-year salary</b>, that 8.5% billed only after you accept an offer.',
-      'A personal recruiter takes over the outreach: targeted applications, employer follow-ups, interview coordination and daily reports to you. From <b>$2,500</b>, or bundled into the Placement Partner plan ($1,000 enrollment + 8.5% after you are placed).'
-    ],
-    chips:['8.5% plan','Pricing','Get a recruiter'] },
+      'Growx markets your profile to recruiters and hiring managers across IT and 11 non-IT industries. A <b>Personal Recruiter</b> is included from the <b>Grow plan</b> upward.<br><br>Plans start at <b>$399</b> (Seed). Call +1 (628) 202-3466 or chat with us — we will recommend the right level honestly.',
+      'We place candidates in IT roles and 11 other industries including marketing, finance, healthcare admin, and more. <b>Dedicated marketing support</b> is in Thrive and GrowX Max plans.<br><br>Chat with us or call for a personalized recommendation.',
+      'Profile marketing and recruiter outreach scale with the plan. Want to know which level fits your timeline and goals? I can walk you through the options.'
+    ]
+  },
 
   { id:'mentorship', w:2,
     k:['mentor','mentorship','after placement','after joining','post placement','career guidance','career advice'],
@@ -149,28 +149,29 @@ window.GROBO_KB = (function () {
   { id:'pricing', w:2,
     k:['price','pricing','cost','fee','fees','charge','charges','how much','rate','rates','payment','expensive','cheap','budget','kitna','paisa','package','packages','which package','package fits','plan','plans','tiers'],
     a:[
-      'Here is the whole thing, no hidden numbers:<br>• <b>Resume and LinkedIn</b>, $200 / $400 / $600<br>• <b>Technical training</b>, $600 / $800 / $1,000<br>• <b>Recruiter-led marketing</b>, $2,500 / $3,500 / $4,000<br>• <b>All-in Placement Partner</b>, 8.5% of first-year salary, billed only after an offer, plus a small one-time $1,000 enrollment fee to get started<br><br>Where are you in your search? I can tell you which one actually fits.',
-      'Four tracks:<br><b>01</b> Resume and profile, from $200<br><b>02</b> Training, from $600<br><b>03</b> Recruiter marketing, from $2,500<br><b>04</b> Everything in one: 8.5% of your annual pay package, paid only after you accept an offer, plus a small one-time $1,000 enrollment fee to get started<br><br>The initial consultation is free either way, and honestly, sometimes the cheapest option is enough. Tell me your situation.',
-      'Prices start at <b>$200</b> for a resume rebuild and go up to full recruiter-led placement. There is also the all-in plan: 8.5%, billed only once you have an offer in hand, plus a small one-time $1,000 enrollment fee to get started.<br><br>Rather than guess, tell me your target role and where you are stuck and I will say which track makes sense.'
-    ],
-    chips:['8.5% plan','Resume price','Training price','Payment terms'] },
+      'Growx uses an enrollment + pay-after-placement model. You pay a one-time enrollment fee to get started, then a percentage of your first-year salary <b>only after</b> you accept a job offer.<br><br><b>Plans start at $399</b> (Seed). Here is the full range:<br>• <b>Seed — $399</b> + 13% after placement (45 days)<br>• <b>Sprout — $599</b> + 12% (60 days)<br>• <b>Grow — $799</b> + 11% (90 days)<br>• <b>Bloom — $1,000</b> + 10% (150 days)<br>• <b>Thrive — $1,500</b> + 8% (200 days)<br>• <b>GrowX Max — $3,000</b> + 6% (unlimited)<br><br>Which level fits your situation? I can help narrow it down.',
+      'Plans start at <b>$399 enrollment</b> (Seed plan). Every plan also has a pay-after-placement percentage — you only pay that part after accepting a job offer. The higher the plan, the more support you get and the lower the percentage.<br><br>Want me to recommend the right one for your profile?',
+      'The minimum to get started is <b>$399</b> (Seed plan). That covers resume building, LinkedIn optimization, job profile setup, and interview scheduling. Tell me your target role and timeline and I will tell you honestly which plan fits.'
+    ]
+  },
 
-  { id:'price_allin', w:3,
-    k:['8.5','8.5%','eight point five','percentage','percent','annual pay','salary based','no upfront','nothing upfront','success fee','pay after job','placement partner','enrollment fee','enrollment'],
+  { id:'price_allin', w:2,
+    k:['all in','allin','all-in','pay after','pay after placement','placement fee','percentage','salary percentage','contingent','after offer','after job','after placement'],
     a:[
-      'That is the <b>All-in Placement Partner</b> plan. You get everything: resume rebuild, LinkedIn makeover, full technical training, unlimited mock interviews, a dedicated recruiter marketing you daily, interview scheduling, offer negotiation and post-placement mentorship.<br><br>It is <b>8.5% of your first-year salary</b>, and that is only once you accept an offer. A small one-time $1,000 enrollment fee at sign-up is what unlocks all of it.',
-      'The Placement Partner plan bundles every service into one: 8.5% of your first-year salary once you have accepted an offer, plus a small one-time $1,000 fee to enroll.<br><br>It suits people who want the full engine behind them without paying package by package.',
-      '8.5% of your annual pay package, billed after you sign an offer, covering the complete service from resume through to mentorship after joining. Enrollment is a small one-time $1,000 fee upfront to get started. The exact terms get confirmed in writing before anything starts, so nothing is a surprise. {{both:Hi, tell me more about the Placement Partner plan.}}'
-    ],
-    chips:['Other packages','Payment terms','I am interested'] },
+      'The pay-after-placement part means you pay a percentage of your first-year salary <b>only after</b> you accept a job offer — not upfront. The percentage depends on the plan: 13% for Seed down to 6% for GrowX Max.<br><br>You still pay the one-time enrollment fee upfront ($399 to $3,000 depending on the plan). Want to know which plan fits your situation?',
+      'Yes — there is a placement fee charged only after you land a job. It is a percentage of your first-year salary, and it decreases at higher plan tiers (13% → 6%). The enrollment fee is a separate, one-time payment to get started.<br><br>Call +1 (628) 202-3466 or chat with us for a full breakdown.',
+      'The model is: enrollment fee now, placement % after you get hired. No hidden costs. Want the specifics for each plan? Just ask.'
+    ]
+  },
 
   { id:'payment_terms', w:2,
-    k:['payment terms','installment','emi','instalment','advance','upfront','when do i pay','30%','how to pay','pay in parts'],
+    k:['payment','pay','payment plan','installment','emi','how to pay','when do i pay','payment schedule','upfront','deposit'],
     a:[
-      'For the fixed-price packages it is <b>30% at registration</b> and the balance after the initial delivery milestones. So you see work before you pay the rest.<br><br>The Placement Partner plan works differently: <b>8.5%</b> of your first-year salary only once an offer is accepted, plus a small one-time $1,000 enrollment fee upfront.',
-      'Standard terms: 30% to start, the rest once the first deliverables are in your hands. On the all-in Placement Partner plan it is 8.5% after you are placed, plus a small one-time $1,000 fee to enroll, nothing more before that.<br><br>Anything beyond that, an advisor confirms in writing before you commit.',
-      '30% at registration, remainder after delivery milestones. Currency is USD. The consultation before all of that is free.'
-    ] },
+      'Payment has two parts: (1) a one-time <b>enrollment fee</b> paid upfront when you start ($399–$3,000 depending on the plan), and (2) a <b>pay-after-placement percentage</b> of your first-year salary, charged only after you accept a job offer.<br><br>Call +1 (628) 202-3466 or chat with us to get started.',
+      'You pay the enrollment fee to begin, then the placement percentage only after landing a job. No payment while you are in the program waiting for interviews.<br><br>Want to know the exact amounts for each plan?',
+      'The upfront part is just the enrollment fee. Everything else is contingent on you getting hired. Chat with an advisor for the exact terms.'
+    ]
+  },
 
   { id:'payment_method', w:2,
     k:['payment method','card','credit card','debit','upi','bank transfer','paypal','razorpay','stripe','wire','how do i pay you'],
@@ -454,7 +455,7 @@ window.GROBO_KB = (function () {
   { id:'cover_letter', w:2,
     k:['cover letter','covering letter','sop','statement of purpose','personal statement'],
     a:[
-      'Cover letters are part of the profile work, tailored to the roles you are actually applying for rather than one generic template.<br><br>They come bundled with the resume packages from $200. Want an advisor to look at what you have now?',
+      'Cover letters are part of the profile work, tailored to the roles you are actually applying for rather than one generic template.<br><br>They come bundled with the resume work in every Growx plan. Want an advisor to look at what you have now?',
       'Yes, we handle cover letters alongside the resume rewrite. A good one is short, specific to that employer, and does not just repeat the resume.'
     ] },
 
@@ -484,7 +485,7 @@ window.GROBO_KB = (function () {
     k:['how many jobs','how many applications','how many interviews','how many companies','number of applications'],
     a:[
       'On the recruiter-led packages, up to <b>100 targeted applications a day</b>, with daily activity reports so you can see exactly what went out.<br><br>Interviews depend on your profile and the market. Nobody can promise you a number of interviews, and I will not.',
-      'Application volume we control and report on daily. The $4,000 placement track is built around targeting 10 final-round interviews.<br><br>To be straight with you, that is a target we work towards, not a guarantee. Employers decide who they interview.'
+      'Application volume we control and report on daily. Our placement track, included in GrowX Max, is built around targeting 10 final-round interviews.<br><br>To be straight with you, that is a target we work towards, not a guarantee. Employers decide who they interview.'
     ] },
 
   { id:'apply_on_behalf', w:4,
@@ -492,7 +493,7 @@ window.GROBO_KB = (function () {
     re:/\b(do|will|can)\s+(you|u)\s+apply\b|\bapply\b[^.]{0,12}\b(for|on behalf of)\s+me\b|\bwho\s+(does the )?appl(y|ies|ying)\b/,
     a:[
       'On the recruiter packages, yes, a dedicated recruiter applies on your behalf and coordinates the interviews. You just show up prepared.<br><br>On the resume-only packages you apply yourself, with a much stronger profile.',
-      'Depends on the package. From $2,500 a recruiter runs the applications for you daily. Below that we fix your resume and profile and you drive the applications.'
+      'Depends on the plan. The Grow plan ($799) adds a Personal Recruiter who runs applications for you. Higher plans include more dedicated support. Chat with us or call to find the right level.'
     ],
     chips:['Pricing','Get a recruiter'] },
 
