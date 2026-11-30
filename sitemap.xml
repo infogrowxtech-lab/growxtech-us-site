@@ -320,7 +320,7 @@
 </url>
 <url>
 <loc>https://growxtech-it.us/blog</loc>
-<lastmod>2026-11-23</lastmod>
+<lastmod>2026-11-30</lastmod>
 <changefreq>weekly</changefreq>
 <priority>0.8</priority>
 </url>
@@ -1438,5 +1438,24 @@
     <lastmod>2026-11-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://growxtech-it.us/blog-cpt-restrictions-blocked-november-2026</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://growxtech-it.us/blog-canada-stem-express-entry-draw-november-2026</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://growxtech-it.us/blog-it-job-vancouver-canada-2026</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
 </urlset>
