@@ -34,14 +34,14 @@ const STANDALONE = [
 // Netlify only learns a form's fields from static HTML at deploy time.
 const FORM_DEFS = {
   'newsletter': ['email'],
-  'consultation-request': ['name', 'email', 'phone', 'target_country', 'service', 'preferred_time', 'message'],
+  'consultation-request': ['name', 'email', 'phone', 'whatsapp', 'target_country', 'service', 'preferred_time', 'time_zone', 'contact_consent', 'message', 'resume:file'],
   'referral': ['referrer_name', 'referrer_contact', 'friend_name', 'friend_contact', 'friend_role', 'message']
 };
 
 function formDefs(names) {
   return ['newsletter'].concat(names || []).map((n) =>
-    `<form name="${n}" data-netlify="true" netlify-honeypot="bot-field" hidden aria-hidden="true">` +
-    `<input name="bot-field">` + FORM_DEFS[n].map((f) => f === 'message' ? `<textarea name="${f}"></textarea>` : `<input name="${f}">`).join('') +
+    `<form name="${n}" data-netlify="true" netlify-honeypot="bot-field"${FORM_DEFS[n].some((f) => /:file$/.test(f)) ? ' enctype="multipart/form-data"' : ''} hidden aria-hidden="true">` +
+    `<input name="bot-field">` + FORM_DEFS[n].map((f) => f === 'message' ? `<textarea name="${f}"></textarea>` : /:file$/.test(f) ? `<input type="file" name="${f.split(':')[0]}">` : `<input name="${f}">`).join('') +
     `</form>`).join('\n');
 }
 

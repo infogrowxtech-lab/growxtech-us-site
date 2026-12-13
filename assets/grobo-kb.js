@@ -70,8 +70,8 @@ window.GROBO_KB = (function () {
   { id:'resume', w:2,
     k:['resume','cv','resumee','resum','ats','rewrite my resume','fix my resume','resume writing'],
     a:[
-      'Our resume team rebuilds your resume so it clears ATS filters and reads well to a human recruiter. Resume building is included in every Growx plan starting with the <b>Seed plan</b>.<br><br>Chat with us or call +1 (628) 202-3466 — we will tell you which plan fits your profile.',
-      'Resume rebuilding is part of every Growx plan. The <b>Seed plan</b> is our entry option. Send your current resume and a recruiter will review it free first.',
+      'Our resume team rebuilds your resume so it clears ATS filters and reads well to a human recruiter. Resume building is included in every Growx package.<br><br>Use the contact form or call +1 (628) 202-3466, and we will tell you which package fits your profile.',
+      'Resume rebuilding is part of every Growx package. Send your current resume and a recruiter will review it free first.',
       'Every plan includes resume work. Want me to find out which plan fits where you are right now? Just share your target role and I will check.'
     ]
   },
@@ -79,18 +79,18 @@ window.GROBO_KB = (function () {
   { id:'linkedin', w:2,
     k:['linkedin','li','linked in','linkedin optimization','linkedin profile','optimize linkedin'],
     a:[
-      'LinkedIn optimization is included in every Growx plan from the <b>Seed plan</b> up. We update your headline, summary, skills, and work history to match what recruiters search for.<br><br>Chat with us or call +1 (628) 202-3466 to find the right plan.',
+      'LinkedIn optimization is included in every Growx package. We update your headline, summary, skills, and work history to match what recruiters search for.<br><br>Chat with us or call +1 (628) 202-3466 to find the right package.',
       'LinkedIn profile work comes with every plan. Want a free review first? Send your profile URL and an advisor will check it.',
-      'Yes — LinkedIn optimization is in every plan starting with Seed. I can help you figure out which plan fits your situation.'
+      'Yes, LinkedIn optimization is in every package. An advisor can tell you which package fits your situation.'
     ]
   },
 
   { id:'training', w:2,
     k:['training','skill','skills','technical training','interview training','mock','mock interview','interview practice','prepare','preparation','interview prep'],
     a:[
-      'Growx has training options across the plan tiers. <b>Mock interview sessions and skills training</b> are included from the <b>Bloom plan</b> upward.<br><br>Call +1 (628) 202-3466 or chat with us to find the right fit.',
-      'Interview prep and skills training are available in Bloom and higher plans. Want to know which plan fits your gaps? Share your target role and I will check.',
-      'Mock interviews and skills training start at the Bloom tier. Chat with an advisor to see which plan covers what you need.'
+      'Growx offers hands-on technical training plus <b>mock interview sessions</b>, matched to your target role.<br><br>Use the contact form or call +1 (628) 202-3466 to find the right fit.',
+      'Interview prep and skills training are part of our training packages. Share your target role on the contact form and an advisor will tell you what fits your gaps.',
+      'Mock interviews and skills training are available as part of our packages. Talk to an advisor to see which one covers what you need.'
     ]
   },
 
@@ -98,7 +98,7 @@ window.GROBO_KB = (function () {
     k:['interview','mock','mock interview','interview prep','preparation','nervous','interview support','hr round','technical round'],
     a:[
       'Interview prep is structured, not a pep talk: mock interviews against your actual target role, behavioural coaching, and scheduling support until you feel ready. It is bundled into the training and placement packages.',
-      'We run mock interviews, record them where useful, and go through what landed and what did not. Plus behavioural coaching and interview scheduling handled for you.<br><br>The one-on-one training tier at <b>$1,000</b> includes recorded mocks.',
+      'We run mock interviews, record them where useful, and go through what landed and what did not. Plus behavioural coaching and interview scheduling handled for you.',
       'Yes, interview support is a core part of what we do, right through to offer stage. Mocks, feedback, coaching, and our team coordinates the scheduling so you are not chasing anyone.'
     ],
     chips:['Training','Pricing','Talk to a human'] },
@@ -106,8 +106,8 @@ window.GROBO_KB = (function () {
   { id:'marketing', w:2,
     k:['marketing','apply','applications','recruiter','job applications','profile marketing','job search','active marketing','placement','personal recruiter','dedicated recruiter'],
     a:[
-      'Growx markets your profile to recruiters and hiring managers across IT and 11 non-IT industries. A <b>Personal Recruiter</b> is included from the <b>Grow plan</b> upward.<br><br>Plans start at <b>$399</b> (Seed). Call +1 (628) 202-3466 or chat with us — we will recommend the right level honestly.',
-      'We place candidates in IT roles and 11 other industries including marketing, finance, healthcare admin, and more. <b>Dedicated marketing support</b> is in Thrive and GrowX Max plans.<br><br>Chat with us or call for a personalized recommendation.',
+      'Growx markets your profile to recruiters and hiring managers across IT and 11 non-IT industries. A <b>Personal Recruiter</b> is available on our recruiter-led packages.<br><br>Call +1 (628) 202-3466 or use the contact form, and we will recommend the right level honestly.',
+      'We place candidates in IT roles and 11 other industries including marketing, finance, healthcare admin, and more. <b>Dedicated marketing support</b> is part of our recruiter-led packages.<br><br>Chat with us or call for a personalized recommendation.',
       'Profile marketing and recruiter outreach scale with the plan. Want to know which level fits your timeline and goals? I can walk you through the options.'
     ]
   },
@@ -149,27 +149,22 @@ window.GROBO_KB = (function () {
   { id:'pricing', w:2,
     k:['price','pricing','cost','fee','fees','charge','charges','how much','rate','rates','payment','expensive','cheap','budget','kitna','paisa','package','packages','which package','package fits','plan','plans','tiers'],
     a:[
-      'Growx uses an enrollment + pay-after-placement model. You pay a one-time enrollment fee to get started, then a percentage of your first-year salary <b>only after</b> you accept a job offer.<br><br><b>Plans start at $399</b> (Seed). Here is the full range:<br>• <b>Seed — $399</b> + 13% after placement (45 days)<br>• <b>Sprout — $599</b> + 12% (60 days)<br>• <b>Grow — $799</b> + 11% (90 days)<br>• <b>Bloom — $1,000</b> + 10% (150 days)<br>• <b>Thrive — $1,500</b> + 8% (200 days)<br>• <b>GrowX Max — $3,000</b> + 6% (unlimited)<br><br>Which level fits your situation? I can help narrow it down.',
-      'Plans start at <b>$399 enrollment</b> (Seed plan). Every plan also has a pay-after-placement percentage — you only pay that part after accepting a job offer. The higher the plan, the more support you get and the lower the percentage.<br><br>Want me to recommend the right one for your profile?',
-      'The minimum to get started is <b>$399</b> (Seed plan). That covers resume building, LinkedIn optimization, job profile setup, and interview scheduling. Tell me your target role and timeline and I will tell you honestly which plan fits.'
+      'Pricing depends on your profile and the support you need, so I do not quote prices in chat. Send us your details through the contact form and a career advisor will give you the exact numbers, or reach us on WhatsApp or by phone. The first consultation is free. {{contact:Hi, I would like to know the pricing for my profile.}}',
+      'I leave prices to our advisors, because the right package depends on your role, experience and timeline. Use the contact form or message us, and you will get a clear quote. {{contact:Hi, please share pricing for my situation.}}'
     ]
   },
 
   { id:'price_allin', w:2,
     k:['all in','allin','all-in','pay after','pay after placement','placement fee','percentage','salary percentage','contingent','after offer','after job','after placement'],
     a:[
-      'The pay-after-placement part means you pay a percentage of your first-year salary <b>only after</b> you accept a job offer — not upfront. The percentage depends on the plan: 13% for Seed down to 6% for GrowX Max.<br><br>You still pay the one-time enrollment fee upfront ($399 to $3,000 depending on the plan). Want to know which plan fits your situation?',
-      'Yes — there is a placement fee charged only after you land a job. It is a percentage of your first-year salary, and it decreases at higher plan tiers (13% → 6%). The enrollment fee is a separate, one-time payment to get started.<br><br>Call +1 (628) 202-3466 or chat with us for a full breakdown.',
-      'The model is: enrollment fee now, placement % after you get hired. No hidden costs. Want the specifics for each plan? Just ask.'
+      'Fee details, including anything charged after placement, are explained by a career advisor, not by me in chat. Share your details on the contact form and they will walk you through it. {{contact:Hi, I have a question about the fees.}}'
     ]
   },
 
   { id:'payment_terms', w:2,
     k:['payment','pay','payment plan','installment','emi','how to pay','when do i pay','payment schedule','upfront','deposit'],
     a:[
-      'Payment has two parts: (1) a one-time <b>enrollment fee</b> paid upfront when you start ($399–$3,000 depending on the plan), and (2) a <b>pay-after-placement percentage</b> of your first-year salary, charged only after you accept a job offer.<br><br>Call +1 (628) 202-3466 or chat with us to get started.',
-      'You pay the enrollment fee to begin, then the placement percentage only after landing a job. No payment while you are in the program waiting for interviews.<br><br>Want to know the exact amounts for each plan?',
-      'The upfront part is just the enrollment fee. Everything else is contingent on you getting hired. Chat with an advisor for the exact terms.'
+      'Payment terms are explained by a career advisor when you enrol, with a proper invoice. I do not quote amounts in chat. {{contact:Hi, I would like to understand the payment terms.}}'
     ]
   },
 
@@ -485,7 +480,7 @@ window.GROBO_KB = (function () {
     k:['how many jobs','how many applications','how many interviews','how many companies','number of applications'],
     a:[
       'On the recruiter-led packages, up to <b>100 targeted applications a day</b>, with daily activity reports so you can see exactly what went out.<br><br>Interviews depend on your profile and the market. Nobody can promise you a number of interviews, and I will not.',
-      'Application volume we control and report on daily. Our placement track, included in GrowX Max, is built around targeting 10 final-round interviews.<br><br>To be straight with you, that is a target we work towards, not a guarantee. Employers decide who they interview.'
+      'Application volume we control and report on daily. Our placement track is built around targeting 10 final-round interviews.<br><br>To be straight with you, that is a target we work towards, not a guarantee. Employers decide who they interview.'
     ] },
 
   { id:'apply_on_behalf', w:4,
@@ -493,7 +488,7 @@ window.GROBO_KB = (function () {
     re:/\b(do|will|can)\s+(you|u)\s+apply\b|\bapply\b[^.]{0,12}\b(for|on behalf of)\s+me\b|\bwho\s+(does the )?appl(y|ies|ying)\b/,
     a:[
       'On the recruiter packages, yes, a dedicated recruiter applies on your behalf and coordinates the interviews. You just show up prepared.<br><br>On the resume-only packages you apply yourself, with a much stronger profile.',
-      'Depends on the plan. The Grow plan ($799) adds a Personal Recruiter who runs applications for you. Higher plans include more dedicated support. Chat with us or call to find the right level.'
+      'Depends on the package. Recruiter-led packages add a Personal Recruiter who runs applications for you. Use the contact form or call us to find the right level.'
     ],
     chips:['Pricing','Get a recruiter'] },
 

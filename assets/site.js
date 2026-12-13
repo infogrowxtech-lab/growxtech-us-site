@@ -17,6 +17,30 @@
     }).then(function (r) { if (!r.ok) throw new Error('bad status ' + r.status); return r; });
   };
 
+  // Same, as multipart so a file can go along (Netlify form file uploads).
+  GX.postFormFiles = function (name, data, files) {
+    var fd = new FormData();
+    fd.append('form-name', name);
+    Object.keys(data || {}).forEach(function (k) { fd.append(k, data[k] == null ? '' : data[k]); });
+    Object.keys(files || {}).forEach(function (k) { if (files[k]) fd.append(k, files[k]); });
+    return fetch('/', { method: 'POST', body: fd })
+      .then(function (r) { if (!r.ok) throw new Error('bad status ' + r.status); return r; });
+  };
+
+  // Phones: hide the Charlie button while the menu is open or the footer is on
+  // screen, so it never covers the menu's Call button or the Subscribe button.
+  function watchChrome() {
+    var b = document.body;
+    var sync = function () { b.classList.toggle('gx-menu-on', !!document.querySelector('details.gx-menu[open]')); };
+    document.addEventListener('toggle', sync, true);
+    document.addEventListener('click', function () { setTimeout(sync, 0); });
+    var foot = document.querySelector('#dc-root footer');
+    if (foot && 'IntersectionObserver' in window) {
+      new IntersectionObserver(function (es) { b.classList.toggle('gx-foot-on', es[0].isIntersecting); }).observe(foot);
+    }
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', watchChrome); else watchChrome();
+
   GX.validEmail = function (v) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(String(v || '').trim()); };
 
   function closeMenus(e) {

@@ -82,7 +82,25 @@ function applyPatches(name, markup) {
 }
 
 // Site-wide fixes the handoff missed (applied to every design file).
-function siteFixes(s) {
+function siteFixes(s, name) {
+  // Menu icon letters/numbers are decoration: keep them out of link names
+  // ("AATS resume check" -> "ATS resume check").
+  s = s.replace(/<span (style="[^"]*">\{\{ (?:t\.mark|sv\.n) \}\}<\/span>)/g, '<span aria-hidden="true" $1');
+  if (name === 'Locations.dc.html') {
+    // Each city card links to its own page (the handoff pointed all 13 at Seattle).
+    const CITY = { 'Seattle': 'seattle', 'Silicon Valley': 'silicon-valley', 'Austin': 'austin', 'New York City': 'new-york-city', 'Chicago': 'chicago', 'Boston': 'boston', 'Dallas': 'dallas-fort-worth', 'Atlanta': 'atlanta', 'Raleigh-Durham': 'raleigh-durham', 'Toronto': 'toronto', 'Vancouver': 'vancouver', 'Sydney': 'sydney', 'Melbourne': 'melbourne' };
+    s = s.replace(/<a href="LocationSeattle\.dc\.html"([\s\S]*?<b[^>]*>)([^<]*)<\/b>/g, (m, mid, city) => {
+      const key = Object.keys(CITY).find((k) => city.startsWith(k));
+      if (!key) throw new Error('Locations: no page for city ' + city);
+      return `<a href="/location-${CITY[key]}"${mid}${city}</b>`;
+    });
+  }
+  if (name === 'Main.dc.html') {
+    // The home #book section is only a WhatsApp banner: send these to the contact form.
+    s = s.replace(/href="#book"/g, 'href="/contact#book"');
+    // DHS and SSA logos only in the footer; the hero keeps E-Verify.
+    s = s.replace(/<img src="\/_blob\/7eb8fd21091397b4933aca09650df3d1" alt="U\.S\. Department of Homeland Security" style="height: 30px; width: auto"><img src="\/_blob\/b9e20e5db6444743752efa98648947d3" alt="Social Security Administration" style="height: 30px; width: auto">/, '');
+  }
   // Threads profile (was on every old page), styled like the X button before it.
   s = s.replace(/(<a href="https:\/\/x\.com\/growxtechit" aria-label="X" class="gx-btn" style="([^"]*)"><svg[^>]*stroke="([^"]*)"[\s\S]*?<\/a>)/, (m, a, style, stroke) =>
     a + `\n<a href="https://www.threads.com/@growxtechit" aria-label="Threads" class="gx-btn" style="${style}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="${stroke}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M16 8v5a3 3 0 0 0 6 0v-1a10 10 0 1 0-4 8"></path></svg></a>`);
@@ -97,7 +115,7 @@ function readDesign(name) {
   const helmet = (raw.match(/<helmet>([\s\S]*?)<\/helmet>/) || [, ''])[1];
   const xdc = (raw.match(/<x-dc>([\s\S]*?)<\/x-dc>/) || [, ''])[1].replace(/<helmet>[\s\S]*?<\/helmet>/, '');
   const script = (raw.match(/<script type="text\/x-dc"[^>]*>([\s\S]*?)<\/script>/) || [, ''])[1];
-  return { name, helmet: fixUrls(helmet), markup: fixUrls(siteFixes(applyPatches(name, xdc))), script: fixUrls(script) };
+  return { name, helmet: fixUrls(helmet), markup: fixUrls(siteFixes(applyPatches(name, xdc), name)), script: fixUrls(script) };
 }
 
 // Evaluate the design's Component class (optionally extended with page code).

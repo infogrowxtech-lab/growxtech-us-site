@@ -85,15 +85,18 @@ class Component extends DCLogic {
     if (/remote|anywhere|worldwide|global/.test(l) || !l) return 'Remote';
     return 'Other';
   }
-  function ago(d) {
-    var t = new Date(d || 0).getTime();
-    if (!t) return 'NEW';
-    var days = Math.floor((Date.now() - t) / 86400000);
-    if (days <= 0) return 'TODAY';
-    if (days === 1) return '1 DAY AGO';
-    if (days < 30) return days + ' DAYS AGO';
-    return 'RECENT';
+  // The posting date as the feed gives it ("DEC 12"); empty when the feed has none.
+  function posted(d) {
+    var t = new Date(d || 0);
+    if (!t.getTime() || t.getFullYear() < 2000) return '';
+    var s = t.toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+    if (t.getFullYear() !== new Date().getFullYear()) s += ', ' + t.getFullYear();
+    return s.toUpperCase();
   }
+  // Only IT and tech roles: the feeds also carry nursing, therapy, social work and so on.
+  var IT = /\b(engineer|engineering|developer|development|software|programmer|coder|devops|devsecops|sre|site reliability|cloud|aws|azure|gcp|kubernetes|platform|infrastructure|data|database|dba|sql|etl|analytics|bi|tableau|power ?bi|machine learning|ml|ai|llm|nlp|computer vision|scientist|security|cyber|soc|penetration|network|sysadmin|system administrator|systems|it|tech|technical|help ?desk|desktop support|qa|quality assurance|test|tester|sdet|automation|frontend|front-end|backend|back-end|full[- ]?stack|web|mobile|ios|android|java|javascript|typescript|python|golang|go|rust|ruby|php|scala|kotlin|swift|react|angular|vue|node|\.net|c#|c\+\+|salesforce|sap|oracle|servicenow|workday|erp|crm|architect|product manager|product owner|scrum|agile|ux|ui|designer|blockchain|solidity|embedded|firmware|hardware|support engineer|solutions)\b/i;
+  var NOT_IT = /\b(nurse|nursing|rn|lpn|therap(ist|y)|counsel(or|ing)|social work(er)?|psychologist|physician|doctor|dentist|dental|pharmac(ist|y)|caregiver|clinician|clinical|medical assistant|teacher|tutor|driver|warehouse|cashier|retail|barista|chef|cook|nanny|housekeep|janitor|sales associate|account executive|recruiter|accountant|bookkeep|paralegal|attorney|lawyer|copywriter|writer|editor|translator|customer service|call center)\b/i;
+  function isIT(j) { return IT.test(j.t) && !NOT_IT.test(j.t); }
   function getJSON(url) { return fetch(url).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }); }
 
   Component.prototype.pageMount = function () {
@@ -112,7 +115,7 @@ class Component extends DCLogic {
     Promise.allSettled(sources).then(function (res) {
       var all = [];
       res.forEach(function (r) { if (r.status === 'fulfilled') all = all.concat(r.value); });
-      all = all.filter(function (j) { return j.t && j.u; });
+      all = all.filter(function (j) { return j.t && j.u && isIT(j); });
       all.sort(function (a, b) { return new Date(b.d || 0) - new Date(a.d || 0); });
       all.forEach(function (j) { j.m = market(j.l); });
       self.setState({ jobs: all, loaded: true });
@@ -136,14 +139,12 @@ class Component extends DCLogic {
       m.count = key === 'All' ? pool.length : pool.filter(function (j) { return j.m === key; }).length;
       return m;
     });
-    var list = pool.filter(function (j) { return st.market === 'All' || j.m === st.market; }).slice(0, 90);
+    var list = pool.filter(function (j) { return st.market === 'All' || j.m === st.market; });
     out.rows = list.map(function (j) {
       var look = LOOK[j.m];
       return {
-        title: j.t, company: j.c || 'Hiring company', loc: j.l || 'Remote', posted: ago(j.d), url: j.u, bg: look[0], mark: look[1],
-        apply: function (e) {
-          if (window.Charlie && Charlie.apply) { e.preventDefault(); Charlie.apply(j.t + ' at ' + (j.c || ''), j.u); }
-        }
+        title: j.t, company: j.c || 'Hiring company', loc: j.l || 'Remote', posted: posted(j.d), url: j.u, bg: look[0], mark: look[1],
+        apply: function () {}
       };
     });
     out.onSearch = function (e) {
@@ -154,7 +155,7 @@ class Component extends DCLogic {
     if (!st.loaded) out.jobsNote = 'Loading live openings…';
     else if (!jobs.length) out.jobsNote = 'Job feeds are busy right now. Refresh in a minute, or ask Charlie and our team will send you matching openings.';
     else if (!list.length) out.jobsNote = 'No matches for this filter right now. Try another keyword, or ask Charlie for hand-picked openings.';
-    else out.jobsNote = list.length + ' live openings from public job boards' + (q ? ' matching "' + st.q + '"' : '') + '. Apply opens the employer’s posting, or Charlie can pass it to a recruiter.';
+    else out.jobsNote = list.length + (list.length === 1 ? ' live IT opening' : ' live IT openings') + (st.market && st.market !== 'All' ? ' in ' + st.market : '') + (q ? ' matching "' + st.q + '"' : '') + ', from public job boards. "View job" opens the original posting.';
     return out;
   };
 })();

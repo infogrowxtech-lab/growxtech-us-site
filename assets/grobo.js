@@ -22,6 +22,9 @@
   function telBtn(label) {
     return '<a class="gact call" href="tel:' + TEL + '">&#128222; ' + (label || 'Call ' + TEL_D) + '</a>';
   }
+  function contactBtn() {
+    return '<a class="gact call" href="/contact#book">&#9993; Contact us</a>';
+  }
   function bothBtns(text) {
     return '<div class="gacts">' + waBtn(text) + telBtn() + '</div>';
   }
@@ -43,6 +46,10 @@
     });
     text = text.replace(/\{\{wa:([^}]*)\}\}/g, function (m, t) {
       return '<br><br><div class="gacts">' + waBtn(t) + '</div>';
+    });
+    // Pricing: the form first, then WhatsApp and phone.
+    text = text.replace(/\{\{contact:([^}]*)\}\}/g, function (m, t) {
+      return '<br><br><div class="gacts">' + contactBtn() + waBtn(t) + telBtn() + '</div>';
     });
     text = text.replace(/\{\{call\}\}/g, function () {
       return '<br><br><div class="gacts">' + telBtn() + '</div>';

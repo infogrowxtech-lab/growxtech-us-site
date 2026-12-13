@@ -26,3 +26,11 @@
 .gx-article .pullout p{margin:0;font-family:'Fraunces',serif;font-size:21px;line-height:1.4;font-weight:600}
 .gx-article .pullout .src{font-size:14px;color:#3A4468;font-family:'JetBrains Mono',monospace;letter-spacing:.02em}
 .gx-sources li{overflow-wrap:anywhere}
+/* Charlie on phones: smaller, and out of the way of the open menu and the footer. */
+.grobo-launch,.grobo-hello{transition:transform .2s ease,opacity .2s ease}
+@media (max-width:720px){
+  .grobo-launch{width:56px;height:68px;bottom:10px;right:8px}
+  .grobo-hello{bottom:84px;right:8px}
+  body.gx-menu-on .grobo-launch,body.gx-menu-on .grobo-hello,
+  body.gx-foot-on .grobo-launch,body.gx-foot-on .grobo-hello{opacity:0;pointer-events:none;transform:translateY(24px)}
+}

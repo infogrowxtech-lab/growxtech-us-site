@@ -128,6 +128,13 @@ function blogData(html, file) {
 }
 
 // ---------- city page ----------
+// No prices on the site: pricing questions go to the contact form.
+const NO_PRICE = 'Pricing is the same everywhere we work and depends on the support you need. A career advisor will share the exact details on a free consultation: use the contact form, WhatsApp or phone.';
+const isPriceQ = (q) => /how much|cost|price|pricing|fee/i.test(q);
+function stripPrices(head) {
+  return head.replace(/("name":\s*"([^"]*)",\s*"acceptedAnswer":\s*\{\s*"@type":\s*"Answer",\s*"text":\s*")((?:[^"\\]|\\.)*)(")/g,
+    (m, pre, q, a, post) => (isPriceQ(q) ? pre + NO_PRICE + post : m));
+}
 function locationData(html, file) {
   const hero = need(grab(/<header class="page-hero">([\s\S]*?)<\/header>/, html), 'page-hero', file);
   const crumb = grab(/<p class="crumb">([\s\S]*?)<\/p>/, hero);
@@ -138,9 +145,9 @@ function locationData(html, file) {
   const sections = html.split(/<section\b/);
   const study = sections.find((x) => /Students &amp; recent grads|Students & recent grads/.test(x)) || '';
   const faq = [];
-  grab(/<div class="faq">([\s\S]*?)<\/div>\s*<\/div>\s*<\/section>/, html).replace(/<summary>([\s\S]*?)<\/summary>\s*<div class="a">([\s\S]*?)<\/div>/g, (m, q, a) => { faq.push({ q: text(q), a: text(a) }); return m; });
+  grab(/<div class="faq">([\s\S]*?)<\/div>\s*<\/div>\s*<\/section>/, html).replace(/<summary>([\s\S]*?)<\/summary>\s*<div class="a">([\s\S]*?)<\/div>/g, (m, q, a) => { faq.push({ q: text(q), a: isPriceQ(text(q)) ? NO_PRICE : text(a) }); return m; });
   const band = grab(/<div class="ctaband[^"]*">([\s\S]*?)<div class="actions">/, html);
-  const short = place.split(',')[0].trim();
+  const short = place.split(',')[0].split('/')[0].trim();
   return {
     l: {
       place, placeUp: place.toUpperCase(), cityShort: short,
@@ -221,7 +228,8 @@ function convert(html, file) {
   // Data goes in as an extra renderVals layer on a subclass.
   class Page extends C { renderVals() { return Object.assign(super.renderVals(), data); } }
   const body = L.prerender(d.markup, Page);
-  const head = B.transformHead(need(headOf(html), '<head>', file), d.helmet);
+  let head = B.transformHead(need(headOf(html), '<head>', file), d.helmet);
+  if (kind === 'location') head = stripPrices(head);
   return B.page({ head, body, scripts: K.scripts, inline: data.inline, forms: ['newsletter'] });
 }
 
