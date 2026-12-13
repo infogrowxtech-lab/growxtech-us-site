@@ -22,7 +22,7 @@ const STANDALONE = [
   { design: 'Main.dc.html', out: 'index.html', live: true },
   { design: 'Services.dc.html', out: 'services.html' },
   { design: 'Contact.dc.html', out: 'contact.html', live: true, forms: ['consultation-request'] },
-  { design: 'Referral.dc.html', out: 'referral.html' },
+  { design: 'Referral.dc.html', out: 'referral.html', live: true, forms: ['referral'] },
   { design: 'ResumeScore.dc.html', out: 'resume-linkedin-score.html', live: true, scripts: ['https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js', '/assets/resume-score.js'] },
   { design: 'Jobs.dc.html', out: 'jobs.html', live: true },
   { design: 'OptClock.dc.html', out: 'opt-clock.html', live: true },

@@ -60,6 +60,7 @@
     btn.disabled = true;
     var prev = btn.textContent; btn.textContent = 'Sending…';
     GX.postForm('newsletter', { email: email }).then(function () {
+      if (GX.submitLead) GX.submitLead({ type: 'newsletter', email: email, name: '', phone: '', target: '', note: 'Weekly job market updates signup' });
       input.value = '';
       note(btn.parentNode, 'Subscribed, welcome aboard.', true);
     }).catch(function () {
