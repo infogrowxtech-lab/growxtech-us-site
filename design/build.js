@@ -97,7 +97,7 @@ ${tags.join('\n')}
 function extData(name) {
   if (name === 'Courses.dc.html') {
     const reg = JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts/courses_registry.json'), 'utf8'));
-    const slim = reg.map((c) => ({ slug: c.slug, title: c.title, category: c.category, time_label: c.time_label }));
+    const slim = reg.map((c) => ({ slug: c.slug, title: c.title, category: c.category, time_label: c.time_label, youtube_id: c.youtube_id }));
     return 'var GX_COURSES = ' + JSON.stringify(slim) + ';\n';
   }
   if (name === 'Blog.dc.html') {

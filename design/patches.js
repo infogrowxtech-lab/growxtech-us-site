@@ -27,6 +27,8 @@ module.exports = {
   'Courses.dc.html': [
     ['<a href="CourseResumeWriting.dc.html" class="gx-lift" style="text-decoration: none; background: #FFFFFF;',
      '<a href="/{{ it.slug }}" class="gx-lift" style="text-decoration: none; background: #FFFFFF;'],
+    ['<div style="height: 86px; background: {{ it.bg }}; position: relative; overflow: hidden"><div aria-hidden="true" style="position: absolute; right: -30px; top: -30px; width: 110px; height: 110px; border-radius: 50%; border: 20px solid rgba(255,255,255,.55)"></div><span style="position: absolute; left: 16px; bottom: 12px; font-family: \'JetBrains Mono\', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">{{ it.cat }}</span></div>',
+     '<div style="height: 86px; background: {{ it.bg }}; position: relative; overflow: hidden"><sc-if value="{{ it.img }}" hint-placeholder-val="{{ true }}"><img src="{{ it.img }}" alt="" loading="lazy" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"></sc-if><span style="position: absolute; left: 16px; bottom: 12px; font-family: \'JetBrains Mono\', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">{{ it.cat }}</span></div>'],
     ['<span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 30 min &#183; Certificate</span>',
      '<span style="margin-top: auto; font-size: 13.5px; color: #5B6483">{{ it.time }} &#183; Certificate</span>']
   ],
