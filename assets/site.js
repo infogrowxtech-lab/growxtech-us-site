@@ -41,6 +41,36 @@
   }
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeMenus(); });
 
+  // Desktop Services/Free tools dropdowns: open and close on mouse hover.
+  // The CSS-only ":hover" rule for this is unreliable on some real browsers
+  // (it can pass feature detection but never actually trigger), so this
+  // drives the same native <details open> state directly from JS instead,
+  // which is what already makes a click reliably open the menu.
+  (function () {
+    var closeTimer = null;
+    function openMenu(d) {
+      if (closeTimer) { clearTimeout(closeTimer); closeTimer = null; }
+      var open = document.querySelectorAll('details.gx-menu:not(.gx-mnav)[open]');
+      for (var i = 0; i < open.length; i++) { if (open[i] !== d) open[i].removeAttribute('open'); }
+      d.setAttribute('open', '');
+    }
+    function scheduleClose(d) {
+      if (closeTimer) clearTimeout(closeTimer);
+      closeTimer = setTimeout(function () { d.removeAttribute('open'); closeTimer = null; }, 180);
+    }
+    function wire() {
+      var menus = document.querySelectorAll('details.gx-menu:not(.gx-mnav)');
+      for (var i = 0; i < menus.length; i++) {
+        (function (d) {
+          d.addEventListener('mouseenter', function () { openMenu(d); });
+          d.addEventListener('mouseleave', function () { scheduleClose(d); });
+        })(menus[i]);
+      }
+    }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', wire);
+    else wire();
+  })();
+
   // Footer newsletter: email field #gx-news and the button beside it.
   function note(after, text, ok) {
     var n = after.parentNode.querySelector('.gx-news-note');
