@@ -768,7 +768,7 @@
     hello.classList.remove('on');
     if (!mem.greeted) {
       mem.greeted = true;
-      var g = 'Hi, I\'m <b>Charlie</b> &#128075; the growth buddy at Growx Tech IT. I know our services, pricing and process inside out, so ask me anything.<br><br>Two things I will always do: give you a straight answer, and tell you when a human should take over instead of guessing.';
+      var g = 'Hi, I\'m <b>Charlie</b> &#128075; the growth buddy at Growx Tech IT. I know our services and process inside out, so ask me anything.<br><br>Two things I will always do: give you a straight answer, and tell you when a human should take over instead of guessing.';
       alreadySaid(g);
       push(g, 'bot');
       setChips(DEFAULT_CHIPS);

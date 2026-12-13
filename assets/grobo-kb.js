@@ -42,7 +42,7 @@ window.GROBO_KB = (function () {
     k:['who are you','you human','you a human','you a bot','you a robot','you real','you a real person','you ai','you an ai','robot','what are you','your name','who am i talking','real person or bot','human or bot'],
     re:/\b(are|r)\s+(you|u)\s+(a\s+)?(real|human|person|bot|robot|ai|machine|computer)\b/,
     a:[
-      'I\'m <b>Charlie</b>, an AI assistant, not a person. I know our services, prices and process inside out, and the moment you want a real career advisor I can put you through in one tap.',
+      'I\'m <b>Charlie</b>, an AI assistant, not a person. I know our services and process inside out, and the moment you want a real career advisor I can put you through in one tap.',
       'Fair question. I\'m an AI, Growx Tech IT\'s assistant. I handle the quick answers so you don\'t wait, and a human advisor takes over whenever you want.',
       'Charlie, the AI teammate here. I\'m not human, so for anything about your specific file or a decision on your case, a real advisor should be the one to answer.'
     ],
