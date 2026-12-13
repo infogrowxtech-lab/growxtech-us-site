@@ -1,0 +1,28 @@
+/* Growx light design: small additions the design files don't cover
+   (real video player, certificate form, article body, hidden state). */
+[hidden]{display:none!important}
+.gx-player{position:absolute;inset:0}
+.gx-player iframe,.gx-player #gxPlayer{width:100%;height:100%;border:0;display:block}
+.gx-player #gxPlayer:empty{display:none}
+.gx-certbtn{font:inherit;font-weight:700;white-space:nowrap;border:0;border-radius:14px;padding:14px 20px;background:#F39F1B;color:#0B1640;cursor:pointer}
+.gx-certbtn:disabled{background:#EFE7D8;color:#5B6483;cursor:not-allowed}
+.gx-certform{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:end}
+.gx-certform label{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:15px}
+.gx-certform button{grid-column:1/-1;justify-self:start;font:inherit;font-weight:800;border:0;border-radius:14px;padding:14px 22px;background:#F39F1B;color:#0B1640;cursor:pointer}
+.gx-certdl{justify-self:start;align-self:flex-start;font:inherit;font-weight:700;border:2px solid #0B1640;border-radius:14px;padding:12px 18px;background:#FFFFFF;color:#0B1640;cursor:pointer}
+.gx-certcanvas{width:100%;max-width:720px;height:auto;border-radius:16px;border:1px solid #ECE4D6}
+.gx-hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+@media (max-width:900px){.gx-certform{grid-template-columns:minmax(0,1fr)}}
+/* Blog article body (HTML from scripts/blog_template.py) */
+.gx-article{display:flex;flex-direction:column;gap:20px}
+.gx-article>*{margin:0}
+.gx-article h2{margin:18px 0 0;font-family:'Fraunces',serif;font-weight:800;font-size:clamp(26px,3vw,34px);line-height:1.1;color:#0B1640;text-wrap:balance}
+.gx-article h3{margin:8px 0 0;font-family:'Fraunces',serif;font-weight:800;font-size:22px;line-height:1.2;color:#0B1640}
+.gx-article strong{color:#0B1640}
+.gx-article a,.gx-sources a{color:#9A5800;text-underline-offset:3px}
+.gx-article ul,.gx-article ol{padding-left:22px;display:flex;flex-direction:column;gap:10px}
+.gx-article li::marker{color:#F39F1B}
+.gx-article .pullout{background:#D6E6FB;border-radius:22px;padding:22px 24px;color:#0B1640;display:flex;flex-direction:column;gap:10px}
+.gx-article .pullout p{margin:0;font-family:'Fraunces',serif;font-size:21px;line-height:1.4;font-weight:600}
+.gx-article .pullout .src{font-size:14px;color:#3A4468;font-family:'JetBrains Mono',monospace;letter-spacing:.02em}
+.gx-sources li{overflow-wrap:anywhere}

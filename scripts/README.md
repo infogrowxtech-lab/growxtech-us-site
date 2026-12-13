@@ -15,7 +15,10 @@ needs to add 3 posts and redeploy without losing anything.
 
 ## Steps
 
-1. **Clone the repo** to a scratch working directory.
+1. **Clone the repo** to a scratch working directory, then install the
+   page-design build tools once: `npm ci --prefix design` (Node.js 18+).
+   Pages use the light design in `design/` (see `design/README.md`):
+   `render_post()` / `render_course()` and the hub scripts run it for you.
 2. **Check `scripts/posts_registry.json`** for the slugs/titles/categories
    already published, so the 3 new topics don't repeat one.
 3. **Research 3 new topics.** Same standard as every post so far: real,
@@ -47,7 +50,7 @@ needs to add 3 posts and redeploy without losing anything.
     `ALL CHECKS PASSED` before continuing. Fix anything it flags.
 11. **Zip the deploy set** — every file at the repo root and in `assets/`
     and `netlify/`, EXCLUDING `.git/`, `report/`, `apps-script/`, and
-    `scripts/` itself (those aren't part of the live site).
+    `scripts/` and `design/` themselves (those aren't part of the live site).
 12. **Deploy via Netlify Drop**, using Chrome browser automation:
     - Navigate to `https://app.netlify.com/projects/steady-pixie-171422/deploys`
       (NOT the generic netlify.com/drop — that would create a new site).

@@ -302,6 +302,13 @@
     return { h: 'This needs a real rebuild', s: 'Multiple core pieces recruiters and ATS systems expect are missing or hard to detect. Worth rebuilding rather than patching.' };
   }
 
+  // Engine for the light-design page (assets/pages/resume-linkedin-score.js).
+  window.GXResumeScore = {
+    extractLines: extractLines, scoreResume: scoreResume, scoreLinkedin: scoreLinkedin,
+    overallFrom: overallFrom, verdictFor: verdictFor
+  };
+  if (!document.getElementById('raModeResume')) return;
+
   // ---------- UI wiring ----------
 
   var mode = 'resume';

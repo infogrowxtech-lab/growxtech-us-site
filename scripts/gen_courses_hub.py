@@ -275,3 +275,8 @@ out_path = os.path.join(ROOT, "courses.html")
 with open(out_path, "w", encoding="utf-8") as f:
     f.write(PAGE)
 print(f"wrote {out_path} ({len(PAGE)} chars, {total} courses across {len(CATEGORY_ORDER)} categories)")
+
+# The live page uses the light design: rebuild courses.html from design/ (keeps the
+# <head> written above, rerenders the cards from the registry).
+import subprocess
+subprocess.run(["node", os.path.join(ROOT, "design", "build.js"), "courses.html"], check=True, cwd=ROOT)

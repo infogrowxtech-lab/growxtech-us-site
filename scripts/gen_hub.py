@@ -188,3 +188,8 @@ out_path = os.path.join(ROOT, "blog.html")
 with open(out_path, "w", encoding="utf-8") as f:
     f.write(PAGE)
 print(f"wrote {out_path} ({len(PAGE)} chars, {len(posts)} posts)")
+
+# The live page uses the light design: rebuild blog.html from design/ (keeps the
+# <head> written above, rerenders the cards from the registry).
+import subprocess
+subprocess.run(["node", os.path.join(ROOT, "design", "build.js"), "blog.html"], check=True, cwd=ROOT)

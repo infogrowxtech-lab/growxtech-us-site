@@ -1,2 +1,4 @@
 __pycache__/
 *.pyc
+design/node_modules/
+_preview

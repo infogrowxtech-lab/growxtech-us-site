@@ -267,7 +267,10 @@ def render_course(course):
     `outcomes` (a list of 4 strings) which this function turns into <li> markup."""
     c = dict(course)
     c["outcomes_html"] = build_outcomes_html(course["outcomes"])
-    return PAGE.format(**c)
+    # PAGE is the content source; the live page uses the light design.
+    from design_convert import to_new_design
+    meta = {k: c.get(k) for k in ("slug", "title", "category", "time_label")}
+    return to_new_design(PAGE.format(**c), c["slug"] + ".html", meta)
 
 
 def build_outcomes_html(outcomes):

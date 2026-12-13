@@ -1,0 +1,725 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Growx Tech IT homepage</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,600..800,100&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+body{margin:0;background:#FBF7F1}*{box-sizing:border-box}a{color:#0B1640}a:not([class]):hover{color:#9A5800}
+@keyframes gxOut{0%,86%{opacity:1;visibility:visible}100%{opacity:0;visibility:hidden}}
+@keyframes gxUp{from{transform:translateY(70px);opacity:0}to{transform:none;opacity:1}}
+@keyframes gxScan{0%{top:0;opacity:0}10%,90%{opacity:1}100%{top:100%;opacity:0}}@keyframes gxMark{from{background-size:0 100%}to{background-size:100% 100%}}
+@keyframes gxStamp{0%{transform:translate(-50%,-50%) scale(2.6) rotate(-14deg);opacity:0}60%{transform:translate(-50%,-50%) scale(.92) rotate(-9deg);opacity:1}100%{transform:translate(-50%,-50%) scale(1) rotate(-10deg);opacity:1}}
+@keyframes gxSheetOut{to{transform:translateX(-40%) rotate(-10deg) scale(.85);opacity:0}}@keyframes gxPop{0%{transform:scale(.6) rotate(6deg);opacity:0}70%{transform:scale(1.05) rotate(-2deg);opacity:1}100%{transform:rotate(-2deg);opacity:1}}
+@keyframes gxJump{0%{transform:translateY(110%)}55%{transform:translateY(-10%)}75%{transform:translateY(3%)}100%{transform:none}}@keyframes gxConf{from{transform:translateY(-60px) rotate(0)}to{transform:translateY(110vh) rotate(600deg)}}
+@keyframes gxDrop{0%{transform:translateY(-160px) rotate(-6deg);opacity:0}65%{transform:translateY(10px) rotate(1deg);opacity:1}82%{transform:translateY(-4px)}100%{opacity:1}}@keyframes gxHopLoop{0%,100%{transform:translateY(0)}40%{transform:translateY(-34px) rotate(-3deg)}60%{transform:translateY(-34px) rotate(3deg)}}
+.gx-drop{animation:gxDrop .6s cubic-bezier(.2,.9,.3,1.1) both}.gx-win{animation:gxPop .55s cubic-bezier(.2,.9,.3,1.2) both}.gx-jump{animation:gxJump .8s cubic-bezier(.2,.9,.3,1.1) both}.gx-hoploop{animation:gxHopLoop .9s ease-in-out .8s infinite}
+@keyframes gxHopA{0%{transform:none}30%{transform:translateY(-20px) scale(.95,1.06)}62%{transform:translateY(0) scale(1.07,.93)}100%{transform:none}}@keyframes gxHopB{0%{transform:none}30%{transform:translateY(-20px) scale(.95,1.06)}62%{transform:translateY(0) scale(1.07,.93)}100%{transform:none}}
+@keyframes gxBreath{0%,100%{transform:scale(1,1)}50%{transform:scale(1.018,.982)}}@keyframes gxSway{0%,100%{transform:rotate(-2.5deg)}50%{transform:rotate(2.5deg)}}
+@keyframes gxHero{0%,80%{transform:translateY(28px);opacity:0}100%{transform:none;opacity:1}}
+@keyframes gxMarquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes gxFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+@keyframes gxBob{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+@keyframes gxFill{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+.gx-intro{animation:gxOut 5.6s ease forwards}.gx-up{animation:gxUp .7s cubic-bezier(.2,.8,.2,1) both}.gx-hopA{animation:gxHopA .6s cubic-bezier(.3,.7,.3,1)}.gx-hopB{animation:gxHopB .6s cubic-bezier(.3,.7,.3,1)}
+.gx-breath{animation:gxBreath 3.2s ease-in-out infinite;transform-origin:50% 100%}.gx-sway{animation:gxSway 4.5s ease-in-out infinite;transform-origin:50% 100%}
+.gx-hidden{opacity:0}.gx-wire{position:absolute;left:260px;top:260px;width:250px;height:2px;transform-origin:0 50%;background:repeating-linear-gradient(90deg,#F39F1B 0 8px,transparent 8px 16px);opacity:0;transition:opacity .3s ease}.gx-orb:hover .gx-wire{opacity:1;animation:gxFlow .5s linear infinite}@keyframes gxFlow{to{background-position:-16px 0}}.gx-applied{position:absolute;left:50%;bottom:100%;margin-bottom:6px;white-space:nowrap;background:#157A52;color:#FFFFFF;font-size:12px;font-weight:700;padding:4px 9px;border-radius:999px;opacity:0;transform:translate(-50%,8px) scale(.6)}.gx-orb:hover .gx-applied{animation:gxApply 1.6s ease-in-out infinite}@keyframes gxApply{0%{opacity:0;transform:translate(-50%,8px) scale(.6)}20%,65%{opacity:1;transform:translate(-50%,-4px) scale(1)}100%{opacity:0;transform:translate(-50%,-20px) scale(.9)}}.gx-counter{animation:gxSpin 40s linear infinite reverse}@media (hover:none){.gx-wire{opacity:.7;animation:gxFlow .5s linear infinite}.gx-applied{animation:gxApply 1.6s ease-in-out infinite}}.gx-in{animation:gxIn .8s cubic-bezier(.2,.8,.2,1) both}@keyframes gxIn{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}@keyframes gxRev{from{opacity:.15;transform:translateY(70px)}to{opacity:1;transform:none}}@keyframes gxGrow{from{transform:scale(.9)}to{transform:none}}
+@supports (animation-timeline: view()){.gx-rev{animation:gxRev linear both;animation-timeline:view();animation-range:entry 0% cover 25%}.gx-grow{animation:gxGrow linear both;animation-timeline:view();animation-range:entry 0% cover 30%}.gx-fill{animation:gxFill linear both!important;animation-timeline:view()!important;animation-range:cover 15% cover 65%!important}}@keyframes gxSpin{to{transform:rotate(360deg)}}.gx-spin{animation:gxSpin 40s linear infinite}.gx-track{animation:gxMarquee 60s linear infinite}.gx-float{animation:gxFloat 5s ease-in-out infinite}
+.gx-bob{animation:gxBob 6s ease-in-out infinite;transform-origin:50% 100%}.gx-fill{animation:gxFill 2.4s cubic-bezier(.2,.7,.2,1) both;transform-origin:top}
+.gx-lift{transition:transform .25s ease,box-shadow .25s ease}.gx-lift:hover{transform:translateY(-8px) rotate(0deg)!important;box-shadow:0 24px 48px rgba(11,22,64,.18)}
+.gx-btn{transition:transform .15s ease}.gx-btn:hover{transform:translateY(-2px)}:focus-visible{outline:3px solid #F39F1B;outline-offset:3px}
+details summary{cursor:pointer;list-style:none}details summary::-webkit-details-marker{display:none}details[open] .gx-plus{transform:rotate(45deg)}
+.gx-menu[open] .gx-pop{display:grid!important}input[type=range]{accent-color:#F39F1B;width:100%;height:28px}
+.gx-row{scroll-snap-type:x mandatory;scrollbar-width:none}.gx-row::-webkit-scrollbar{display:none}.gx-row>*{scroll-snap-align:start}
+@media (max-width:900px){.gx-2col{grid-template-columns:minmax(0,1fr)!important}.gx-nav{display:none!important}.gx-sticky{position:relative!important;top:auto!important}.gx-hide-sm{display:none!important}.gx-bento{grid-template-columns:minmax(0,1fr)!important}.gx-collage{zoom:.62}.gx-bento>*{grid-column:auto!important}.gx-mnav{display:block!important}.gx-bub{display:none!important}.gx-bimg{height:96px!important}}@media (max-width:520px){.gx-collage{zoom:.5}.gx-cta-top{padding:10px 13px!important;font-size:14px!important}.gx-logo{height:38px!important}}.gx-mnav{display:none}.gx-mnav[open] .gx-mpanel{display:flex!important}.gx-mnav[open] .gx-burger-open{display:none}.gx-mnav:not([open]) .gx-burger-close{display:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.gx-intro{display:none!important}}
+</style>
+</helmet>
+<div style="font-family: 'Figtree', system-ui, sans-serif; color: #0B1640; background: #FBF7F1; font-size: 17px; line-height: 1.55; overflow-x: clip">
+
+<sc-if value="{{ showIntro }}" hint-placeholder-val="{{ false }}">
+<div class="gx-intro" style="position: fixed; inset: 0; z-index: 60; background: #FBF7F1; color: #0B1640; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 24px; overflow: hidden">
+<div aria-hidden="true" style="position: absolute; inset: 0; background-image: radial-gradient(rgba(11,22,64,.10) 1.2px, transparent 1.2px); background-size: 24px 24px"></div>
+<div style="position: relative; width: min(470px, 100%); display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px"><span style="font-family: 'Fraunces', serif; font-weight: 800; font-size: clamp(26px, 4vw, 34px); line-height: 1.05">Sound familiar?</span><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .1em; color: #5B6483">INBOX · {{ inboxCount }}</span></div>
+<div style="display: flex; flex-direction: column; gap: 8px; min-height: 440px; opacity: {{ listOpacity }}; filter: blur({{ listBlur }}); transition: opacity .5s ease, filter .5s ease">
+<sc-for list="{{ msgs }}" as="m" hint-placeholder-count="0">
+<div class="gx-drop" style="display: flex; align-items: center; gap: 12px; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 16px; padding: 12px 14px; box-shadow: 0 8px 20px rgba(11,22,64,.07); rotate: {{ m.tilt }}">
+<span aria-hidden="true" style="width: 38px; height: 38px; border-radius: 11px; background: {{ m.bg }}; color: {{ m.fg }}; display: grid; place-items: center; font-weight: 800; font-size: 17px; flex-shrink: 0">{{ m.mark }}</span>
+<span style="flex: 1; min-width: 0"><span style="display: block; font-weight: 700; font-size: 15px; color: {{ m.tc }}">{{ m.title }}</span><span style="display: block; font-size: 13.5px; color: #5B6483; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{ m.sub }}</span></span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #6B7393">{{ m.when }}</span>
+</div>
+</sc-for>
+</div>
+</div>
+<sc-if value="{{ showSelected }}" hint-placeholder-val="{{ false }}">
+<div aria-hidden="true" style="position: absolute; inset: 0; pointer-events: none; overflow: hidden">
+<sc-for list="{{ confetti }}" as="c" hint-placeholder-count="0"><span style="position: absolute; top: -20px; left: {{ c.x }}; width: {{ c.w }}; height: 14px; border-radius: 3px; background: {{ c.bg }}; animation: gxConf {{ c.d }} linear {{ c.delay }} both"></span></sc-for>
+</div>
+<div style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; padding: 24px; pointer-events: none">
+<div class="gx-win" style="width: min(470px, 100%); background: #F39F1B; color: #0B1640; border-radius: 26px; padding: 26px 28px; box-shadow: 0 30px 60px rgba(11,22,64,.25); display: flex; flex-direction: column; gap: 8px">
+<span style="display: flex; align-items: center; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .1em"><span style="width: 8px; height: 8px; border-radius: 50%; background: #0B1640"></span>NEW MESSAGE · JUST NOW</span>
+<span style="font-family: 'Fraunces', serif; font-weight: 800; font-size: clamp(40px, 6vw, 58px); line-height: 1; letter-spacing: -0.02em">You're selected!</span>
+<span style="font-size: 17px; font-weight: 600">Offer letter attached. Welcome to the team.</span>
+</div>
+</div>
+<div style="position: absolute; bottom: 0; left: max(8px, calc(50% - 470px)); pointer-events: none">
+<div class="gx-jump"><img class="gx-hoploop" src="/_blob/2d2d3ea42ecae2832619efdebd4dbd79" alt="Ellie jumping with joy" style="height: clamp(200px, 34vh, 320px); width: auto; display: block"></div>
+</div>
+<div style="position: absolute; bottom: 0; right: max(8px, calc(50% - 470px)); pointer-events: none">
+<div class="gx-jump" style="animation-delay: .12s"><img class="gx-hoploop" src="/_blob/5a7abd6f11d50f3932ead61680ce8339" alt="Charlie jumping with joy" style="height: clamp(200px, 34vh, 320px); width: auto; display: block"></div>
+</div>
+</sc-if>
+<sc-if value="{{ showGrumpy }}" hint-placeholder-val="{{ false }}">
+<div class="gx-hide-sm" style="position: absolute; bottom: 0; left: max(8px, calc(50% - 520px)); pointer-events: none"><img class="gx-up" src="/_blob/0e87deb90b08ee33de99ed2d420edc51" alt="Ellie looking annoyed" style="height: clamp(180px, 32vh, 300px); width: auto; display: block"></div>
+<div class="gx-hide-sm" style="position: absolute; bottom: 0; right: max(8px, calc(50% - 520px)); pointer-events: none"><img class="gx-up" src="/_blob/7668e57f8cab8e3a243aea9f8d201d25" alt="Charlie looking annoyed" style="height: clamp(180px, 32vh, 300px); width: auto; display: block; animation-delay: .5s"></div>
+</sc-if>
+<button type="button" onClick="{{ skipIntro }}" style="position: absolute; bottom: max(20px, env(safe-area-inset-bottom, 0px)); left: max(20px, env(safe-area-inset-left, 0px)); background: #0B1640; color: #FBF7F1; border: 0; border-radius: 999px; padding: 10px 18px; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer">Skip intro</button>
+</div>
+</sc-if>
+
+<header style="position: sticky; top: 0; z-index: 30; background: rgba(251,247,241,0.92); backdrop-filter: blur(10px); border-bottom: 1px solid #ECE4D6">
+<div style="max-width: 1200px; margin: 0 auto; padding-block: 12px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: flex; align-items: center; gap: 26px">
+<a href="https://growxtech-it.us/" aria-label="Growx Tech IT home" style="display: flex; align-items: center; text-decoration: none">
+<img src="/_blob/1eaa61f466b09a5f229228fd08b2822b" alt="Growx Tech IT" class="gx-logo" style="height: 46px; width: auto; display: block">
+</a>
+<nav class="gx-nav" aria-label="Main" style="display: flex; gap: 22px; align-items: center; font-size: 15.5px; font-weight: 500; flex: 1">
+<details class="gx-menu" style="position: relative">
+<summary style="display: flex; align-items: center; gap: 6px; padding: 7px 0">Services <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#0B1640" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></summary>
+<div class="gx-pop" style="display: none; position: absolute; top: calc(100% + 10px); left: -8px; width: 380px; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 18px; padding: 8px; box-shadow: 0 24px 48px rgba(11,22,64,.16); gap: 2px; z-index: 5">
+<sc-for list="{{ services }}" as="sv" hint-placeholder-count="5">
+<a href="Services.dc.html" style="display: flex; gap: 12px; align-items: center; padding: 10px; border-radius: 12px; text-decoration: none"><span style="width: 38px; height: 38px; border-radius: 10px; background: {{ sv.bg }}; display: grid; place-items: center; font-family: 'Fraunces', serif; font-weight: 800; flex-shrink: 0">{{ sv.n }}</span><span><span style="display: block; font-weight: 600">{{ sv.name }}</span><span style="font-size: 13px; color: #5B6483">{{ sv.short }}</span></span></a>
+</sc-for>
+</div>
+</details>
+<details class="gx-menu" style="position: relative">
+<summary style="display: flex; align-items: center; gap: 6px; padding: 7px 0">Free tools <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#0B1640" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></summary>
+<div class="gx-pop" style="display: none; position: absolute; top: calc(100% + 10px); left: -8px; width: 330px; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 18px; padding: 8px; box-shadow: 0 24px 48px rgba(11,22,64,.16); gap: 2px">
+<sc-for list="{{ tools }}" as="t" hint-placeholder-count="5">
+<a href="{{ t.href }}" style="display: flex; gap: 12px; align-items: center; padding: 10px; border-radius: 12px; text-decoration: none"><span style="width: 38px; height: 38px; border-radius: 10px; background: {{ t.bg }}; display: grid; place-items: center; font-family: 'Fraunces', serif; font-weight: 800; flex-shrink: 0">{{ t.mark }}</span><span><span style="display: block; font-weight: 600">{{ t.name }}</span><span style="font-size: 13px; color: #5B6483">{{ t.short }}</span></span></a>
+</sc-for>
+</div>
+</details>
+<a href="Referral.dc.html" style="text-decoration: none">Refer &amp; earn</a>
+<a href="#reviews" style="text-decoration: none">Reviews</a>
+<a href="Blog.dc.html" style="text-decoration: none">Blog</a>
+</nav>
+<div style="display: flex; align-items: center; gap: 12px; margin-left: auto">
+<a href="tel:+16282023466" class="gx-hide-sm" style="font-size: 15px; font-weight: 600; text-decoration: none">+1 (628) 202-3466</a>
+<a href="#book" class="gx-btn gx-cta-top" style="background: #0B1640; color: #FBF7F1; text-decoration: none; font-weight: 600; font-size: 15px; padding: 11px 18px; border-radius: 12px; white-space: nowrap">Connect with us</a>
+<details class="gx-menu gx-mnav">
+<summary aria-label="Open menu" style="width: 44px; height: 44px; display: grid; place-items: center; border: 1px solid #ECE4D6; border-radius: 12px; background: #FFFFFF"><svg class="gx-burger-open" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0B1640" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg><svg class="gx-burger-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0B1640" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></summary>
+<div class="gx-mpanel" style="display: none; position: absolute; left: 0; right: 0; top: 100%; max-height: calc(100vh - 80px); max-height: calc(100dvh - 80px); overflow-y: auto; overscroll-behavior: contain; background: #FBF7F1; border-top: 1px solid #ECE4D6; box-shadow: 0 24px 48px rgba(11,22,64,.18); padding: 14px max(16px, env(safe-area-inset-right, 0px)) 22px max(16px, env(safe-area-inset-left, 0px)); flex-direction: column; gap: 4px; z-index: 50">
+<p style="margin: 6px 4px; font-family: 'JetBrains Mono', monospace; font-size: 11.5px; letter-spacing: .1em; color: #5B6483">SERVICES</p>
+<sc-for list="{{ services }}" as="sv" hint-placeholder-count="5">
+<a href="Services.dc.html" style="display: flex; gap: 12px; align-items: center; padding: 9px 6px; border-radius: 12px; text-decoration: none"><span style="width: 36px; height: 36px; border-radius: 10px; background: {{ sv.bg }}; display: grid; place-items: center; font-family: 'Fraunces', serif; font-weight: 800; flex-shrink: 0">{{ sv.n }}</span><span style="font-weight: 600; font-size: 16px">{{ sv.name }}</span></a>
+</sc-for>
+<p style="margin: 12px 4px 6px; font-family: 'JetBrains Mono', monospace; font-size: 11.5px; letter-spacing: .1em; color: #5B6483">FREE TOOLS</p>
+<sc-for list="{{ tools }}" as="t" hint-placeholder-count="4">
+<a href="{{ t.href }}" style="display: flex; gap: 12px; align-items: center; padding: 9px 6px; border-radius: 12px; text-decoration: none"><span style="width: 36px; height: 36px; border-radius: 10px; background: {{ t.bg }}; display: grid; place-items: center; font-family: 'Fraunces', serif; font-weight: 800; flex-shrink: 0">{{ t.mark }}</span><span style="font-weight: 600; font-size: 16px">{{ t.name }}</span></a>
+</sc-for>
+<div style="display: flex; gap: 10px; margin-top: 12px; flex-wrap: wrap">
+<a href="Referral.dc.html" style="flex: 1 1 100%; text-align: center; padding: 12px; border: 1px solid #F3D58A; border-radius: 12px; background: #FFEDB8; font-weight: 700; text-decoration: none">Refer a friend &amp; earn</a>
+<a href="#reviews" style="flex: 1; min-width: 120px; text-align: center; padding: 12px; border: 1px solid #ECE4D6; border-radius: 12px; background: #FFFFFF; font-weight: 600; text-decoration: none">Reviews</a>
+<a href="Blog.dc.html" style="flex: 1; min-width: 120px; text-align: center; padding: 12px; border: 1px solid #ECE4D6; border-radius: 12px; background: #FFFFFF; font-weight: 600; text-decoration: none">Blog</a>
+</div>
+<a href="tel:+16282023466" style="margin-top: 10px; text-align: center; padding: 13px; border-radius: 12px; background: #F39F1B; color: #0B1640; font-weight: 700; text-decoration: none">Call +1 (628) 202-3466</a>
+</div>
+</details>
+</div>
+</div>
+</header>
+
+<section style="padding-block: 14px 0; padding-left: max(12px, env(safe-area-inset-left, 0px)); padding-right: max(12px, env(safe-area-inset-right, 0px))">
+<div style="position: relative; background: #FFFFFF; color: #0B1640; border: 1px solid #ECE4D6; border-radius: 40px; overflow: hidden">
+<div aria-hidden="true" style="position: absolute; inset: 0; background-image: radial-gradient(rgba(11,22,64,.08) 1.2px, transparent 1.2px); background-size: 26px 26px"></div>
+<div class="gx-2col" style="position: relative; max-width: 1180px; margin: 0 auto; padding: 64px 28px 36px; display: grid; grid-template-columns: 1fr 1.05fr; gap: 32px; align-items: center">
+<div class="{{ heroClass }}" style="display: flex; flex-direction: column; gap: 22px; min-width: 0">
+<span style="align-self: flex-start; display: flex; align-items: center; gap: 10px; font-family: 'JetBrains Mono', monospace; font-size: 12.5px; letter-spacing: .08em; text-transform: uppercase; color: #0B1640; background: #FFEDB8; border: 1px solid #F3D58A; border-radius: 999px; padding: 7px 14px"><span style="width: 8px; height: 8px; border-radius: 50%; background: #F39F1B"></span>Are you looking for your dream job?</span>
+<h1 style="margin: 0; font-family: 'Fraunces', serif; font-weight: 800; font-size: clamp(46px, 6.4vw, 88px); line-height: 0.96; letter-spacing: -0.025em; text-wrap: balance">Your first job is <span style="font-style: italic; white-space: nowrap; background: linear-gradient(transparent 58%, #F9C96B 58%); padding: 0 .06em">one call</span> away</h1>
+<p style="margin: 0; font-size: 19px; color: #3A4468; max-width: 31em">We fix your resume, train you for the role, and a real recruiter markets you to hiring managers every day. You show up for the interviews.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="#book" class="gx-btn" style="background: #F39F1B; color: #0B1640; text-decoration: none; font-weight: 700; padding: 16px 24px; border-radius: 14px">Connect with us</a>
+<a href="#tools" class="gx-btn" style="color: #0B1640; text-decoration: none; font-weight: 600; padding: 16px 24px; border-radius: 14px; border: 1.5px solid #0B1640">Try the free tools</a>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 28px; align-items: center; padding-top: 16px; border-top: 1px solid #ECE4D6">
+<div><div style="font-family: 'Fraunces', serif; font-weight: 800; font-size: 32px; line-height: 1.1; color: #0B1640">800+</div><div style="font-size: 14px; color: #5B6483">placements</div></div>
+<div><div style="font-family: 'Fraunces', serif; font-weight: 800; font-size: 32px; line-height: 1.1; color: #0B1640">100+</div><div style="font-size: 14px; color: #5B6483">career experts</div></div>
+<div><div style="font-family: 'Fraunces', serif; font-weight: 800; font-size: 32px; line-height: 1.1; color: #0B1640">4.9 ★</div><div style="font-size: 14px; color: #5B6483">Google, 8 reviews</div></div>
+<div style="display: flex; align-items: center; gap: 10px; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 12px; padding: 7px 12px"><img src="/_blob/7eb8fd21091397b4933aca09650df3d1" alt="U.S. Department of Homeland Security" style="height: 30px; width: auto"><img src="/_blob/b9e20e5db6444743752efa98648947d3" alt="Social Security Administration" style="height: 30px; width: auto"><img src="/_blob/91d49b7b08af83cd23781258e8d43c08" alt="E-Verify" style="height: 20px; width: auto"></div>
+</div>
+</div>
+
+<div class="{{ heroClass }} gx-collage gx-orb" style="position: relative; min-height: 580px; min-width: 0">
+<div aria-hidden="true" class="gx-spin" style="position: absolute; left: calc(50% - 260px); top: calc(50% - 250px); width: 520px; height: 520px; border-radius: 50%; border: 1.5px dashed rgba(11,22,64,.22)"><sc-for list="{{ portals }}" as="p" hint-placeholder-count="6"><span class="gx-wire" style="transform: rotate({{ p.angle }})"></span></sc-for></div>
+<div aria-hidden="true" style="position: absolute; left: calc(50% - 200px); bottom: 0; width: 400px; height: 400px; border-radius: 50%; background: #F39F1B; box-shadow: 0 0 0 26px rgba(243,159,27,.16), 0 0 0 56px rgba(243,159,27,.07)"></div>
+<div style="position: absolute; inset: 0; display: flex; justify-content: center; align-items: flex-end">
+<button type="button" onClick="{{ nextPose }}" aria-label="Tap to see what Charlie and Ellie say next" style="background: none; border: 0; padding: 0; cursor: pointer; display: block">
+<span class="{{ hopClass }}" style="display: block; transform-origin: 50% 100%"><img class="gx-breath" src="{{ pose.src }}" alt="{{ pose.alt }}" style="height: 470px; width: auto; display: block"></span>
+</button>
+</div>
+<div aria-hidden="true" class="gx-spin" style="position: absolute; left: calc(50% - 260px); top: calc(50% - 250px); width: 520px; height: 520px; pointer-events: none">
+<sc-for list="{{ portals }}" as="p" hint-placeholder-count="6"><span style="position: absolute; left: {{ p.left }}; top: {{ p.top }}; transform: translate(-50%, -50%)"><span class="gx-counter" style="display: block; position: relative"><span style="display: flex; align-items: center; gap: 6px; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 999px; padding: 6px 12px; font-size: 13px; font-weight: 700; color: #0B1640; white-space: nowrap; box-shadow: 0 6px 14px rgba(11,22,64,.12)"><span style="width: 8px; height: 8px; border-radius: 50%; background: {{ p.dot }}"></span>{{ p.name }}</span><span class="gx-applied" style="animation-delay: {{ p.delay }}">Applied ✓</span></span></span></sc-for>
+</div>
+<span class="{{ hopClass }}" style="position: absolute; right: 2%; top: 10%; background: #0B1640; color: #FBF7F1; font-weight: 600; font-size: 15px; padding: 10px 14px; border-radius: 16px 16px 16px 4px; max-width: 210px; box-shadow: 0 12px 24px rgba(11,22,64,.2)">{{ pose.line }}</span>
+<div class="gx-float gx-lift" style="position: absolute; left: 0; top: 22%; background: #FFFFFF; color: #0B1640; border-radius: 16px; padding: 12px 14px; box-shadow: 0 14px 30px rgba(11,22,64,.14); display: flex; gap: 10px; align-items: center"><span style="width: 40px; height: 40px; border-radius: 50%; background: conic-gradient(#F39F1B 0 91%, #F1E7D3 91% 100%); display: grid; place-items: center"><span style="width: 30px; height: 30px; border-radius: 50%; background: #FFFFFF; display: grid; place-items: center; font-size: 12px; font-weight: 700">91</span></span><span style="font-size: 14px"><b>ATS score</b><br><span style="color: #5B6483">Example</span></span></div>
+<div class="gx-float gx-lift" style="animation-delay: -2s; position: absolute; left: 2%; bottom: 14%; background: #FFFFFF; color: #0B1640; border-radius: 16px; padding: 12px 14px; box-shadow: 0 14px 30px rgba(11,22,64,.14); font-size: 14px"><b>Interview booked</b><br><span style="color: #5B6483">Thu, 10:30 AM CT</span></div>
+<div class="gx-float gx-lift" style="animation-delay: -3.5s; position: absolute; right: 0; bottom: 22%; background: #FFEDB8; color: #0B1640; border-radius: 16px; padding: 12px 14px; box-shadow: 0 14px 30px rgba(0,0,0,.25); font-size: 14px"><b>Offer letter</b><br>Welcome to the team</div>
+</div>
+</div>
+<div style="position: relative; background: #0B1640; color: #FBF7F1; padding-block: 22px 26px; display: flex; align-items: center; gap: 28px; overflow: hidden">
+<span style="flex-shrink: 0; margin-left: max(28px, calc((100% - 1180px) / 2 + 28px)); background: #F39F1B; color: #0B1640; font-family: 'JetBrains Mono', monospace; font-size: 12.5px; letter-spacing: .1em; padding: 8px 12px; border-radius: 8px; position: relative; z-index: 1">OUR PLACEMENTS</span>
+<div style="overflow: hidden; flex: 1; min-width: 0">
+<div class="gx-track" style="display: flex; gap: 40px; width: max-content; font-family: 'Fraunces', serif; font-weight: 700; font-size: 26px; white-space: nowrap">
+<sc-for list="{{ companies }}" as="c" hint-placeholder-count="12"><span style="display: flex; gap: 40px; align-items: center"><span>{{ c }}</span><span style="color: #F39F1B">✦</span></span></sc-for>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="tools" style="max-width: 1200px; margin: 0 auto; padding-block: 100px 40px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px))">
+<div style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: space-between; align-items: flex-end; margin-bottom: 32px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<span style="align-self: flex-start; background: #0B1640; color: #FFEDB8; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .1em; padding: 6px 12px; border-radius: 8px">FREE TOOLS, NO SIGNUP</span>
+<h2 class="gx-rev" style="margin: 0; font-family: 'Fraunces', serif; font-weight: 800; font-size: clamp(36px, 4.6vw, 60px); line-height: 1; letter-spacing: -0.02em; max-width: 12em">Everything you need, before you pay a rupee or a dollar</h2>
+</div>
+<p style="margin: 0; color: #3A4468; max-width: 24em">Check your resume, browse live openings, track your OPT days and learn for free. Use them as long as you like.</p>
+</div>
+<div class="gx-bento gx-rev" style="display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 18px">
+
+<a href="ResumeScore.dc.html" class="gx-lift" style="grid-column: span 3; position: relative; overflow: hidden; background: #FFEDB8; border-radius: 28px; padding: 28px; text-decoration: none; display: flex; flex-direction: column; gap: 12px; min-height: 340px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .08em">ATS RESUME CHECK</span>
+<span style="font-family: 'Fraunces', serif; font-weight: 800; font-size: 32px; line-height: 1.05; max-width: 9em">Will the ATS even read your resume?</span>
+<span style="color: #3A4468; max-width: 18em">Paste it in and get an honest score in seconds. It runs on your device.</span>
+<span style="display: flex; align-items: center; gap: 14px; background: #FFFFFF; border-radius: 18px; padding: 14px 16px; width: 250px; margin-top: auto; box-shadow: 0 10px 24px rgba(11,22,64,.10)"><span style="width: 62px; height: 62px; border-radius: 50%; background: conic-gradient(#F39F1B 0 82%, #F1E7D3 82% 100%); display: grid; place-items: center"><span style="width: 48px; height: 48px; border-radius: 50%; background: #FFFFFF; display: grid; place-items: center; font-family: 'Fraunces', serif; font-weight: 800; font-size: 18px">82</span></span><span style="font-size: 14px"><b>Example score</b><br>3 fixes found</span></span>
+<img class="gx-bob" src="/_blob/143bac5f777b29a916a7960a05c5321e" alt="" style="position: absolute; right: 8px; bottom: 0; height: 250px; width: auto">
+</a>
+
+<a href="Jobs.dc.html" class="gx-lift" style="grid-column: span 3; position: relative; overflow: hidden; background: #D6E6FB; border-radius: 28px; padding: 28px; text-decoration: none; display: flex; flex-direction: column; gap: 12px; min-height: 340px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .08em">LIVE JOBS</span>
+<span style="font-family: 'Fraunces', serif; font-weight: 800; font-size: 32px; line-height: 1.05; max-width: 10em">Fresh IT openings, refreshed every day</span>
+<span style="color: #3A4468; max-width: 22em">USA, Canada, Australia and remote. Apply on the employer's page, or let a recruiter do it for you.</span>
+<span style="display: grid; gap: 8px; margin-top: auto">
+<span style="display: flex; justify-content: space-between; gap: 10px; background: #FFFFFF; border-radius: 14px; padding: 12px 14px; font-size: 14.5px"><b>Data Engineer</b><span style="color: #5B6483">Remote, US</span></span>
+<span style="display: flex; justify-content: space-between; gap: 10px; background: #FFFFFF; border-radius: 14px; padding: 12px 14px; font-size: 14.5px; margin-left: 24px"><b>QA Automation Engineer</b><span style="color: #5B6483">Dallas, TX</span></span>
+</span>
+</a>
+
+<a href="OptClock.dc.html" class="gx-lift" style="grid-column: span 3; position: relative; overflow: hidden; background: #0B1640; color: #FBF7F1; border-radius: 28px; padding: 26px; text-decoration: none; display: flex; flex-direction: column; gap: 10px; min-height: 300px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .08em; color: #FFEDB8">OPT CLOCK</span>
+<span style="font-family: 'Fraunces', serif; font-weight: 800; font-size: 28px; line-height: 1.05">How many OPT days do you have left?</span>
+<span style="margin-top: auto; display: flex; gap: 8px">
+<span style="background: #16245C; border-radius: 12px; padding: 10px 12px; text-align: center"><span style="display: block; font-family: 'Fraunces', serif; font-weight: 800; font-size: 28px; color: #F39F1B">72</span><span style="font-size: 12px; color: #AEB6D3">days</span></span>
+<span style="background: #16245C; border-radius: 12px; padding: 10px 12px; text-align: center"><span style="display: block; font-family: 'Fraunces', serif; font-weight: 800; font-size: 28px; color: #F39F1B">10</span><span style="font-size: 12px; color: #AEB6D3">weeks</span></span>
+</span>
+<span style="font-size: 12.5px; color: #AEB6D3">Example numbers</span>
+</a>
+
+<a href="Courses.dc.html" class="gx-lift" style="grid-column: span 3; position: relative; overflow: hidden; background: #D5F0E2; border-radius: 28px; padding: 26px; text-decoration: none; display: flex; flex-direction: column; gap: 10px; min-height: 300px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .08em">FREE COURSES</span>
+<span style="font-family: 'Fraunces', serif; font-weight: 800; font-size: 28px; line-height: 1.05">Resume, ATS, LinkedIn and tech skills</span>
+<span style="color: #3A4468; font-size: 15px; max-width: 14em">Short courses. No cost, learn at your own pace.</span>
+<img src="/_blob/2ec16b5cce0c3f38605d099a460fe2f8" alt="" style="position: absolute; right: 10px; bottom: 0; height: 190px; width: auto">
+</a>
+</div>
+</section>
+
+<section id="journey" aria-label="Before and after Growx" style="position: relative; height: 2200px">
+<div style="position: sticky; top: 70px; height: 660px; overflow: hidden; display: flex; flex-direction: column; justify-content: center; gap: 34px">
+<div style="max-width: 1200px; width: 100%; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px">
+<h2 class="gx-rev" style="margin: 0; font-family: 'Fraunces', serif; font-weight: 800; font-size: clamp(36px, 4.6vw, 60px); line-height: 1.02; letter-spacing: -0.02em; max-width: 12em">The job hunt, before and after Growx</h2>
+<p style="margin: 0; color: #3A4468; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: .06em">KEEP SCROLLING &#8594;</p>
+</div>
+<div style="width: 100%">
+<div id="gx-journey-row" style="display: flex; gap: 26px; width: max-content; padding-block: 20px; padding-left: max(16px, calc((100vw - 1200px) / 2 + 16px)); padding-right: 80px; will-change: transform">
+<sc-for list="{{ journey }}" as="s" hint-placeholder-count="8">
+<div class="gx-lift" style="flex: 0 0 300px; height: 380px; position: relative; overflow: hidden; border-radius: 28px; padding: 24px; background: {{ s.bg }}; color: {{ s.fg }}; transform: rotate({{ s.tilt }}); box-shadow: 0 18px 40px rgba(11,22,64,.12); display: flex; flex-direction: column; gap: 16px">
+<div aria-hidden="true" style="position: absolute; right: -60px; top: -60px; width: 180px; height: 180px; border-radius: 50%; border: 28px solid {{ s.ring }}"></div>
+<div style="position: relative; display: flex; justify-content: space-between; align-items: center"><span style="font-family: 'JetBrains Mono', monospace; font-size: 11.5px; letter-spacing: .1em; background: {{ s.tagBg }}; color: {{ s.tagFg }}; padding: 5px 10px; border-radius: 999px">{{ s.tag }}</span><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; opacity: .7">{{ s.n }} / 8</span></div>
+<div style="position: relative; font-family: 'Fraunces', serif; font-weight: 700; font-size: 28px; line-height: 1.1; max-width: 9em">{{ s.text }}</div>
+<div style="position: relative; margin-top: auto; background: {{ s.panel }}; border-radius: 18px; padding: 14px 16px; display: flex; flex-direction: column; gap: 2px">
+<span style="font-family: 'Fraunces', serif; font-weight: 800; font-size: 30px; line-height: 1.05; color: {{ s.kc }}">{{ s.k }}</span>
+<span style="font-size: 14px; opacity: .85">{{ s.kl }}</span>
+</div>
+</div>
+</sc-for>
+</div>
+</div>
+</div>
+</section>
+
+<section id="paths" style="max-width: 1200px; margin: 0 auto; padding-block: 40px 36px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-end; justify-content: space-between">
+<h2 class="gx-rev" style="margin: 0; font-family: 'Fraunces', serif; font-weight: 800; font-size: clamp(36px, 4.6vw, 60px); line-height: 1.02; letter-spacing: -0.02em; max-width: 12em">Pick your path. Start small if that's all you need.</h2>
+<p style="margin: 0; color: #3A4468; max-width: 25em">Every package starts with a free consultation. Charlie or a real person will tell you what's next.</p>
+</section>
+
+<div>
+
+<section class="gx-sticky gx-band" style="position: sticky; top: 64px; background: #FFEDB8; border-radius: 44px 44px 0 0; padding-block: 72px; min-height: 680px; display: flex; flex-direction: column; justify-content: center; box-shadow: 0 -18px 40px rgba(11,22,64,.10); transform-origin: 50% 0; will-change: transform">
+<div class="gx-2col" style="max-width: 1160px; margin: 0 auto; padding-inline: 24px; display: grid; grid-template-columns: 1.05fr 1fr; gap: 48px; align-items: center">
+<div style="display: flex; flex-direction: column; gap: 18px; min-width: 0">
+<span style="align-self: flex-start; background: #0B1640; color: #FFEDB8; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .08em; padding: 6px 12px; border-radius: 8px">FIX MY RESUME</span>
+<h3 style="margin: 0; font-family: 'Fraunces', serif; font-weight: 800; font-size: clamp(42px, 5.4vw, 74px); line-height: 0.98; letter-spacing: -0.025em; text-wrap: balance">Turn your resume into interview calls</h3>
+<p style="margin: 0; color: #3A4468">A resume and LinkedIn built to get past ATS filters and get replies from US recruiters.</p>
+<ul style="margin: 0; padding: 0; list-style: none; display: grid; gap: 10px">
+<li style="display: flex; gap: 10px"><span aria-hidden="true" style="font-weight: 700">✓</span><span><b>ATS-friendly resume rebuild.</b> Written for the roles you want.</span></li>
+<li style="display: flex; gap: 10px"><span aria-hidden="true" style="font-weight: 700">✓</span><span><b>Career discovery session.</b> Goals mapped to realistic US roles.</span></li>
+<li style="display: flex; gap: 10px"><span aria-hidden="true" style="font-weight: 700">✓</span><span><b>Full LinkedIn optimization.</b> Plus a personal branding kit.</span></li>
+</ul>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; padding-top: 4px">
+<a href="#book" class="gx-btn" style="background: #0B1640; color: #FFEDB8; text-decoration: none; font-weight: 600; padding: 14px 20px; border-radius: 14px">Start with my resume</a>
+<a href="ResumeScore.dc.html" class="gx-btn" style="color: #0B1640; text-decoration: none; font-weight: 600; padding: 14px 20px; border-radius: 14px; border: 1.5px solid #0B1640">Free ATS check</a>
+</div>
+</div>
+<div style="position: relative; min-width: 0">
+<div style="background: #FFFFFF; border-radius: 24px; padding: 24px; box-shadow: 0 18px 40px rgba(11,22,64,.10); display: flex; flex-direction: column; gap: 12px; margin-right: 70px">
+<label for="gx-resume" style="font-weight: 600">Free resume check</label>
+<textarea id="gx-resume" rows="5" placeholder="Paste your resume here..." style="width: 100%; border: 1.5px solid #ECE4D6; border-radius: 14px; padding: 14px; font: inherit; font-size: 15px; resize: vertical; background: #FFFCF6"></textarea>
+<button type="button" class="gx-btn" style="align-self: flex-start; background: #F39F1B; color: #0B1640; border: 0; font: inherit; font-weight: 700; padding: 12px 18px; border-radius: 12px; cursor: pointer">Check my resume</button>
+<p style="margin: 0; font-size: 13px; color: #5B6483">Runs on your device. Your resume is never uploaded.</p>
+</div>
+<img class="gx-bob" src="/_blob/a5419dc1d0a68ae45c1f47d753a8bc72" alt="" aria-hidden="true" style="position: absolute; right: -24px; bottom: -72px; height: 300px; width: auto">
+</div>
+</div>
+</section>
+
+<section class="gx-sticky gx-band" style="position: sticky; top: 64px; background: #0B1640; color: #FBF7F1; border-radius: 44px 44px 0 0; padding-block: 72px; min-height: 680px; display: flex; flex-direction: column; justify-content: center; box-shadow: 0 -18px 40px rgba(11,22,64,.18); transform-origin: 50% 0; will-change: transform">
+<div class="gx-2col" style="max-width: 1160px; margin: 0 auto; padding-inline: 24px; display: grid; grid-template-columns: 1.05fr 1fr; gap: 48px; align-items: center">
+<div style="display: flex; flex-direction: column; gap: 18px; min-width: 0">
+<span style="align-self: flex-start; background: #F39F1B; color: #0B1640; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .08em; padding: 6px 12px; border-radius: 8px">FULL PLACEMENT · MOST COMPLETE</span>
+<h3 style="margin: 0; font-family: 'Fraunces', serif; font-weight: 800; font-size: clamp(42px, 5.4vw, 74px); line-height: 0.98; letter-spacing: -0.025em; text-wrap: balance">Turn your OPT days into an offer</h3>
+<p style="margin: 0; color: #C9CFE4">Resume, training, marketing and interviews, all with one team, so nothing falls through the cracks.</p>
+<ul style="margin: 0; padding: 0; list-style: none; display: grid; gap: 10px">
+<li style="display: flex; gap: 10px"><span aria-hidden="true" style="color: #F39F1B; font-weight: 700">✓</span><span><b>Resume, LinkedIn and technical training.</b> 20 days hands-on.</span></li>
+<li style="display: flex; gap: 10px"><span aria-hidden="true" style="color: #F39F1B; font-weight: 700">✓</span><span><b>A dedicated recruiter.</b> Your profile marketed every day.</span></li>
+<li style="display: flex; gap: 10px"><span aria-hidden="true" style="color: #F39F1B; font-weight: 700">✓</span><span><b>Interview prep and mock interviews.</b> Until you feel ready.</span></li>
+<li style="display: flex; gap: 10px"><span aria-hidden="true" style="color: #F39F1B; font-weight: 700">✓</span><span><b>Mentorship after you're hired.</b> We stay with you.</span></li>
+</ul>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; padding-top: 4px">
+<a href="#book" class="gx-btn" style="background: #F39F1B; color: #0B1640; text-decoration: none; font-weight: 700; padding: 14px 20px; border-radius: 14px">Talk to a recruiter</a>
+<a href="#how" class="gx-btn" style="color: #FBF7F1; text-decoration: none; font-weight: 600; padding: 14px 20px; border-radius: 14px; border: 1.5px solid #5B6483">See how it works</a>
+</div>
+</div>
+<div style="position: relative; min-width: 0">
+<div style="background: #16245C; border: 1px solid #2A3A78; border-radius: 24px; padding: 24px; display: flex; flex-direction: column; gap: 12px; margin-right: 90px">
+<label for="gx-days" style="font-weight: 600">How many days are left on your OPT?</label>
+<div style="display: flex; align-items: baseline; gap: 8px"><span style="font-family: 'Fraunces', serif; font-weight: 800; font-size: 56px; line-height: 1; color: #F39F1B">{{ days }}</span><span style="color: #AEB6D3">days, about {{ weeks }} weeks</span></div>
+<input id="gx-days" type="range" min="0" max="365" step="5" value="{{ days }}" onChange="{{ onDays }}">
+<div style="border-top: 1px solid #2A3A78; padding-top: 12px">
+<div style="font-weight: 700; color: #FFEDB8">{{ planTitle }}</div>
+<div style="font-size: 15px; color: #C9CFE4; margin-top: 4px">{{ planBody }}</div>
+</div>
+<p style="margin: 0; font-size: 12.5px; color: #AEB6D3">A rough guide. Your recruiter sets the real plan with you.</p>
+</div>
+<img class="gx-bob" src="/_blob/e44d6e6934a1e95238dfe80bf399a414" alt="" aria-hidden="true" style="position: absolute; right: -24px; bottom: -72px; height: 290px; width: auto">
+</div>
+</div>
+</section>
+
+<section id="courses" class="gx-sticky gx-band" style="position: sticky; top: 64px; background: #D5F0E2; border-radius: 44px 44px 0 0; padding-block: 72px; min-height: 680px; display: flex; flex-direction: column; justify-content: center; box-shadow: 0 -18px 40px rgba(11,22,64,.10); transform-origin: 50% 0; will-change: transform">
+<div class="gx-2col" style="max-width: 1160px; margin: 0 auto; padding-inline: 24px; display: grid; grid-template-columns: 1.05fr 1fr; gap: 48px; align-items: center">
+<div style="display: flex; flex-direction: column; gap: 18px; min-width: 0">
+<span style="align-self: flex-start; background: #0B1640; color: #D5F0E2; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .08em; padding: 6px 12px; border-radius: 8px">TRY FREE FIRST</span>
+<h3 style="margin: 0; font-family: 'Fraunces', serif; font-weight: 800; font-size: clamp(42px, 5.4vw, 74px); line-height: 0.98; letter-spacing: -0.025em; text-wrap: balance">Turn free time into job-ready skills</h3>
+<p style="margin: 0; color: #3A4468">Resume, ATS and LinkedIn mini-courses. No cost, no signup friction. Upgrade to a package anytime.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; padding-top: 4px">
+<a href="Courses.dc.html" class="gx-btn" style="background: #0B1640; color: #D5F0E2; text-decoration: none; font-weight: 600; padding: 14px 20px; border-radius: 14px">Browse free courses</a>
+<a href="#book" class="gx-btn" style="color: #0B1640; text-decoration: none; font-weight: 600; padding: 14px 20px; border-radius: 14px; border: 1.5px solid #0B1640">Book free consultation</a>
+</div>
+</div>
+<div style="background: #FFFFFF; border-radius: 24px; padding: 10px; box-shadow: 0 18px 40px rgba(11,22,64,.10); display: flex; flex-direction: column; min-width: 0">
+<sc-for list="{{ courses }}" as="k" hint-placeholder-count="4">
+<a href="Courses.dc.html" class="gx-btn" style="display: flex; gap: 14px; align-items: center; padding: 14px; border-radius: 16px; text-decoration: none">
+<span style="width: 44px; height: 44px; border-radius: 12px; background: #D5F0E2; display: grid; place-items: center; flex-shrink: 0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0B1640" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"></path><path d="M4 19V5"></path></svg></span>
+<span style="flex: 1; min-width: 0"><span style="display: block; font-weight: 600">{{ k.name }}</span><span style="font-size: 14px; color: #5B6483">{{ k.tag }}</span></span>
+<span aria-hidden="true">→</span>
+</a>
+</sc-for>
+</div>
+</div>
+</section>
+</div>
+
+<section id="how" style="max-width: 1200px; margin: 0 auto; padding-block: 120px 96px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 56px" class="gx-2col">
+<div style="display: flex; flex-direction: column; gap: 16px; min-width: 0">
+<span style="display: flex; align-items: center; gap: 10px; font-family: 'JetBrains Mono', monospace; font-size: 12.5px; letter-spacing: .08em; text-transform: uppercase; color: #5B6483"><span style="width: 26px; height: 1.5px; background: #0B1640"></span>From learning to earning</span>
+<h2 class="gx-rev" style="margin: 0; font-family: 'Fraunces', serif; font-weight: 800; font-size: clamp(36px, 4.6vw, 60px); line-height: 1.02; letter-spacing: -0.02em">Six stages from first call to job offer</h2>
+<p style="margin: 0; color: #3A4468">Every candidate goes through the same steps. You always know where you are and what comes next.</p>
+<img class="gx-hide-sm gx-float" src="/_blob/904b0e692c35683693f088e9e187ae8c" alt="" aria-hidden="true" style="width: 230px; height: auto; margin-top: 10px">
+</div>
+<ol style="margin: 0; padding: 0; list-style: none; position: relative; display: grid; gap: 14px; min-width: 0">
+<span aria-hidden="true" style="position: absolute; left: 25px; top: 28px; bottom: 28px; width: 3px; background: #ECE4D6; border-radius: 3px"></span>
+<span aria-hidden="true" class="gx-fill" style="position: absolute; left: 25px; top: 28px; bottom: 28px; width: 3px; background: #F39F1B; border-radius: 3px"></span>
+<sc-for list="{{ stages }}" as="s" hint-placeholder-count="6">
+<li class="gx-lift" style="position: relative; display: flex; gap: 16px; background: #FFFFFF; border-radius: 20px; padding: 18px 20px 18px 14px; border: 1px solid #ECE4D6">
+<span style="width: 26px; height: 26px; border-radius: 50%; background: #0B1640; color: #FBF7F1; display: grid; place-items: center; font-size: 13px; font-weight: 700; flex-shrink: 0; margin-top: 2px">{{ s.n }}</span>
+<div style="flex: 1; min-width: 0">
+<div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center"><span style="font-weight: 700; font-size: 18px">{{ s.title }}</span><span style="font-family: 'JetBrains Mono', monospace; font-size: 11.5px; background: #FFEDB8; border-radius: 6px; padding: 3px 8px">{{ s.time }}</span></div>
+<div style="font-size: 15px; color: #5B6483; margin-top: 4px">{{ s.body }}</div>
+</div>
+</li>
+</sc-for>
+</ol>
+</section>
+
+<section style="max-width: 1200px; margin: 0 auto; padding-block: 0 96px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px))">
+<div style="background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 32px; padding: clamp(24px, 4vw, 48px); display: flex; flex-direction: column; gap: 22px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; align-items: flex-end">
+<h2 class="gx-rev" style="margin: 0; font-family: 'Fraunces', serif; font-weight: 800; font-size: clamp(30px, 3.4vw, 44px); letter-spacing: -0.02em">Job placement in 11 industries</h2>
+<p style="margin: 0; color: #5B6483; max-width: 28em">From software engineering to healthcare staffing, with employers hiring now.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<sc-for list="{{ industries }}" as="i" hint-placeholder-count="11"><span class="gx-btn" style="border-radius: 999px; padding: 10px 18px; font-weight: 600; background: {{ i.bg }}">{{ i.name }}</span></sc-for>
+</div>
+</div>
+</section>
+
+<section id="reviews" style="max-width: 1200px; margin: 0 auto; padding-block: 24px 96px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px))">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; align-items: flex-end; margin-bottom: 34px">
+<h2 class="gx-rev" style="margin: 0; font-family: 'Fraunces', serif; font-weight: 800; font-size: clamp(36px, 4.6vw, 60px); line-height: 1.02; letter-spacing: -0.02em; max-width: 11em">Real feedback, not stock quotes</h2>
+<div style="display: flex; align-items: center; gap: 10px; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 14px; padding: 10px 16px"><span style="color: #D9820A; letter-spacing: 2px" aria-hidden="true">★★★★★</span><span style="font-weight: 700">4.9 on Google</span><span style="color: #5B6483">8 reviews</span></div>
+</div>
+<div class="gx-rev" style="columns: 3 300px; column-gap: 20px">
+<sc-for list="{{ reviews }}" as="r" hint-placeholder-count="8">
+<figure class="gx-lift" style="break-inside: avoid; margin: 0 0 20px; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; padding: 22px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; justify-content: space-between; align-items: center"><span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .06em; padding: 4px 9px; border-radius: 6px; background: {{ r.tagBg }}">{{ r.tag }}</span><span aria-hidden="true" style="font-family: 'Fraunces', serif; font-size: 40px; line-height: .6; color: #F3C27A">“</span></div>
+<blockquote style="margin: 0; font-size: 16px; line-height: 1.55">{{ r.text }}</blockquote>
+<figcaption style="display: flex; align-items: center; gap: 10px; border-top: 1px solid #F1EADD; padding-top: 12px"><span style="width: 34px; height: 34px; border-radius: 50%; background: {{ r.avBg }}; display: grid; place-items: center; font-weight: 700; font-size: 14px">{{ r.initial }}</span><span style="font-weight: 700; font-size: 14px">{{ r.name }}</span></figcaption>
+</figure>
+</sc-for>
+</div>
+</section>
+
+<section style="padding-left: max(12px, env(safe-area-inset-left, 0px)); padding-right: max(12px, env(safe-area-inset-right, 0px))">
+<div style="background: #E4DDFB; border-radius: 40px; overflow: hidden">
+<div class="gx-2col" style="max-width: 1160px; margin: 0 auto; padding: 64px 24px 0; display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 40px; align-items: end">
+<img class="gx-float" src="/_blob/3404f7445ef9ecc22c0096a35b0955c4" alt="Charlie, the Growx assistant, typing on a laptop" style="height: 400px; width: auto; justify-self: center; margin-bottom: 0">
+<div style="display: flex; flex-direction: column; gap: 16px; padding-bottom: 64px; min-width: 0">
+<span style="align-self: flex-start; background: #0B1640; color: #E4DDFB; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .08em; padding: 6px 12px; border-radius: 8px">MEET CHARLIE AND ELLIE</span>
+<h2 class="gx-rev" style="margin: 0; font-family: 'Fraunces', serif; font-weight: 800; font-size: clamp(36px, 4.6vw, 60px); line-height: 1.02; letter-spacing: -0.02em">Ask Charlie. Or ask a person.</h2>
+<p style="margin: 0; color: #3A4468; max-width: 32em">Charlie and Ellie answer questions about pricing, timelines, visas, live openings and referrals, any hour. When you'd rather talk to someone, a call or WhatsApp chat is one tap away.</p>
+<div style="display: flex; flex-direction: column; gap: 10px; max-width: 470px">
+<div style="align-self: flex-end; background: #0B1640; color: #FBF7F1; border-radius: 18px 18px 4px 18px; padding: 10px 14px; font-size: 15px">How long does the whole process take?</div>
+<div style="align-self: flex-start; background: #FFFFFF; border-radius: 18px 18px 18px 4px; padding: 10px 14px; font-size: 15px">Resume and LinkedIn take 7 to 10 days. Technical training is 20 days. Recruiter marketing and interview prep run alongside until you're placed.</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; padding-top: 4px">
+<button type="button" class="gx-btn" style="background: #F39F1B; color: #0B1640; border: 0; font: inherit; font-weight: 700; padding: 14px 20px; border-radius: 14px; cursor: pointer">Ask Charlie</button>
+<a href="tel:+16282023466" class="gx-btn" style="color: #0B1640; text-decoration: none; font-weight: 600; padding: 14px 20px; border-radius: 14px; border: 1.5px solid #0B1640">Call +1 (628) 202-3466</a>
+<a href="https://wa.me/13026831622" class="gx-btn" style="color: #0B1640; text-decoration: none; font-weight: 600; padding: 14px 20px; border-radius: 14px; border: 1.5px solid #0B1640">WhatsApp us</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="faq" style="max-width: 1200px; margin: 0 auto; padding-block: 104px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 48px" class="gx-2col">
+<h2 class="gx-rev" style="margin: 0; font-family: 'Fraunces', serif; font-weight: 800; font-size: clamp(36px, 4.6vw, 60px); line-height: 1.02; letter-spacing: -0.02em">Questions, answered</h2>
+<div style="display: flex; flex-direction: column; gap: 10px; min-width: 0">
+<sc-for list="{{ faqs }}" as="f" hint-placeholder-count="5">
+<details style="background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 18px; padding: 18px 22px">
+<summary style="display: flex; justify-content: space-between; gap: 16px; font-weight: 700; font-size: 18px"><span>{{ f.q }}</span><span class="gx-plus" aria-hidden="true" style="font-size: 26px; line-height: 1; transition: transform .2s ease; color: #D9820A">+</span></summary>
+<p style="margin: 12px 0 0; color: #3A4468">{{ f.a }}</p>
+</details>
+</sc-for>
+</div>
+</section>
+
+<section id="book" style="padding-left: max(12px, env(safe-area-inset-left, 0px)); padding-right: max(12px, env(safe-area-inset-right, 0px))">
+<div style="background: #F39F1B; border-radius: 40px 40px 0 0; overflow: hidden">
+<div class="gx-2col" style="max-width: 1160px; margin: 0 auto; padding: 72px 24px 0; display: grid; grid-template-columns: 1.3fr 0.7fr; gap: 32px; align-items: end">
+<div style="display: flex; flex-direction: column; gap: 18px; padding-bottom: 56px; min-width: 0">
+<h2 class="gx-rev" style="margin: 0; font-family: 'Fraunces', serif; font-weight: 800; font-size: clamp(40px, 5.4vw, 72px); line-height: 0.98; letter-spacing: -0.025em">Ready to start? Talk to us today.</h2>
+<p style="margin: 0; font-size: 18px; max-width: 30em">Most conversations start on WhatsApp. Send your current resume and target role. No forms, no waiting.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="#book" class="gx-btn" style="background: #0B1640; color: #FBF7F1; text-decoration: none; font-weight: 700; padding: 15px 22px; border-radius: 14px">Connect with us</a>
+<a href="https://wa.me/13026831622" class="gx-btn" style="background: #FFFFFF; color: #0B1640; text-decoration: none; font-weight: 700; padding: 15px 22px; border-radius: 14px">WhatsApp +1 (302) 683-1622</a>
+</div>
+</div>
+<img class="gx-float gx-hide-sm" src="/_blob/a5b96a366e2cdafef76a1dcb2d0a05ae" alt="" aria-hidden="true" style="width: 100%; max-width: 440px; height: auto; justify-self: center; margin-bottom: 10px">
+</div>
+<div style="overflow: hidden; background: #0B1640; padding-block: 14px">
+<div class="gx-track" style="display: flex; gap: 36px; width: max-content; font-family: 'Fraunces', serif; font-weight: 800; font-size: 30px; color: #FBF7F1; white-space: nowrap">
+<sc-for list="{{ taglines }}" as="t" hint-placeholder-count="8"><span style="display: flex; gap: 36px; align-items: center"><span style="background: {{ t.bg }}; color: {{ t.fg }}; padding: {{ t.pad }}; border-radius: 12px">{{ t.text }}</span><span style="color: #F39F1B">✦</span></span></sc-for>
+</div>
+</div>
+</div>
+</section>
+
+<footer style="background: #0B1640; color: #C9CFE4; margin-inline: max(12px, env(safe-area-inset-left, 0px)); font-size: 15px">
+<div style="max-width: 1160px; margin: 0 auto; padding: 64px 24px 40px; display: grid; grid-template-columns: 1.4fr 0.8fr 0.9fr 1.1fr; gap: 40px" class="gx-2col">
+<div style="display: flex; flex-direction: column; gap: 16px; min-width: 0">
+<div style="display: flex; align-items: center; gap: 10px"><span style="width: 40px; height: 40px; border-radius: 11px; background: #16245C; display: grid; place-items: center"><img src="/_blob/656326497462a1ff8d0bca7cd9f312c2" alt="" style="width: 26px; height: auto"></span><span style="font-family: 'Fraunces', serif; font-weight: 800; font-size: 21px; color: #FBF7F1">Growx Tech IT</span></div>
+<p style="margin: 0; max-width: 24em">Career services and job placement across every industry we serve. Empower. Enable. Elevate.</p>
+<div style="display: flex; align-items: center; gap: 16px; background: #FFFFFF; border-radius: 14px; padding: 10px 16px; align-self: flex-start">
+<img src="/_blob/7eb8fd21091397b4933aca09650df3d1" alt="U.S. Department of Homeland Security" style="height: 44px; width: auto">
+<img src="/_blob/b9e20e5db6444743752efa98648947d3" alt="Social Security Administration" style="height: 44px; width: auto">
+<img src="/_blob/91d49b7b08af83cd23781258e8d43c08" alt="E-Verify" style="height: 30px; width: auto">
+</div>
+<div style="display: flex; gap: 10px">
+<a href="https://www.linkedin.com/company/growx-tech-it/" aria-label="LinkedIn" class="gx-btn" style="width: 40px; height: 40px; border-radius: 12px; background: #16245C; display: grid; place-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FBF7F1" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 10v8M6 6v.01M10 18v-8M10 13.5a3.5 3.5 0 0 1 7 0V18"></path></svg></a>
+<a href="https://www.instagram.com/growxtechit" aria-label="Instagram" class="gx-btn" style="width: 40px; height: 40px; border-radius: 12px; background: #16245C; display: grid; place-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FBF7F1" stroke-width="2" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.2" cy="6.8" r=".8" fill="#FBF7F1"></circle></svg></a>
+<a href="https://www.facebook.com/profile.php?id=61577015033497" aria-label="Facebook" class="gx-btn" style="width: 40px; height: 40px; border-radius: 12px; background: #16245C; display: grid; place-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FBF7F1" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M15 4h-2.5A3.5 3.5 0 0 0 9 7.5V10H7v3.5h2V21h3.5v-7.5H15l.5-3.5h-3V8a1 1 0 0 1 1-1H15z"></path></svg></a>
+<a href="https://x.com/growxtechit" aria-label="X" class="gx-btn" style="width: 40px; height: 40px; border-radius: 12px; background: #16245C; display: grid; place-items: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FBF7F1" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 4l16 16M20 4L4 20"></path></svg></a>
+<a href="https://wa.me/13026831622" aria-label="WhatsApp" class="gx-btn" style="width: 40px; height: 40px; border-radius: 12px; background: #16245C; display: grid; place-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FBF7F1" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.7 7.1L4 20l1.1-4.1A8 8 0 1 1 20 12z"></path><path d="M9 9.5c.3 1.8 1.7 3.6 3.5 4.5l1.2-1 1.8.8"></path></svg></a>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .1em; color: #F39F1B">EXPLORE</span>
+<a href="Services.dc.html" style="color: #FBF7F1; text-decoration: none">Services</a><a href="Locations.dc.html" style="color: #FBF7F1; text-decoration: none">Locations</a><a href="Referral.dc.html" style="color: #FBF7F1; text-decoration: none">Referral program</a><a href="Blog.dc.html" style="color: #FBF7F1; text-decoration: none">Blog</a><a href="Contact.dc.html" style="color: #FBF7F1; text-decoration: none">Contact</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .1em; color: #F39F1B">FREE TOOLS</span>
+<sc-for list="{{ tools }}" as="t" hint-placeholder-count="5"><a href="{{ t.href }}" style="color: #FBF7F1; text-decoration: none">{{ t.name }}</a></sc-for>
+</div>
+<div style="display: flex; flex-direction: column; gap: 14px; min-width: 0">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .1em; color: #F39F1B">REACH US</span>
+<span style="color: #FBF7F1; line-height: 1.7">+1 (628) 202-3466<br>WhatsApp +1 (302) 683-1622<br>hi@growxtech-it.us</span>
+<label for="gx-news" style="font-weight: 600; color: #FBF7F1">Job market updates, once a week</label>
+<div style="display: flex; gap: 8px"><input id="gx-news" type="email" placeholder="you@email.com" style="flex: 1; min-width: 0; background: #16245C; border: 1px solid #2A3A78; color: #FBF7F1; border-radius: 12px; padding: 11px 12px; font: inherit; font-size: 15px"><button type="button" style="background: #F39F1B; color: #0B1640; border: 0; border-radius: 12px; padding: 0 16px; font: inherit; font-weight: 700; cursor: pointer">Subscribe</button></div>
+</div>
+</div>
+<div style="max-width: 1160px; margin: 0 auto; padding: 0 24px 36px; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px">
+<sc-for list="{{ offices }}" as="o" hint-placeholder-count="3">
+<div style="border: 1px solid #22306A; border-radius: 16px; padding: 14px 16px; font-size: 14px"><b style="color: #FBF7F1">{{ o.country }}</b><br>{{ o.addr }}</div>
+</sc-for>
+</div>
+<div style="max-width: 1160px; margin: 0 auto; padding: 18px 24px 26px; border-top: 1px solid #22306A; display: flex; flex-wrap: wrap; gap: 12px 24px; justify-content: space-between; font-size: 13.5px; color: #8E98BC">
+<span>© 2026 Growx Tech IT LLC. All rights reserved.</span>
+<span style="display: flex; gap: 20px"><a href="https://growxtech-it.us/privacy-policy" style="color: #C9CFE4">Privacy policy</a><a href="Contact.dc.html" style="color: #C9CFE4">Contact</a></span>
+</div>
+</footer>
+
+<sc-if value="{{ showBuddy }}" hint-placeholder-val="{{ false }}">
+<div style="position: fixed; right: max(12px, env(safe-area-inset-right, 0px)); bottom: max(8px, env(safe-area-inset-bottom, 0px)); z-index: 40; display: flex; align-items: flex-end; gap: 4px; pointer-events: none">
+<span class="{{ buddyHop }} gx-bub" style="background: #0B1640; color: #FBF7F1; font-size: 14px; padding: 9px 13px; border-radius: 14px 14px 4px 14px; max-width: 200px; margin-bottom: 96px; box-shadow: 0 12px 24px rgba(11,22,64,.25)">{{ buddy.line }}</span>
+<button type="button" onClick="{{ openChat }}" aria-label="Ask Charlie" style="pointer-events: auto; background: none; border: 0; padding: 0; cursor: pointer"><span class="{{ buddyHop }}" style="display: block; transform-origin: 50% 100%"><img class="gx-breath gx-bimg" src="{{ buddy.src }}" alt="" style="height: 150px; width: auto; display: block"></span></button>
+</div>
+</sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":11000}}'>
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { days: 120, introDone: false, introTick: 0, pose: 0, hop: false, buddy: 0, buddyHop: false, showBuddy: false }; }
+  componentDidMount() {
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) { this.setState({ introDone: true }); }
+    this.t = setTimeout(() => this.setState({ introDone: true }), 5600);
+    this.sc = setInterval(() => {
+      var k = this.state.introTick + 1;
+      this.setState({ introTick: k });
+      if (k >= 80) clearInterval(this.sc);
+    }, 45);
+    this.cy = setInterval(() => this.nextPose(), 2800);
+    this.onScroll = () => {
+      var ids = ['tools', 'paths', 'how', 'reviews', 'faq', 'book'];
+      var idx = 0;
+      ids.forEach((id, i) => {
+        var el = document.getElementById(id);
+        if (el && el.getBoundingClientRect().top < window.innerHeight * 0.6) idx = i;
+      });
+      var j = document.getElementById('journey'), row = document.getElementById('gx-journey-row');
+      if (j && row) {
+        var r = j.getBoundingClientRect();
+        var p = Math.min(1, Math.max(0, -(r.top - 70) / (j.offsetHeight - 660)));
+        var max = Math.max(0, row.scrollWidth - row.parentNode.clientWidth);
+        row.style.transform = 'translateX(' + Math.round(-p * max) + 'px)';
+      }
+      var bands = document.querySelectorAll('.gx-band');
+      for (var a = 0; a < bands.length; a++) { bands[a].style.top = Math.min(64, window.innerHeight - bands[a].offsetHeight) + 'px'; }
+      for (var b = 0; b < bands.length - 1; b++) {
+        var cur = bands[b], h = cur.offsetHeight || 1;
+        var t0 = parseFloat(cur.style.top) || 64;
+        var q = Math.min(1, Math.max(0, (t0 + h - bands[b + 1].getBoundingClientRect().top) / h));
+        cur.style.transform = 'scale(' + (1 - 0.07 * q).toFixed(4) + ')';
+        cur.style.filter = 'brightness(' + (1 - 0.35 * q).toFixed(3) + ')';
+      }
+      var show = window.scrollY > 650;
+      if (idx !== this.state.buddy || show !== this.state.showBuddy) {
+        this.setState((st) => ({ buddy: idx, buddyHop: idx !== st.buddy ? !st.buddyHop : st.buddyHop, showBuddy: show }));
+      }
+    };
+    this.closeMenus = (e) => {
+      var open = document.querySelectorAll('details.gx-menu[open]');
+      for (var m = 0; m < open.length; m++) { if (e && e.type === 'scroll' && open[m].classList.contains('gx-mnav')) continue; if (e && e.target && e.target.closest && e.target.closest('.gx-mpanel a')) { open[m].removeAttribute('open'); continue; } if (!e || e.type === 'scroll' || !open[m].contains(e.target)) open[m].removeAttribute('open'); }
+    };
+    this.menuToggle = (e) => {
+      var d = e.target.closest && e.target.closest('details.gx-menu');
+      if (!d) return;
+      var all = document.querySelectorAll('details.gx-menu[open]');
+      for (var n = 0; n < all.length; n++) { if (all[n] !== d) all[n].removeAttribute('open'); }
+    };
+    document.addEventListener('click', this.closeMenus);
+    document.addEventListener('click', this.menuToggle);
+    window.addEventListener('scroll', this.closeMenus, { passive: true });
+    window.addEventListener('scroll', this.onScroll, { passive: true });
+    window.addEventListener('resize', this.onScroll);
+    setTimeout(this.onScroll, 100);
+  }
+  componentWillUnmount() {
+    clearTimeout(this.t); clearTimeout(this.s0); clearInterval(this.sc); clearInterval(this.cy);
+    window.removeEventListener('scroll', this.onScroll);
+    window.removeEventListener('scroll', this.closeMenus);
+    document.removeEventListener('click', this.closeMenus);
+    document.removeEventListener('click', this.menuToggle);
+    window.removeEventListener('resize', this.onScroll);
+  }
+  nextPose() { this.setState((st) => ({ pose: (st.pose + 1) % 4, hop: !st.hop })); }
+  board() {
+    var k = this.state.introTick, A = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ#%&';
+    return ['MICROSOFT', 'ORACLE', 'BOEING', 'SALESFORCE', 'WELLS FARGO', 'PWC'].map((name, r) => {
+      var s = (name + '           ').slice(0, 11);
+      var start = r * 5;
+      var cells = s.split('').map((ch, i) => {
+        var shown = k >= start + i * 0.7 + 3 ? ch : (k >= start ? A[(k * 7 + i * 13 + r * 5) % A.length] : ' ');
+        return { ch: shown === ' ' ? ' ' : shown };
+      });
+      var done = k >= start + 11;
+      return { cells: cells, status: done ? 'PLACED' : '· · ·', bg: done ? '#F39F1B' : '#16245C', fg: done ? '#0B1640' : '#5B6483' };
+    });
+  }
+  inbox() {
+    var k = this.state.introTick;
+    var S = { mark: '+', bg: '#D6E6FB', fg: '#0B1640', tc: '#0B1640' };
+    var D = { mark: '✓', bg: '#F1EADD', fg: '#5B6483', tc: '#0B1640' };
+    var R = { mark: '✕', bg: '#FCE1DC', fg: '#B4231A', tc: '#B4231A' };
+    var all = [
+      [2, S, 'Interview scheduled', 'Data Engineer, Tue 10:00 AM', '9:02', '-0.8deg'],
+      [11, D, 'Interview done', 'Thanks for your time. We will be in touch.', '11:40', '0.6deg'],
+      [20, R, 'Rejected', 'We decided to move forward with other candidates.', '4:15', '-0.4deg'],
+      [29, S, 'Interview scheduled', 'QA Automation Engineer, Thu 2:30 PM', '9:18', '0.8deg'],
+      [38, D, 'Interview done', 'Final round complete.', '3:05', '-0.6deg'],
+      [47, R, 'Rejected', 'The position has been filled.', '6:47', '0.4deg']
+    ];
+    return all.filter((m) => k >= m[0]).map((m) => ({ mark: m[1].mark, bg: m[1].bg, fg: m[1].fg, tc: m[1].tc, title: m[2], sub: m[3], when: m[4], tilt: m[5] }));
+  }
+  renderVals() {
+    var d = this.state.days;
+    var plan;
+    if (d >= 180) plan = ['You have time to do this properly.', 'Rebuild your resume and LinkedIn first, then take the full 20 days of training before marketing starts.'];
+    else if (d >= 90) plan = ['Start this week.', 'Resume first. Training and recruiter marketing can run side by side so no days are lost.'];
+    else if (d >= 30) plan = ['Move fast.', 'We fix your resume in days and start marketing your profile right away, with interview prep alongside.'];
+    else plan = ['Talk to a recruiter today.', 'Book the free call now. A recruiter will tell you honestly what is still realistic.'];
+    var co = ['Lockheed Martin','Microsoft','EY','Marriott International','Grand Canyon Education','Cigna','Starbucks','Jacobs','C.H. Robinson','Fidelity','NextEra Energy','Boeing','Oracle','Booz Allen Hamilton','United Airlines','2U','UnitedHealth Group','Costco','CBRE','Union Pacific','Wells Fargo','Duke Energy','Raytheon','Salesforce','PwC','Hyatt','Chegg','HCA Healthcare','Lowe’s','AECOM','UPS','Bank of America','Chevron'];
+    var tl = ['Resume','Interview','Training','Assessment','Screening','Tech interview','HR call','Background check','Selected'].map(function (w) { var hi = w === 'Selected'; return { text: hi ? 'Selected ✓' : w, bg: hi ? '#F39F1B' : 'transparent', fg: hi ? '#0B1640' : '#FBF7F1', pad: hi ? '2px 16px' : '0' }; });
+    var pal = ['#FFEDB8','#D6E6FB','#D5F0E2','#E4DDFB'];
+    var ind = ['Information Technology','Education','Banking and Finance','Healthcare','Engineering','Manufacturing','Retail and E-commerce','Legal and Compliance','Logistics and Supply Chain','Hospitality and Travel','Construction and Real Estate'];
+    var img = { cWave: '/_blob/1c10e117990bb359c784587030327721', cThink: '/_blob/3510f6816abf6cf3e55bd018ca73e806', cThumbs: '/_blob/472701832a1d1cb1c3c00f7a151cfe14', gIdea: '/_blob/e9f663c9f1643201367455e3b4b6d674', gHi: '/_blob/55cddeec8dfea7864f5ab4d209d3fb04' };
+    img.grad = img.cThumbs; img.solve = img.cThink; img.learn = img.gIdea; img.build = img.cWave; img.wave = img.gHi;
+    return {
+      showIntro: !this.state.introDone,
+      heroClass: this.state.introDone ? 'gx-in' : 'gx-hidden',
+      portals: [['LinkedIn', '#0A66C2'], ['Indeed', '#2557A7'], ['Dice', '#CC0000'], ['Glassdoor', '#0CAA41'], ['ZipRecruiter', '#4A9B3A'], ['Monster', '#6E46AE']].map(function (p, i) { var a = -90 + i * 60, r = a * Math.PI / 180; return { name: p[0], dot: p[1], angle: a + 'deg', left: Math.round(260 + 260 * Math.cos(r)) + 'px', top: Math.round(260 + 260 * Math.sin(r)) + 'px', delay: (i * 0.27).toFixed(2) + 's' }; }),
+      msgs: this.inbox(),
+      inboxCount: this.inbox().length + (this.state.introTick >= 60 ? 1 : 0),
+      showSelected: this.state.introTick >= 60,
+      showGrumpy: this.state.introTick >= 18 && this.state.introTick < 60,
+      listOpacity: this.state.introTick >= 60 ? '0.35' : '1',
+      listBlur: this.state.introTick >= 60 ? '2px' : '0px',
+      confetti: Array.from({ length: 30 }, (_, i) => ({ x: ((i * 37) % 100) + '%', w: (6 + (i % 3) * 3) + 'px', bg: ['#F39F1B', '#0B1640', '#7FB2F0', '#3DBE8B'][i % 4], d: (1.6 + (i % 5) * 0.3) + 's', delay: ((i % 7) * 0.09) + 's' })),
+      pose: [
+        { src: img.cWave, alt: 'Charlie waving hello', line: 'Hi, I’m Charlie. Tap me!' },
+        { src: img.gIdea, alt: 'Ellie with an idea', line: 'I’m Ellie. Idea: check your ATS score first.' },
+        { src: img.cThink, alt: 'Charlie thinking', line: 'How many OPT days do you have left?' },
+        { src: img.gHi, alt: 'Ellie waving hello', line: 'Hi from Ellie! We’re here for you, any time.' }
+      ][this.state.pose],
+      hopClass: this.state.hop ? 'gx-hopA' : 'gx-hopB',
+      nextPose: () => this.nextPose(),
+      buddy: [
+        { src: img.cThumbs, line: 'Try a free tool. No signup needed.' },
+        { src: img.cThumbs, line: 'Not sure which path fits? Ask me.' },
+        { src: img.cThumbs, line: 'Six steps. I’ll walk you through.' },
+        { src: img.cThumbs, line: 'Real people, real offers.' },
+        { src: img.cThumbs, line: 'Still have a question? Tap me.' },
+        { src: img.cThumbs, line: 'Let’s get you that first call.' }
+      ][this.state.buddy],
+      buddyHop: this.state.buddyHop ? 'gx-hopA' : 'gx-hopB',
+      showBuddy: this.state.showBuddy && this.state.introDone,
+      openChat: () => { var el = document.getElementById('book'); if (el) el.scrollIntoView({ behavior: 'smooth' }); },
+      skipIntro: () => this.setState({ introDone: true }),
+      days: d,
+      weeks: Math.round(d / 7),
+      planTitle: plan[0],
+      planBody: plan[1],
+      onDays: (e) => this.setState({ days: Number(e.target.value) }),
+      companies: co.concat(co),
+      taglines: tl.concat(tl, tl, tl),
+      tools: [
+        { name: 'ATS resume check', short: 'Score your resume in seconds', href: 'ResumeScore.dc.html', bg: '#FFEDB8', mark: 'A' },
+        { name: 'Live jobs', short: 'Fresh IT openings every day', href: 'Jobs.dc.html', bg: '#D6E6FB', mark: 'J' },
+        { name: 'OPT clock', short: 'Count the days you have left', href: 'OptClock.dc.html', bg: '#0B1640; color: #F39F1B', mark: 'O' },
+        { name: 'Free courses', short: 'Resume, ATS, LinkedIn, tech', href: 'Courses.dc.html', bg: '#D5F0E2', mark: 'C' }      ],
+      services: [
+        { n: '1', bg: '#FFEDB8', name: 'Resume Writing & LinkedIn Optimization', short: 'ATS-friendly resume and a LinkedIn makeover' },
+        { n: '2', bg: '#D6E6FB', name: 'Recruiter-Led Profile Marketing', short: 'A recruiter markets your profile every day' },
+        { n: '3', bg: '#D5F0E2', name: 'Technical Training for Job Roles', short: '20 days of hands-on projects' },
+        { n: '4', bg: '#E4DDFB', name: 'Interview Preparation & Mock Interviews', short: 'Mock rounds until you feel ready' },
+        { n: '5', bg: '#F6E3DF', name: 'Background Verification', short: 'Get ready for employer background checks' }
+      ],
+      journey: [
+        { n: 1, tag: 'BEFORE', text: 'Hundreds of applications. Then silence.', bg: '#ECE6F5', fg: '#0B1640', tilt: '-2deg', ring: 'rgba(11,22,64,.06)', tagBg: '#FFFFFF', tagFg: '#0B1640', panel: 'rgba(255,255,255,.7)', k: 'No reply', kc: '#6B7393', kl: 'Applied, applied, applied' },
+        { n: 2, tag: 'BEFORE', text: 'A resume the ATS quietly throws away.', bg: '#F8E4DE', fg: '#0B1640', tilt: '1.5deg', ring: 'rgba(180,35,26,.07)', tagBg: '#FFFFFF', tagFg: '#0B1640', panel: 'rgba(255,255,255,.7)', k: 'Filtered out', kc: '#B4231A', kl: 'Before a human ever saw it' },
+        { n: 3, tag: 'BEFORE', text: 'And the OPT clock ticking in the background.', bg: '#E2EBE8', fg: '#0B1640', tilt: '-1deg', ring: 'rgba(11,22,64,.06)', tagBg: '#FFFFFF', tagFg: '#0B1640', panel: 'rgba(255,255,255,.7)', k: 'Tick, tick', kc: '#0B1640', kl: 'Every week counts' },
+        { n: 4, tag: 'THEN', text: 'One free call with a career advisor.', bg: '#0B1640', fg: '#FBF7F1', tilt: '2deg', ring: 'rgba(243,159,27,.22)', tagBg: '#F39F1B', tagFg: '#0B1640', panel: 'rgba(251,247,241,.10)', k: 'Free', kc: '#F39F1B', kl: 'Goals mapped to real US roles' },
+        { n: 5, tag: 'AFTER', text: 'A resume and LinkedIn rebuilt for US recruiters.', bg: '#FFEDB8', fg: '#0B1640', tilt: '-1.5deg', ring: 'rgba(243,159,27,.25)', tagBg: '#0B1640', tagFg: '#FFEDB8', panel: 'rgba(255,255,255,.7)', k: '7 to 10 days', kc: '#0B1640', kl: 'Resume and LinkedIn ready' },
+        { n: 6, tag: 'AFTER', text: 'Hands-on technical training for your role.', bg: '#D6E6FB', fg: '#0B1640', tilt: '1deg', ring: 'rgba(11,22,64,.07)', tagBg: '#0B1640', tagFg: '#D6E6FB', panel: 'rgba(255,255,255,.7)', k: '20 days', kc: '#0B1640', kl: 'Real projects and assessments' },
+        { n: 7, tag: 'AFTER', text: 'A recruiter marketing you every single day.', bg: '#D5F0E2', fg: '#0B1640', tilt: '-2deg', ring: 'rgba(21,122,82,.10)', tagBg: '#0B1640', tagFg: '#D5F0E2', panel: 'rgba(255,255,255,.7)', k: 'Up to 100', kc: '#157A52', kl: 'Targeted applications a day' },
+        { n: 8, tag: 'FINALLY', text: 'The offer letter. Yours.', bg: '#F39F1B', fg: '#0B1640', tilt: '1.5deg', ring: 'rgba(255,255,255,.25)', tagBg: '#0B1640', tagFg: '#FFEDB8', panel: 'rgba(255,255,255,.55)', k: 'Selected', kc: '#0B1640', kl: 'Welcome to the team' }
+      ],
+      journeyOld: [
+        { tag: 'BEFORE', text: 'Hundreds of applications. Then silence.', bg: '#E7E3EE', fg: '#0B1640', tilt: '-2deg', img: img.solve },
+        { tag: 'BEFORE', text: 'A resume the ATS quietly throws away.', bg: '#E7E3EE', fg: '#0B1640', tilt: '1.5deg', img: img.build },
+        { tag: 'BEFORE', text: 'And the OPT clock ticking in the background.', bg: '#E7E3EE', fg: '#0B1640', tilt: '-1deg', img: img.solve },
+        { tag: 'THEN', text: 'One free call with a career advisor.', bg: '#0B1640', fg: '#FBF7F1', tilt: '2deg', img: img.wave },
+        { tag: 'AFTER', text: 'A resume and LinkedIn rebuilt in 7 to 10 days.', bg: '#FFEDB8', fg: '#0B1640', tilt: '-1.5deg', img: img.learn },
+        { tag: 'AFTER', text: '20 days of hands-on technical training.', bg: '#D6E6FB', fg: '#0B1640', tilt: '1deg', img: img.build },
+        { tag: 'AFTER', text: 'A recruiter marketing you every single day.', bg: '#D5F0E2', fg: '#0B1640', tilt: '-2deg', img: img.learn },
+        { tag: 'FINALLY', text: 'The offer letter. Yours.', bg: '#F39F1B', fg: '#0B1640', tilt: '1.5deg', img: img.grad }
+      ],
+      courses: [
+        { name: 'Using AI tools in your job search', tag: 'Job search' },
+        { name: 'Video interview tips', tag: 'Interviews' },
+        { name: 'Zero trust security fundamentals', tag: 'Tech skills' },
+        { name: 'Vue.js basics', tag: 'Tech skills' }
+      ],
+      stages: [
+        { n: 1, title: 'Free career consultation', time: '1–2 days', body: 'A career advisor maps your goals and technical strengths to realistic target roles in the US job market.' },
+        { n: 2, title: 'Resume writing and LinkedIn optimization', time: '7–10 days', body: 'An ATS-friendly resume rebuild and a LinkedIn makeover built to get responses from US recruiters.' },
+        { n: 3, title: 'Recruiter-led profile marketing', time: 'Ongoing', body: 'A dedicated recruiter promotes your profile to targeted employers, staffing partners and hiring networks.' },
+        { n: 4, title: 'Technical training for IT roles', time: '20 days', body: 'Hands-on workshops, real projects and assessments that close skill gaps before interviews begin.' },
+        { n: 5, title: 'Interview preparation and mock interviews', time: 'Ongoing', body: 'Structured mock interviews, scheduling and behavioral coaching until you are confident.' },
+        { n: 6, title: 'Career mentorship after placement', time: 'Ongoing', body: 'Long-term mentorship and career tracking that continues after you sign the offer letter.' }
+      ],
+      industries: ind.map((n, i) => ({ name: n, bg: pal[i % 4] })),
+      reviews: [
+        { tag: 'GOOGLE REVIEW', tagBg: '#FFEDB8', avBg: '#FFEDB8', initial: 'S', name: 'Shubh Vyas', text: '“Excellent career coaching and resume services! The team at Growx Tech-IT is professional, knowledgeable, and truly cares about helping you succeed. Their guidance has been invaluable in advancing my career and improving my job applications.”' },
+        { tag: 'GOOGLE REVIEW', tagBg: '#FFEDB8', avBg: '#D6E6FB', initial: 'P', name: 'Priya Joshi', text: '“As a recent graduate, I had no idea how to present my skills effectively. Growx Tech-IT helped me build a strong resume and guided me step by step on how to approach job applications. Their career coaching boosted my confidence, and I landed my first job faster than I expected.”' },
+        { tag: 'GOOGLE REVIEW', tagBg: '#FFEDB8', avBg: '#D5F0E2', initial: 'D', name: 'Darshi Dholariya', text: '“Best option for H4 visa holders to find great opportunities! When I enrolled my profile, I was feeling stuck in my career, but it turned out to be totally worth it. The team guided me at every step and helped me land a perfect opportunity.”' },
+        { tag: 'GOOGLE REVIEW', tagBg: '#FFEDB8', avBg: '#E4DDFB', initial: 'H', name: 'Hetshree Vyas', text: '“Very professional team with very good job opportunities. My brother even got a job within 20 days in the US after connecting with the Growx team! Happy with the service.”' },
+        { tag: 'GOOGLE REVIEW', tagBg: '#FFEDB8', avBg: '#FFEDB8', initial: 'M', name: 'Montu Parmar', text: '“Had a great experience with Growx Tech. Friendly staff, quality work, and excellent support. Highly recommended!”' },
+        { tag: 'CLIENT', tagBg: '#D6E6FB', avBg: '#D6E6FB', initial: 'A', name: 'AIMBYS SOLUTIONS', text: '“Working with Growx Tech IT for our C2C hiring needs has been a game-changer. Their team understood our requirements quickly and made onboarding smooth.”' },
+        { tag: 'CLIENT', tagBg: '#D6E6FB', avBg: '#D5F0E2', initial: 'T', name: 'TAVISH INFOTECH', text: '“The AI software developed by Growx Tech IT exceeded our expectations, deep technical expertise and timely delivery.”' },
+        { tag: 'CLIENT', tagBg: '#D6E6FB', avBg: '#E4DDFB', initial: '1', name: '100 HIRES', text: '“They built us a custom Applicant Tracking System that fits our process perfectly. It’s saved us hours of manual work.”' }
+      ],
+      faqs: [
+        { q: 'How does Growx Tech IT help me get a US IT job?', a: 'We rebuild your resume and LinkedIn, train you for the role, prepare you for interviews, and a dedicated recruiter markets your profile directly to hiring managers.' },
+        { q: 'How long does the whole process take?', a: 'Resume and LinkedIn take 7 to 10 days and technical training takes 20 days. Recruiter marketing and interview prep continue until you are placed.' },
+        { q: 'What does resume writing and LinkedIn optimization cost?', a: 'Every package starts with a free consultation. Ask Charlie or message us on WhatsApp for the exact breakdown.' },
+        { q: 'Which industries do you place candidates in?', a: 'Eleven, including Information Technology, Healthcare, Banking and Finance, Engineering, Education and Logistics.' },
+        { q: 'How do I get started?', a: 'Book a free call, or send your current resume and target role on WhatsApp at +1 (302) 683-1622.' }
+      ],
+      offices: [
+        { country: 'USA', addr: 'Growx Tech IT LLC, 30 N Gould St, Sheridan, Wyoming 82801' },
+        { country: 'Australia', addr: 'Growx Tech IT LLC, Level 36, Gateway, 1 Macquarie Place, Sydney 2000' },
+        { country: 'India', addr: 'Growx Tech IT LLC, C-706, Siddhi Vinayak Towers, Sarkhej Gandhinagar Hwy, Makarba, Ahmedabad, Gujarat 380051' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

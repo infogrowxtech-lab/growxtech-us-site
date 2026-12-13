@@ -9,8 +9,8 @@
   var TEL    = C.TEL || '+16282023466';
   var TEL_D  = C.TEL_DISPLAY || '+1 (628) 202-3466';
   var EMAIL  = C.EMAIL || 'hi@growxtech-it.us';
-  var AVATAR = '/assets/grobo-avatar.webp';
-  var BODY   = '/assets/grobo-solve.webp';
+  var AVATAR = '/assets/gx/charlie-wave.webp';
+  var BODY   = '/assets/gx/charlie-wave.webp';
 
   /* ============================================================ helpers */
   function wa(text) {

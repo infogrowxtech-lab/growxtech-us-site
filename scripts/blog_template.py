@@ -176,7 +176,10 @@ def render_post(post, sources_html):
     """post: dict with slug, title, title_tag, category, date_iso, date_display,
     read_time, meta_desc, og_desc, h1, lede, body, cta_h2, cta_p, cta_href, cta_label.
     sources_html: pre-built <li><a ...>...</a></li> string (one per line)."""
-    return PAGE.format(sources=sources_html, **post)
+    # PAGE is the content source; the live page uses the light design.
+    from design_convert import to_new_design
+    meta = {k: post.get(k) for k in ("slug", "title", "category", "date_iso", "date_display", "read_time")}
+    return to_new_design(PAGE.format(sources=sources_html, **post), post["slug"] + ".html", meta)
 
 
 def build_sources_html(sources):

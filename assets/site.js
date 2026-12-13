@@ -1,0 +1,92 @@
+/* Growx Tech IT, shared behaviour for the light design: header menus,
+   newsletter signup and Netlify form posting. */
+(function () {
+  'use strict';
+  var GX = window.GX = window.GX || {};
+
+  // Post a Netlify form (registered by a hidden static form on the page).
+  GX.postForm = function (name, data) {
+    var body = ['form-name=' + encodeURIComponent(name)];
+    Object.keys(data || {}).forEach(function (k) {
+      body.push(encodeURIComponent(k) + '=' + encodeURIComponent(data[k] == null ? '' : data[k]));
+    });
+    return fetch('/', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: body.join('&')
+    }).then(function (r) { if (!r.ok) throw new Error('bad status ' + r.status); return r; });
+  };
+
+  GX.validEmail = function (v) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(String(v || '').trim()); };
+
+  function closeMenus(e) {
+    var open = document.querySelectorAll('details.gx-menu[open]');
+    for (var m = 0; m < open.length; m++) {
+      if (e && e.type === 'scroll' && open[m].classList.contains('gx-mnav')) continue;
+      if (e && e.target && e.target.closest && e.target.closest('.gx-mpanel a')) { open[m].removeAttribute('open'); continue; }
+      if (!e || e.type === 'scroll' || !open[m].contains(e.target)) open[m].removeAttribute('open');
+    }
+  }
+  function menuToggle(e) {
+    var d = e.target.closest && e.target.closest('details.gx-menu');
+    if (!d) return;
+    var all = document.querySelectorAll('details.gx-menu[open]');
+    for (var n = 0; n < all.length; n++) { if (all[n] !== d) all[n].removeAttribute('open'); }
+  }
+  // Pages driven by the design runtime wire these themselves.
+  if (!document.getElementById('dc-tpl')) {
+    document.addEventListener('click', closeMenus);
+    document.addEventListener('click', menuToggle);
+    window.addEventListener('scroll', closeMenus, { passive: true });
+  }
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeMenus(); });
+
+  // Footer newsletter: email field #gx-news and the button beside it.
+  function note(after, text, ok) {
+    var n = after.parentNode.querySelector('.gx-news-note');
+    if (!n) {
+      n = document.createElement('p');
+      n.className = 'gx-news-note';
+      n.setAttribute('role', 'status');
+      n.style.cssText = 'margin:6px 0 0;font-size:14px';
+      after.parentNode.appendChild(n);
+    }
+    n.style.color = ok ? '#157A52' : '#B4231A';
+    n.textContent = text;
+  }
+  function subscribe(input, btn) {
+    var email = input.value.trim();
+    if (!GX.validEmail(email)) { note(btn.parentNode, 'Please enter a valid email address.', false); input.focus(); return; }
+    btn.disabled = true;
+    var prev = btn.textContent; btn.textContent = 'Sending…';
+    GX.postForm('newsletter', { email: email }).then(function () {
+      input.value = '';
+      note(btn.parentNode, 'Subscribed, welcome aboard.', true);
+    }).catch(function () {
+      note(btn.parentNode, 'Something went wrong. Please WhatsApp or email us instead.', false);
+    }).then(function () { btn.disabled = false; btn.textContent = prev; });
+  }
+  document.addEventListener('click', function (e) {
+    var btn = e.target.closest && e.target.closest('button');
+    if (!btn) return;
+    var input = btn.parentNode && btn.parentNode.querySelector('#gx-news');
+    if (input) { e.preventDefault(); subscribe(input, btn); }
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter' && e.target && e.target.id === 'gx-news') {
+      var btn = e.target.parentNode.querySelector('button');
+      if (btn) { e.preventDefault(); subscribe(e.target, btn); }
+    }
+  });
+
+  // Open the Charlie chat from any element marked data-open-chat.
+  GX.openChat = function () {
+    var l = document.querySelector('.grobo-launch');
+    if (l) { l.click(); return true; }
+    return false;
+  };
+  document.addEventListener('click', function (e) {
+    var t = e.target.closest && e.target.closest('[data-open-chat]');
+    if (t && GX.openChat()) e.preventDefault();
+  });
+})();
