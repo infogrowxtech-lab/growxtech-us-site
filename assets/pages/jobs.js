@@ -32,11 +32,11 @@ class Component extends DCLogic {
   common() {
     return {
       services: [
-        { n: '1', bg: '#FFEDB8', name: 'Resume Writing & LinkedIn Optimization', short: 'ATS-friendly resume and a LinkedIn makeover', href: '/services' },
-        { n: '2', bg: '#D6E6FB', name: 'Recruiter-Led Profile Marketing', short: 'A recruiter markets your profile every day', href: '/services' },
-        { n: '3', bg: '#D5F0E2', name: 'Technical Training for Job Roles', short: '20 days of hands-on projects', href: '/services' },
-        { n: '4', bg: '#E4DDFB', name: 'Interview Preparation & Mock Interviews', short: 'Mock rounds until you feel ready', href: '/services' },
-        { n: '5', bg: '#F6E3DF', name: 'Background Verification', short: 'Get ready for employer background checks', href: '/services' }
+        { n: '1', bg: '#FFEDB8', name: 'Resume Writing & LinkedIn Optimization', short: 'ATS-friendly resume and a LinkedIn makeover', href: '/service-resume-writing-linkedin' },
+        { n: '2', bg: '#D6E6FB', name: 'Recruiter-Led Profile Marketing', short: 'A recruiter markets your profile every day', href: '/service-recruiter-led-marketing' },
+        { n: '3', bg: '#D5F0E2', name: 'Technical Training for Job Roles', short: '20 days of hands-on projects', href: '/service-technical-training' },
+        { n: '4', bg: '#E4DDFB', name: 'Interview Preparation & Mock Interviews', short: 'Mock rounds until you feel ready', href: '/service-interview-preparation' },
+        { n: '5', bg: '#F6E3DF', name: 'Background Verification', short: 'Get ready for employer background checks', href: '/service-background-verification' }
       ],
       tools: [
         { name: 'ATS resume check', short: 'Score your resume in seconds', href: '/resume-linkedin-score', bg: '#FFEDB8', mark: 'A' },
@@ -77,12 +77,34 @@ class Component extends DCLogic {
   var base = Component.prototype.renderVals;
   var LOOK = { USA: ['#D6E6FB', 'US'], Canada: ['#F6E3DF', 'CA'], Australia: ['#D5F0E2', 'AU'], Remote: ['#E4DDFB', 'R'], Other: ['#FFEDB8', '+'] };
 
+  // Job feeds mostly give a free-text city/region string, not a country code,
+  // so classifying by a couple of regexes alone mis-sorts most non-US
+  // listings: a Canadian "Toronto, ON" was matching the generic US
+  // ", XX"-at-the-end pattern before Canada ever got a chance to check it,
+  // and a plain "Sydney" or "Melbourne" with no literal word "Australia"
+  // fell through to "Other" (which has no visible filter tab, so those jobs
+  // were effectively hidden). Order matters: check Canada and Australia
+  // first, by province/state code AND by their actual major cities, before
+  // the much broader catch-all US check runs.
+  var CA_PROV = ['on', 'qc', 'bc', 'ab', 'mb', 'sk', 'ns', 'nb', 'pe', 'nl', 'yt', 'nt', 'nu'];
+  var CA_CITY = ['toronto', 'vancouver', 'montreal', 'montréal', 'calgary', 'edmonton', 'ottawa', 'winnipeg', 'quebec city', 'hamilton', 'kitchener', 'waterloo', 'mississauga', 'brampton', 'surrey', 'burnaby', 'victoria', 'kelowna', 'london, on', 'windsor', 'kingston', 'halifax', 'saskatoon', 'regina'];
+  var AU_STATE = ['nsw', 'vic', 'qld', 'wa', 'sa', 'tas', 'act', 'nt'];
+  var AU_CITY = ['sydney', 'melbourne', 'brisbane', 'perth', 'adelaide', 'canberra', 'hobart', 'gold coast', 'sunshine coast', 'wollongong', 'newcastle, nsw', 'geelong'];
+  var US_STATE = ['al', 'ak', 'az', 'ar', 'ca', 'co', 'ct', 'de', 'fl', 'ga', 'hi', 'id', 'il', 'in', 'ia', 'ks', 'ky', 'la', 'me', 'md', 'ma', 'mi', 'mn', 'ms', 'mo', 'mt', 'ne', 'nv', 'nh', 'nj', 'nm', 'ny', 'nc', 'nd', 'oh', 'ok', 'or', 'pa', 'ri', 'sc', 'sd', 'tn', 'tx', 'ut', 'vt', 'va', 'wa', 'wv', 'wi', 'wy', 'dc'];
+
+  function hasAny(l, words) { return words.some(function (w) { return l.indexOf(w) !== -1; }); }
+  function endsWithCode(l, codes) {
+    var m = l.match(/,\s*([a-z]{2})\s*$/);
+    return !!(m && codes.indexOf(m[1]) !== -1);
+  }
+
   function market(loc) {
-    var l = (loc || '').toLowerCase();
-    if (/\busa\b|\bus\b|united states|america|, [a-z]{2}$/.test(l)) return 'USA';
-    if (/canada/.test(l)) return 'Canada';
-    if (/australia|oceania/.test(l)) return 'Australia';
-    if (/remote|anywhere|worldwide|global/.test(l) || !l) return 'Remote';
+    var l = (loc || '').toLowerCase().trim();
+    if (!l) return 'Remote';
+    if (/canada/.test(l) || endsWithCode(l, CA_PROV) || hasAny(l, CA_CITY)) return 'Canada';
+    if (/australia|\baus\b/.test(l) || endsWithCode(l, AU_STATE) || hasAny(l, AU_CITY)) return 'Australia';
+    if (/\busa\b|\bus\b|\bu\.s\.a?\.?\b|united states|\bamerica\b/.test(l) || endsWithCode(l, US_STATE)) return 'USA';
+    if (/remote|anywhere|worldwide|global/.test(l)) return 'Remote';
     return 'Other';
   }
   // The posting date as the feed gives it ("DEC 12"); empty when the feed has none.
@@ -101,23 +123,42 @@ class Component extends DCLogic {
 
   Component.prototype.pageMount = function () {
     var self = this;
+    // Jobicy's geo filter does the USA/Canada/Australia targeting for us
+    // directly (jobGeo), which is far more reliable than guessing a market
+    // from free-text location strings alone. Arbeitnow was dropped: it is a
+    // Germany/Europe job board, so virtually every listing it returned was
+    // getting classified 'Other' and thrown away anyway — pure wasted load.
     var sources = [
       getJSON('https://remotive.com/api/remote-jobs?limit=100').then(function (d) {
         return (d.jobs || []).map(function (j) { return { t: j.title, c: j.company_name, l: j.candidate_required_location || 'Remote', u: j.url, d: j.publication_date, g: j.tags || [] }; });
       }),
-      getJSON('https://www.arbeitnow.com/api/job-board-api').then(function (d) {
-        return (d.data || []).map(function (j) { return { t: j.title, c: j.company_name, l: j.location || (j.remote ? 'Remote' : ''), u: j.url, d: new Date((j.created_at || 0) * 1000).toISOString(), g: j.tags || [] }; });
-      }),
       getJSON('https://remoteok.com/api').then(function (d) {
         return (Array.isArray(d) ? d : []).filter(function (j) { return j && j.position; }).map(function (j) { return { t: j.position, c: j.company, l: j.location || 'Remote', u: j.url, d: j.date, g: j.tags || [] }; });
+      }),
+      getJSON('https://jobicy.com/api/v2/remote-jobs?count=100&geo=usa').then(function (d) {
+        return (d.jobs || []).map(function (j) { return { t: j.jobTitle, c: j.companyName, l: 'USA', u: j.url, d: j.pubDate, g: j.jobIndustry || [] }; });
+      }),
+      getJSON('https://jobicy.com/api/v2/remote-jobs?count=100&geo=canada').then(function (d) {
+        return (d.jobs || []).map(function (j) { return { t: j.jobTitle, c: j.companyName, l: 'Canada', u: j.url, d: j.pubDate, g: j.jobIndustry || [] }; });
+      }),
+      getJSON('https://jobicy.com/api/v2/remote-jobs?count=100&geo=australia').then(function (d) {
+        return (d.jobs || []).map(function (j) { return { t: j.jobTitle, c: j.companyName, l: 'Australia', u: j.url, d: j.pubDate, g: j.jobIndustry || [] }; });
       })
     ];
     Promise.allSettled(sources).then(function (res) {
       var all = [];
       res.forEach(function (r) { if (r.status === 'fulfilled') all = all.concat(r.value); });
       all = all.filter(function (j) { return j.t && j.u && isIT(j); });
-      all.sort(function (a, b) { return new Date(b.d || 0) - new Date(a.d || 0); });
+      var seen = {};
+      all = all.filter(function (j) { if (seen[j.u]) return false; seen[j.u] = 1; return true; });
       all.forEach(function (j) { j.m = market(j.l); });
+      // This page only has tabs for USA/Canada/Australia/Remote, so a job
+      // that lands in no real market (say, a Berlin or Mumbai listing) is
+      // relevant to almost none of our candidates; drop it instead of
+      // silently bloating the "All" count with jobs nobody can actually
+      // filter to or apply for from here.
+      all = all.filter(function (j) { return j.m !== 'Other'; });
+      all.sort(function (a, b) { return new Date(b.d || 0) - new Date(a.d || 0); });
       self.setState({ jobs: all, loaded: true });
     });
   };

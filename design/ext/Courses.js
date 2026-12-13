@@ -19,7 +19,10 @@
     list.sort(function (a, b) { return ORDER.indexOf(a.category) - ORDER.indexOf(b.category); });
     out.items = list.map(function (x) {
       var mins = /\d+/.exec(x.time_label || '');
-      return { title: x.title, slug: x.slug, cat: x.category.toUpperCase(), bg: BG[x.category] || '#FFEDB8', time: mins ? 'About ' + mins[0] + ' min' : 'Short course' };
+      // Same thumbnail YouTube itself serves for the video, so the card
+      // actually shows what the course is about instead of a flat color.
+      var img = x.youtube_id ? 'https://i.ytimg.com/vi/' + x.youtube_id + '/hqdefault.jpg' : '';
+      return { title: x.title, slug: x.slug, cat: x.category.toUpperCase(), bg: BG[x.category] || '#FFEDB8', img: img, time: mins ? 'About ' + mins[0] + ' min' : 'Short course' };
     });
     return out;
   };

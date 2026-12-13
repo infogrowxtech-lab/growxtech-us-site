@@ -32,11 +32,11 @@ class Component extends DCLogic {
   common() {
     return {
       services: [
-        { n: '1', bg: '#FFEDB8', name: 'Resume Writing & LinkedIn Optimization', short: 'ATS-friendly resume and a LinkedIn makeover', href: '/services' },
-        { n: '2', bg: '#D6E6FB', name: 'Recruiter-Led Profile Marketing', short: 'A recruiter markets your profile every day', href: '/services' },
-        { n: '3', bg: '#D5F0E2', name: 'Technical Training for Job Roles', short: '20 days of hands-on projects', href: '/services' },
-        { n: '4', bg: '#E4DDFB', name: 'Interview Preparation & Mock Interviews', short: 'Mock rounds until you feel ready', href: '/services' },
-        { n: '5', bg: '#F6E3DF', name: 'Background Verification', short: 'Get ready for employer background checks', href: '/services' }
+        { n: '1', bg: '#FFEDB8', name: 'Resume Writing & LinkedIn Optimization', short: 'ATS-friendly resume and a LinkedIn makeover', href: '/service-resume-writing-linkedin' },
+        { n: '2', bg: '#D6E6FB', name: 'Recruiter-Led Profile Marketing', short: 'A recruiter markets your profile every day', href: '/service-recruiter-led-marketing' },
+        { n: '3', bg: '#D5F0E2', name: 'Technical Training for Job Roles', short: '20 days of hands-on projects', href: '/service-technical-training' },
+        { n: '4', bg: '#E4DDFB', name: 'Interview Preparation & Mock Interviews', short: 'Mock rounds until you feel ready', href: '/service-interview-preparation' },
+        { n: '5', bg: '#F6E3DF', name: 'Background Verification', short: 'Get ready for employer background checks', href: '/service-background-verification' }
       ],
       tools: [
         { name: 'ATS resume check', short: 'Score your resume in seconds', href: '/resume-linkedin-score', bg: '#FFEDB8', mark: 'A' },
@@ -52,7 +52,7 @@ class Component extends DCLogic {
     var out = this.common();
     out.modes = [['resume', 'Score my resume'], ['linkedin', 'Score my LinkedIn PDF']].map((m) => {
       var on = this.state.mode === m[0];
-      return { label: m[1], sel: on ? 'true' : 'false', bg: on ? '#0B1640' : 'transparent', fg: on ? '#FBF7F1' : '#0B1640', pick: () => this.setState({ mode: m[0] }) };
+      return { label: m[1], sel: on ? 'true' : 'false', bg: on ? '#0B1640' : 'transparent', fg: on ? '#FFFFFF' : '#0B1640', pick: () => this.setState({ mode: m[0] }) };
     });
     out.dropTitle = this.state.mode === 'resume' ? 'Drop your resume PDF here' : 'Drop your LinkedIn PDF here';
     out.fileName = this.state.file ? 'Ready: ' + this.state.file : '';

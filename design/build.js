@@ -22,7 +22,7 @@ const STANDALONE = [
   { design: 'Main.dc.html', out: 'index.html', live: true },
   { design: 'Services.dc.html', out: 'services.html' },
   { design: 'Contact.dc.html', out: 'contact.html', live: true, forms: ['consultation-request'] },
-  { design: 'Referral.dc.html', out: 'referral.html' },
+  { design: 'Referral.dc.html', out: 'referral.html', live: true, forms: ['referral'] },
   { design: 'ResumeScore.dc.html', out: 'resume-linkedin-score.html', live: true, scripts: ['https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js', '/assets/resume-score.js'] },
   { design: 'Jobs.dc.html', out: 'jobs.html', live: true },
   { design: 'OptClock.dc.html', out: 'opt-clock.html', live: true },
@@ -55,7 +55,7 @@ function transformHead(h, helmet) {
   h = h.replace(/<link rel="stylesheet" href="\/assets\/style\.css">\s*/g, '');
   h = h.replace(/<link rel="stylesheet" href="https:\/\/fonts\.googleapis\.com\/css2\?family=Sora[^"]*">\s*/g, '');
   h = h.replace(/<link rel="preconnect" href="https:\/\/fonts\.(googleapis|gstatic)\.com"( crossorigin)?>\s*/g, '');
-  h = h.replace(/<meta name="theme-color" content="[^"]*">/, '<meta name="theme-color" content="#FBF7F1">');
+  h = h.replace(/<meta name="theme-color" content="[^"]*">/, '<meta name="theme-color" content="#FFFFFF">');
   return h.trimEnd() + '\n' + FONT_PRECONNECT + '\n' + helmet.trim() + '\n' + HEAD_EXTRA;
 }
 
@@ -97,7 +97,7 @@ ${tags.join('\n')}
 function extData(name) {
   if (name === 'Courses.dc.html') {
     const reg = JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts/courses_registry.json'), 'utf8'));
-    const slim = reg.map((c) => ({ slug: c.slug, title: c.title, category: c.category, time_label: c.time_label }));
+    const slim = reg.map((c) => ({ slug: c.slug, title: c.title, category: c.category, time_label: c.time_label, youtube_id: c.youtube_id }));
     return 'var GX_COURSES = ' + JSON.stringify(slim) + ';\n';
   }
   if (name === 'Blog.dc.html') {

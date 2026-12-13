@@ -105,8 +105,8 @@ function siteFixes(s, name) {
   s = s.replace(/(<a href="https:\/\/x\.com\/growxtechit" aria-label="X" class="gx-btn" style="([^"]*)"><svg[^>]*stroke="([^"]*)"[\s\S]*?<\/a>)/, (m, a, style, stroke) =>
     a + `\n<a href="https://www.threads.com/@growxtechit" aria-label="Threads" class="gx-btn" style="${style}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="${stroke}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M16 8v5a3 3 0 0 0 6 0v-1a10 10 0 1 0-4 8"></path></svg></a>`);
   // Home footer lists the contact details as plain text: make them links.
-  s = s.replace('<span style="color: #FBF7F1; line-height: 1.7">+1 (628) 202-3466<br>WhatsApp +1 (302) 683-1622<br>hi@growxtech-it.us</span>',
-    '<span style="color: #FBF7F1; line-height: 1.7"><a href="tel:+16282023466" style="color: inherit; text-decoration: none">+1 (628) 202-3466</a><br><a href="https://wa.me/13026831622" style="color: inherit; text-decoration: none">WhatsApp +1 (302) 683-1622</a><br><a href="mailto:hi@growxtech-it.us" style="color: inherit; text-decoration: none">hi@growxtech-it.us</a></span>');
+  s = s.replace('<span style="color: #FFFFFF; line-height: 1.7">+1 (628) 202-3466<br>WhatsApp +1 (302) 683-1622<br>hi@growxtech-it.us</span>',
+    '<span style="color: #FFFFFF; line-height: 1.7"><a href="tel:+16282023466" style="color: inherit; text-decoration: none">+1 (628) 202-3466</a><br><a href="https://wa.me/13026831622" style="color: inherit; text-decoration: none">WhatsApp +1 (302) 683-1622</a><br><a href="mailto:hi@growxtech-it.us" style="color: inherit; text-decoration: none">hi@growxtech-it.us</a></span>');
   return s.replace(/href="https:\/\/growxtech-it\.us\/privacy-policy"/g, 'href="/privacy-policy"');
 }
 

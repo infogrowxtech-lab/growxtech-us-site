@@ -191,15 +191,33 @@
 
   // ---------- LinkedIn PDF scoring ----------
 
+  // LinkedIn's "Save to PDF" export is inconsistent about whether a section
+  // heading lands on its own line: it can carry trailing whitespace, a
+  // stray page-break artifact, or (because pdf.js buckets text purely by
+  // y-coordinate) get fused onto the same line as the first bit of content
+  // that happens to sit at a similar height. So headings are matched as a
+  // trimmed PREFIX of the line, not an exact full-line match, and a fused
+  // remainder is treated as the first line of that section's content.
+  function matchHeading(line, re) {
+    var t = (line || '').trim();
+    var m = t.match(re);
+    if (!m) return null;
+    return { rest: t.slice(m[0].length).replace(/^[\s:|•\-–—]+/, '') };
+  }
+
   function sliceBetween(lines, startRe, endRes) {
-    var startIdx = -1;
-    for (var i = 0; i < lines.length; i++) { if (startRe.test(lines[i])) { startIdx = i; break; } }
+    var startIdx = -1, fused = null;
+    for (var i = 0; i < lines.length; i++) {
+      var m = matchHeading(lines[i], startRe);
+      if (m) { startIdx = i; fused = m.rest; break; }
+    }
     if (startIdx === -1) return null;
     var endIdx = lines.length;
     for (var j = startIdx + 1; j < lines.length; j++) {
-      if (endRes.some(function (re) { return re.test(lines[j]); })) { endIdx = j; break; }
+      if (endRes.some(function (re) { return matchHeading(lines[j], re); })) { endIdx = j; break; }
     }
-    return lines.slice(startIdx + 1, endIdx);
+    var rest = lines.slice(startIdx + 1, endIdx);
+    return fused ? [fused].concat(rest) : rest;
   }
 
   function scoreLinkedin(allLines) {
@@ -207,16 +225,16 @@
     var sections = [];
 
     var HEAD_RES = {
-      about: /^about$/i,
-      experience: /^experience$/i,
-      education: /^education$/i,
-      skills: /^(skills|skills\s*&\s*endorsements)$/i,
-      licenses: /^licenses?\s*&?\s*certifications?$/i
+      about: /^(about|summary)\b/i,
+      experience: /^experience\b/i,
+      education: /^education\b/i,
+      skills: /^skills(\s*&\s*endorsements)?\b/i,
+      licenses: /^licenses?\s*&?\s*certifications?\b/i
     };
-    var allHeadRes = [HEAD_RES.about, HEAD_RES.experience, HEAD_RES.education, HEAD_RES.skills, HEAD_RES.licenses, /^contact$/i, /^summary$/i];
+    var allHeadRes = [HEAD_RES.about, HEAD_RES.experience, HEAD_RES.education, HEAD_RES.skills, HEAD_RES.licenses, /^contact\b/i, /^recommendations\b/i, /^accomplishments\b/i, /^interests\b/i];
 
     // Headline: first few non-empty lines before "About" (name is usually line 0-1)
-    var aboutIdx = allLines.findIndex(function (l) { return HEAD_RES.about.test(l); });
+    var aboutIdx = allLines.findIndex(function (l) { return !!matchHeading(l, HEAD_RES.about); });
     var headlineCandidates = allLines.slice(1, aboutIdx > 0 ? aboutIdx : 6).filter(function (l) { return l.trim().length > 0; });
     var headline = headlineCandidates[0] || '';
     var headlineWords = (headline.match(/\S+/g) || []).length;
@@ -279,7 +297,7 @@
     ]));
 
     // Completeness
-    var hasLicenses = HEAD_RES.licenses.test(allLines.join('|')) || allLines.some(function (l) { return HEAD_RES.licenses.test(l); });
+    var hasLicenses = allLines.some(function (l) { return !!matchHeading(l, HEAD_RES.licenses); });
     var completenessParts = [headline.length > 0, aboutWords > 0, expLines.length > 0, skillsCount > 0, hasLicenses];
     var completenessScore = completenessParts.filter(Boolean).length * 3;
     sections.push(sectionResult('Completeness', completenessScore, 15, [

@@ -1,0 +1,950 @@
+[
+  {
+    "slug": "san-jose",
+    "city": "San Jose",
+    "region": "California",
+    "abbr": "CA",
+    "country": "USA",
+    "cc": "us",
+    "blurb": "San Jose sits at the historic heart of Silicon Valley, with a dense concentration of semiconductor, hardware and enterprise-software employers.",
+    "industries": [
+      "Semiconductors",
+      "Enterprise software",
+      "Hardware",
+      "Cloud computing"
+    ]
+  },
+  {
+    "slug": "san-francisco",
+    "city": "San Francisco",
+    "region": "California",
+    "abbr": "CA",
+    "country": "USA",
+    "cc": "us",
+    "blurb": "San Francisco is one of the country's leading hubs for software, AI and fintech companies, from early-stage startups to large enterprise-SaaS employers.",
+    "industries": [
+      "Software/SaaS",
+      "AI",
+      "Fintech",
+      "Startups"
+    ]
+  },
+  {
+    "slug": "los-angeles",
+    "city": "Los Angeles",
+    "region": "California",
+    "abbr": "CA",
+    "country": "USA",
+    "cc": "us",
+    "blurb": "Los Angeles combines a major media and entertainment-technology industry with a growing base of aerospace, e-commerce and startup employers.",
+    "industries": [
+      "Media tech",
+      "Entertainment",
+      "Aerospace",
+      "E-commerce"
+    ]
+  },
+  {
+    "slug": "san-diego",
+    "city": "San Diego",
+    "region": "California",
+    "abbr": "CA",
+    "country": "USA",
+    "cc": "us",
+    "blurb": "San Diego has a strong biotech and life-sciences cluster alongside a long-standing telecom and defense-technology industry.",
+    "industries": [
+      "Biotech",
+      "Life sciences",
+      "Telecom",
+      "Defense tech"
+    ]
+  },
+  {
+    "slug": "irvine",
+    "city": "Irvine",
+    "region": "California",
+    "abbr": "CA",
+    "country": "USA",
+    "cc": "us",
+    "blurb": "Irvine anchors Orange County's tech corridor, with enterprise software, biotech and healthcare-technology employers concentrated in the area.",
+    "industries": [
+      "Enterprise software",
+      "Biotech",
+      "Healthcare tech"
+    ]
+  },
+  {
+    "slug": "houston",
+    "city": "Houston",
+    "region": "Texas",
+    "abbr": "TX",
+    "country": "USA",
+    "cc": "us",
+    "blurb": "Houston's economy is anchored by the energy sector's digital transformation, alongside aerospace (home to NASA's Johnson Space Center) and one of the country's largest healthcare systems in the Texas Medical Center.",
+    "industries": [
+      "Energy IT",
+      "Aerospace",
+      "Healthcare IT",
+      "Enterprise software"
+    ]
+  },
+  {
+    "slug": "arlington",
+    "city": "Arlington",
+    "region": "Texas",
+    "abbr": "TX",
+    "country": "USA",
+    "cc": "us",
+    "blurb": "Arlington sits in the Dallas-Fort Worth metro, with enterprise IT, logistics-technology and corporate-services employers in the surrounding corridor.",
+    "industries": [
+      "Enterprise IT",
+      "Logistics tech",
+      "Corporate services"
+    ]
+  },
+  {
+    "slug": "buffalo",
+    "city": "Buffalo",
+    "region": "New York",
+    "abbr": "NY",
+    "country": "USA",
+    "cc": "us",
+    "blurb": "Buffalo has a growing fintech and health-technology scene, built on a base of regional banking, insurance and manufacturing employers.",
+    "industries": [
+      "Fintech",
+      "Health tech",
+      "Banking IT"
+    ]
+  },
+  {
+    "slug": "stony-brook",
+    "city": "Stony Brook",
+    "region": "New York",
+    "abbr": "NY",
+    "country": "USA",
+    "cc": "us",
+    "blurb": "Stony Brook, on Long Island, is anchored by major university research and a growing biotech and health-technology corridor.",
+    "industries": [
+      "Research tech",
+      "Biotech",
+      "Health IT"
+    ]
+  },
+  {
+    "slug": "albany",
+    "city": "Albany",
+    "region": "New York",
+    "abbr": "NY",
+    "country": "USA",
+    "cc": "us",
+    "blurb": "Albany combines state-government IT work with a semiconductor and nanotechnology research cluster tied to the region's university and research institutions.",
+    "industries": [
+      "Government IT",
+      "Semiconductor research",
+      "Healthcare IT"
+    ]
+  },
+  {
+    "slug": "cambridge",
+    "city": "Cambridge",
+    "region": "Massachusetts",
+    "abbr": "MA",
+    "country": "USA",
+    "cc": "us",
+    "blurb": "Cambridge is part of the Boston-area biotech and life-sciences cluster, with a dense concentration of research institutions and software companies.",
+    "industries": [
+      "Biotech",
+      "Life sciences",
+      "Software"
+    ]
+  },
+  {
+    "slug": "amherst",
+    "city": "Amherst",
+    "region": "Massachusetts",
+    "abbr": "MA",
+    "country": "USA",
+    "cc": "us",
+    "blurb": "Amherst sits in the Five College region of western Massachusetts, with a growing ed-tech and research-driven biotech presence.",
+    "industries": [
+      "Ed-tech",
+      "Research",
+      "Biotech"
+    ]
+  },
+  {
+    "slug": "bellevue",
+    "city": "Bellevue",
+    "region": "Washington",
+    "abbr": "WA",
+    "country": "USA",
+    "cc": "us",
+    "blurb": "Bellevue is part of the Puget Sound tech corridor on Seattle's Eastside, home to major enterprise-software and cloud-computing employers.",
+    "industries": [
+      "Enterprise software",
+      "Cloud computing",
+      "E-commerce"
+    ]
+  },
+  {
+    "slug": "urbana-champaign",
+    "city": "Urbana-Champaign",
+    "region": "Illinois",
+    "abbr": "IL",
+    "country": "USA",
+    "cc": "us",
+    "blurb": "Urbana-Champaign is a university research hub that feeds a growing base of engineering, software and agricultural-technology employers.",
+    "industries": [
+      "Research tech",
+      "Software engineering",
+      "Agtech"
+    ]
+  },
+  {
+    "slug": "philadelphia",
+    "city": "Philadelphia",
+    "region": "Pennsylvania",
+    "abbr": "PA",
+    "country": "USA",
+    "cc": "us",
+    "blurb": "Philadelphia has a strong healthcare-IT and pharmaceutical-technology base, alongside growing fintech and enterprise-services employers.",
+    "industries": [
+      "Healthcare IT",
+      "Pharma tech",
+      "Fintech"
+    ]
+  },
+  {
+    "slug": "pittsburgh",
+    "city": "Pittsburgh",
+    "region": "Pennsylvania",
+    "abbr": "PA",
+    "country": "USA",
+    "cc": "us",
+    "blurb": "Pittsburgh has become a recognized hub for robotics and AI research, built around Carnegie Mellon University, alongside healthcare IT and advanced manufacturing.",
+    "industries": [
+      "Robotics/AI",
+      "Healthcare IT",
+      "Advanced manufacturing"
+    ]
+  },
+  {
+    "slug": "jersey-city",
+    "city": "Jersey City",
+    "region": "New Jersey",
+    "abbr": "NJ",
+    "country": "USA",
+    "cc": "us",
+    "blurb": "Jersey City sits just across the Hudson from Manhattan and hosts a significant concentration of financial-services technology employers.",
+    "industries": [
+      "Financial services IT",
+      "Fintech",
+      "Enterprise IT"
+    ]
+  },
+  {
+    "slug": "newark",
+    "city": "Newark",
+    "region": "New Jersey",
+    "abbr": "NJ",
+    "country": "USA",
+    "cc": "us",
+    "blurb": "Newark's economy includes logistics technology tied to its port and airport, along with insurance and healthcare-system IT employers.",
+    "industries": [
+      "Logistics tech",
+      "Insurance IT",
+      "Healthcare IT"
+    ]
+  },
+  {
+    "slug": "new-brunswick",
+    "city": "New Brunswick",
+    "region": "New Jersey",
+    "abbr": "NJ",
+    "country": "USA",
+    "cc": "us",
+    "blurb": "New Brunswick sits in central New Jersey's pharmaceutical corridor, with pharma and healthcare-technology employers alongside university research.",
+    "industries": [
+      "Pharma tech",
+      "Healthcare IT",
+      "Research"
+    ]
+  },
+  {
+    "slug": "charlotte",
+    "city": "Charlotte",
+    "region": "North Carolina",
+    "abbr": "NC",
+    "country": "USA",
+    "cc": "us",
+    "blurb": "Charlotte is one of the largest banking centers in the country, which has built a substantial fintech and enterprise-IT employer base around it.",
+    "industries": [
+      "Banking IT",
+      "Fintech",
+      "Enterprise IT"
+    ]
+  },
+  {
+    "slug": "northern-virginia",
+    "city": "Northern Virginia/Fairfax",
+    "region": "Virginia",
+    "abbr": "VA",
+    "country": "USA",
+    "cc": "us",
+    "blurb": "Northern Virginia, including Fairfax, is home to one of the largest concentrations of data centers and federal IT contractors in the country, with deep cybersecurity and cloud-infrastructure hiring.",
+    "industries": [
+      "Federal IT",
+      "Cybersecurity",
+      "Cloud infrastructure"
+    ]
+  },
+  {
+    "slug": "miami",
+    "city": "Miami",
+    "region": "Florida",
+    "abbr": "FL",
+    "country": "USA",
+    "cc": "us",
+    "blurb": "Miami has grown into a fintech and crypto hub in recent years and serves as a business gateway between the U.S. and Latin America.",
+    "industries": [
+      "Fintech",
+      "Crypto/Web3",
+      "Logistics tech"
+    ]
+  },
+  {
+    "slug": "tampa",
+    "city": "Tampa",
+    "region": "Florida",
+    "abbr": "FL",
+    "country": "USA",
+    "cc": "us",
+    "blurb": "Tampa has a large base of financial-services back-office and insurance-technology operations, alongside a growing cybersecurity employer base.",
+    "industries": [
+      "Financial services IT",
+      "Insurance tech",
+      "Cybersecurity"
+    ]
+  },
+  {
+    "slug": "orlando",
+    "city": "Orlando",
+    "region": "Florida",
+    "abbr": "FL",
+    "country": "USA",
+    "cc": "us",
+    "blurb": "Orlando is a recognized hub for modeling, simulation and training technology, alongside hospitality and theme-park technology employers.",
+    "industries": [
+      "Simulation/training tech",
+      "Hospitality tech"
+    ]
+  },
+  {
+    "slug": "gainesville",
+    "city": "Gainesville",
+    "region": "Florida",
+    "abbr": "FL",
+    "country": "USA",
+    "cc": "us",
+    "blurb": "Gainesville is a university research hub, home to the University of Florida, with health-IT and biotech research employers in the area.",
+    "industries": [
+      "Health IT",
+      "Biotech research"
+    ]
+  },
+  {
+    "slug": "phoenix",
+    "city": "Phoenix",
+    "region": "Arizona",
+    "abbr": "AZ",
+    "country": "USA",
+    "cc": "us",
+    "blurb": "Phoenix has become a major semiconductor-manufacturing hub with significant industry investment in the metro, alongside enterprise IT and fintech back-office operations.",
+    "industries": [
+      "Semiconductors",
+      "Enterprise IT",
+      "Fintech"
+    ]
+  },
+  {
+    "slug": "tempe",
+    "city": "Tempe",
+    "region": "Arizona",
+    "abbr": "AZ",
+    "country": "USA",
+    "cc": "us",
+    "blurb": "Tempe hosts major corporate tech campuses in the Phoenix metro, with a strong enterprise-software and fintech employer base.",
+    "industries": [
+      "Enterprise software",
+      "Fintech"
+    ]
+  },
+  {
+    "slug": "ann-arbor",
+    "city": "Ann Arbor",
+    "region": "Michigan",
+    "abbr": "MI",
+    "country": "USA",
+    "cc": "us",
+    "blurb": "Ann Arbor is a university research hub, home to the University of Michigan, with growing mobility, software and biotech employers in the area.",
+    "industries": [
+      "Mobility tech",
+      "Software",
+      "Biotech"
+    ]
+  },
+  {
+    "slug": "detroit",
+    "city": "Detroit",
+    "region": "Michigan",
+    "abbr": "MI",
+    "country": "USA",
+    "cc": "us",
+    "blurb": "Detroit's technology sector is centered on automotive and mobility software, alongside manufacturing IT and a growing fintech presence.",
+    "industries": [
+      "Automotive tech",
+      "Mobility software",
+      "Manufacturing IT"
+    ]
+  },
+  {
+    "slug": "columbus",
+    "city": "Columbus",
+    "region": "Ohio",
+    "abbr": "OH",
+    "country": "USA",
+    "cc": "us",
+    "blurb": "Columbus has a strong insurance and fintech employer base, along with logistics technology and growing data-center investment in the region.",
+    "industries": [
+      "Insurance tech",
+      "Fintech",
+      "Logistics tech"
+    ]
+  },
+  {
+    "slug": "cincinnati",
+    "city": "Cincinnati",
+    "region": "Ohio",
+    "abbr": "OH",
+    "country": "USA",
+    "cc": "us",
+    "blurb": "Cincinnati's technology sector includes consumer-goods and retail technology, alongside fintech and healthcare-IT employers.",
+    "industries": [
+      "Retail tech",
+      "Fintech",
+      "Healthcare IT"
+    ]
+  },
+  {
+    "slug": "west-lafayette",
+    "city": "West Lafayette",
+    "region": "Indiana",
+    "abbr": "IN",
+    "country": "USA",
+    "cc": "us",
+    "blurb": "West Lafayette is home to Purdue University, a major engineering and aerospace research hub that feeds the local technology talent pipeline.",
+    "industries": [
+      "Aerospace",
+      "Engineering research"
+    ]
+  },
+  {
+    "slug": "indianapolis",
+    "city": "Indianapolis",
+    "region": "Indiana",
+    "abbr": "IN",
+    "country": "USA",
+    "cc": "us",
+    "blurb": "Indianapolis has a strong healthcare-IT and life-sciences employer base, along with logistics technology and a growing enterprise-software sector.",
+    "industries": [
+      "Healthcare IT",
+      "Life sciences",
+      "Logistics tech"
+    ]
+  },
+  {
+    "slug": "college-park",
+    "city": "College Park",
+    "region": "Maryland",
+    "abbr": "MD",
+    "country": "USA",
+    "cc": "us",
+    "blurb": "College Park is home to the University of Maryland and sits close to Washington, D.C.'s federal IT and cybersecurity employer base.",
+    "industries": [
+      "Federal IT",
+      "Cybersecurity",
+      "Research"
+    ]
+  },
+  {
+    "slug": "baltimore",
+    "city": "Baltimore",
+    "region": "Maryland",
+    "abbr": "MD",
+    "country": "USA",
+    "cc": "us",
+    "blurb": "Baltimore has a significant healthcare-IT and biotech employer base tied to its research institutions, along with cybersecurity and logistics technology.",
+    "industries": [
+      "Healthcare IT",
+      "Biotech",
+      "Cybersecurity"
+    ]
+  },
+  {
+    "slug": "denver",
+    "city": "Denver",
+    "region": "Colorado",
+    "abbr": "CO",
+    "country": "USA",
+    "cc": "us",
+    "blurb": "Denver has a long-standing aerospace and telecom industry alongside a growing enterprise-software and fintech employer base.",
+    "industries": [
+      "Aerospace",
+      "Telecom",
+      "Enterprise software"
+    ]
+  },
+  {
+    "slug": "boulder",
+    "city": "Boulder",
+    "region": "Colorado",
+    "abbr": "CO",
+    "country": "USA",
+    "cc": "us",
+    "blurb": "Boulder's tech scene is closely tied to the University of Colorado, with a growing startup, aerospace and climate-technology employer base.",
+    "industries": [
+      "Startups",
+      "Aerospace",
+      "Climate tech"
+    ]
+  },
+  {
+    "slug": "salt-lake-city",
+    "city": "Salt Lake City",
+    "region": "Utah",
+    "abbr": "UT",
+    "country": "USA",
+    "cc": "us",
+    "blurb": "Salt Lake City anchors Utah's fast-growing Silicon Slopes corridor, with a dense concentration of enterprise-software and SaaS employers.",
+    "industries": [
+      "Enterprise software",
+      "SaaS"
+    ]
+  },
+  {
+    "slug": "minneapolis",
+    "city": "Minneapolis",
+    "region": "Minnesota",
+    "abbr": "MN",
+    "country": "USA",
+    "cc": "us",
+    "blurb": "Minneapolis has a strong medical-technology cluster alongside enterprise-software and retail-technology employers.",
+    "industries": [
+      "Medtech",
+      "Enterprise software",
+      "Retail tech"
+    ]
+  },
+  {
+    "slug": "waterloo",
+    "city": "Waterloo",
+    "region": "Ontario",
+    "abbr": "ON",
+    "country": "Canada",
+    "cc": "ca",
+    "blurb": "Waterloo is one of Canada's leading tech and startup hubs, built around the University of Waterloo's software-engineering talent pipeline.",
+    "industries": [
+      "Software engineering",
+      "Startups",
+      "Enterprise tech"
+    ]
+  },
+  {
+    "slug": "ottawa",
+    "city": "Ottawa",
+    "region": "Ontario",
+    "abbr": "ON",
+    "country": "Canada",
+    "cc": "ca",
+    "blurb": "Ottawa has a long-standing government-IT and telecom-technology employer base, with a growing cybersecurity sector.",
+    "industries": [
+      "Government IT",
+      "Telecom",
+      "Cybersecurity"
+    ]
+  },
+  {
+    "slug": "mississauga",
+    "city": "Mississauga",
+    "region": "Ontario",
+    "abbr": "ON",
+    "country": "Canada",
+    "cc": "ca",
+    "blurb": "Mississauga is a major corporate-headquarters hub in the Greater Toronto Area, with significant enterprise-IT and logistics-technology hiring.",
+    "industries": [
+      "Enterprise IT",
+      "Logistics tech",
+      "Corporate services"
+    ]
+  },
+  {
+    "slug": "brampton",
+    "city": "Brampton",
+    "region": "Ontario",
+    "abbr": "ON",
+    "country": "Canada",
+    "cc": "ca",
+    "blurb": "Brampton, part of the Greater Toronto Area, has a growing logistics-technology and enterprise-IT employer base.",
+    "industries": [
+      "Logistics tech",
+      "Enterprise IT"
+    ]
+  },
+  {
+    "slug": "london-ontario",
+    "city": "London",
+    "region": "Ontario",
+    "abbr": "ON",
+    "country": "Canada",
+    "cc": "ca",
+    "blurb": "London, Ontario has an insurance and financial-services technology base, alongside healthcare IT tied to its research institutions.",
+    "industries": [
+      "Insurance tech",
+      "Financial services IT",
+      "Healthcare IT"
+    ]
+  },
+  {
+    "slug": "hamilton",
+    "city": "Hamilton",
+    "region": "Ontario",
+    "abbr": "ON",
+    "country": "Canada",
+    "cc": "ca",
+    "blurb": "Hamilton has a growing advanced-manufacturing technology base alongside an expanding healthcare-IT employer presence.",
+    "industries": [
+      "Advanced manufacturing",
+      "Healthcare IT"
+    ]
+  },
+  {
+    "slug": "windsor",
+    "city": "Windsor",
+    "region": "Ontario",
+    "abbr": "ON",
+    "country": "Canada",
+    "cc": "ca",
+    "blurb": "Windsor's technology employers are centered on automotive and manufacturing IT, with cross-border logistics-technology hiring.",
+    "industries": [
+      "Automotive tech",
+      "Manufacturing IT",
+      "Logistics tech"
+    ]
+  },
+  {
+    "slug": "kingston",
+    "city": "Kingston",
+    "region": "Ontario",
+    "abbr": "ON",
+    "country": "Canada",
+    "cc": "ca",
+    "blurb": "Kingston has a healthcare-IT and research-technology base tied to Queen's University, with a growing local tech sector.",
+    "industries": [
+      "Healthcare IT",
+      "Research tech"
+    ]
+  },
+  {
+    "slug": "surrey",
+    "city": "Surrey",
+    "region": "British Columbia",
+    "abbr": "BC",
+    "country": "Canada",
+    "cc": "ca",
+    "blurb": "Surrey is part of the Metro Vancouver tech corridor, with a growing enterprise-software and logistics-technology employer base.",
+    "industries": [
+      "Enterprise software",
+      "Logistics tech"
+    ]
+  },
+  {
+    "slug": "burnaby",
+    "city": "Burnaby",
+    "region": "British Columbia",
+    "abbr": "BC",
+    "country": "Canada",
+    "cc": "ca",
+    "blurb": "Burnaby, part of Metro Vancouver, hosts a concentration of enterprise-software and gaming/interactive-media employers.",
+    "industries": [
+      "Enterprise software",
+      "Gaming/interactive media"
+    ]
+  },
+  {
+    "slug": "victoria",
+    "city": "Victoria",
+    "region": "British Columbia",
+    "abbr": "BC",
+    "country": "Canada",
+    "cc": "ca",
+    "blurb": "Victoria has a growing technology sector with a notable concentration of video-game development and software companies.",
+    "industries": [
+      "Video games",
+      "Software"
+    ]
+  },
+  {
+    "slug": "kelowna",
+    "city": "Kelowna",
+    "region": "British Columbia",
+    "abbr": "BC",
+    "country": "Canada",
+    "cc": "ca",
+    "blurb": "Kelowna, in British Columbia's Okanagan region, has a growing technology and software employer base.",
+    "industries": [
+      "Software",
+      "Tech startups"
+    ]
+  },
+  {
+    "slug": "montreal",
+    "city": "Montreal",
+    "region": "Quebec",
+    "abbr": "QC",
+    "country": "Canada",
+    "cc": "ca",
+    "blurb": "Montreal is a major AI-research hub and home to a significant video-game development and aerospace-technology industry.",
+    "industries": [
+      "AI research",
+      "Video games",
+      "Aerospace"
+    ]
+  },
+  {
+    "slug": "quebec-city",
+    "city": "Quebec City",
+    "region": "Quebec",
+    "abbr": "QC",
+    "country": "Canada",
+    "cc": "ca",
+    "blurb": "Quebec City has a strong insurance and financial-services technology base, with a growing local software sector.",
+    "industries": [
+      "Insurance tech",
+      "Financial services IT"
+    ]
+  },
+  {
+    "slug": "calgary",
+    "city": "Calgary",
+    "region": "Alberta",
+    "abbr": "AB",
+    "country": "Canada",
+    "cc": "ca",
+    "blurb": "Calgary's technology sector is tied to the energy industry's digital transformation, with a growing fintech and tech-diversification push.",
+    "industries": [
+      "Energy tech",
+      "Fintech"
+    ]
+  },
+  {
+    "slug": "edmonton",
+    "city": "Edmonton",
+    "region": "Alberta",
+    "abbr": "AB",
+    "country": "Canada",
+    "cc": "ca",
+    "blurb": "Edmonton has an AI-research hub tied to the University of Alberta, with energy-technology and health-technology employers.",
+    "industries": [
+      "AI research",
+      "Energy tech",
+      "Health tech"
+    ]
+  },
+  {
+    "slug": "halifax",
+    "city": "Halifax",
+    "region": "Nova Scotia",
+    "abbr": "NS",
+    "country": "Canada",
+    "cc": "ca",
+    "blurb": "Halifax has a growing tech sector including ocean technology and fintech back-office operations.",
+    "industries": [
+      "Ocean tech",
+      "Fintech"
+    ]
+  },
+  {
+    "slug": "winnipeg",
+    "city": "Winnipeg",
+    "region": "Manitoba",
+    "abbr": "MB",
+    "country": "Canada",
+    "cc": "ca",
+    "blurb": "Winnipeg has a growing enterprise-IT and fintech employer base, alongside an aerospace-manufacturing technology sector.",
+    "industries": [
+      "Enterprise IT",
+      "Fintech",
+      "Aerospace manufacturing"
+    ]
+  },
+  {
+    "slug": "saskatoon",
+    "city": "Saskatoon",
+    "region": "Saskatchewan",
+    "abbr": "SK",
+    "country": "Canada",
+    "cc": "ca",
+    "blurb": "Saskatoon is a hub for agricultural and mining technology, with a growing enterprise-software sector.",
+    "industries": [
+      "Agtech",
+      "Mining tech",
+      "Enterprise software"
+    ]
+  },
+  {
+    "slug": "regina",
+    "city": "Regina",
+    "region": "Saskatchewan",
+    "abbr": "SK",
+    "country": "Canada",
+    "cc": "ca",
+    "blurb": "Regina's technology sector includes agricultural and energy-sector technology, with a growing enterprise-IT employer base.",
+    "industries": [
+      "Agtech",
+      "Energy tech",
+      "Enterprise IT"
+    ]
+  },
+  {
+    "slug": "wollongong",
+    "city": "Wollongong",
+    "region": "New South Wales",
+    "abbr": "NSW",
+    "country": "Australia",
+    "cc": "au",
+    "blurb": "Wollongong has a growing technology sector tied to the University of Wollongong, alongside advanced-manufacturing technology employers.",
+    "industries": [
+      "Advanced manufacturing",
+      "Research tech"
+    ]
+  },
+  {
+    "slug": "newcastle",
+    "city": "Newcastle",
+    "region": "New South Wales",
+    "abbr": "NSW",
+    "country": "Australia",
+    "cc": "au",
+    "blurb": "Newcastle has a growing technology sector, including energy-transition technology, supported by local university research.",
+    "industries": [
+      "Energy-transition tech",
+      "Research tech"
+    ]
+  },
+  {
+    "slug": "geelong",
+    "city": "Geelong",
+    "region": "Victoria",
+    "abbr": "VIC",
+    "country": "Australia",
+    "cc": "au",
+    "blurb": "Geelong has a growing technology sector including advanced-manufacturing and health-technology employers.",
+    "industries": [
+      "Advanced manufacturing",
+      "Health tech"
+    ]
+  },
+  {
+    "slug": "brisbane",
+    "city": "Brisbane",
+    "region": "Queensland",
+    "abbr": "QLD",
+    "country": "Australia",
+    "cc": "au",
+    "blurb": "Brisbane has a growing fintech and health-technology sector, alongside significant government-IT employment.",
+    "industries": [
+      "Fintech",
+      "Health tech",
+      "Government IT"
+    ]
+  },
+  {
+    "slug": "gold-coast",
+    "city": "Gold Coast",
+    "region": "Queensland",
+    "abbr": "QLD",
+    "country": "Australia",
+    "cc": "au",
+    "blurb": "Gold Coast has a growing technology and digital-media sector, alongside tourism-technology employers.",
+    "industries": [
+      "Digital media",
+      "Tourism tech"
+    ]
+  },
+  {
+    "slug": "sunshine-coast",
+    "city": "Sunshine Coast",
+    "region": "Queensland",
+    "abbr": "QLD",
+    "country": "Australia",
+    "cc": "au",
+    "blurb": "Sunshine Coast has a growing technology sector including health-technology employers.",
+    "industries": [
+      "Health tech",
+      "Tech startups"
+    ]
+  },
+  {
+    "slug": "perth",
+    "city": "Perth",
+    "region": "Western Australia",
+    "abbr": "WA",
+    "country": "Australia",
+    "cc": "au",
+    "blurb": "Perth's technology sector is closely tied to the mining and resources industry's digital transformation, alongside a growing enterprise-IT employer base.",
+    "industries": [
+      "Mining tech",
+      "Enterprise IT"
+    ]
+  },
+  {
+    "slug": "adelaide",
+    "city": "Adelaide",
+    "region": "South Australia",
+    "abbr": "SA",
+    "country": "Australia",
+    "cc": "au",
+    "blurb": "Adelaide is a hub for defense technology and the growing space industry, alongside fintech and health-technology employers.",
+    "industries": [
+      "Defense tech",
+      "Space industry",
+      "Fintech"
+    ]
+  },
+  {
+    "slug": "canberra",
+    "city": "Canberra",
+    "region": "Australian Capital Territory",
+    "abbr": "ACT",
+    "country": "Australia",
+    "cc": "au",
+    "blurb": "Canberra, as the national capital, is a major hub for government IT and cybersecurity employment.",
+    "industries": [
+      "Government IT",
+      "Cybersecurity"
+    ]
+  },
+  {
+    "slug": "hobart",
+    "city": "Hobart",
+    "region": "Tasmania",
+    "abbr": "TAS",
+    "country": "Australia",
+    "cc": "au",
+    "blurb": "Hobart has a growing technology sector, including marine and Antarctic research technology.",
+    "industries": [
+      "Marine/research tech",
+      "Tech startups"
+    ]
+  }
+]

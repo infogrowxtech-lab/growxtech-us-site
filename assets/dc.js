@@ -7,6 +7,16 @@
   var HOLE = /\{\{\s*([^}]*?)\s*\}\}/g;
   var WHOLE = /^\{\{\s*([^}]*?)\s*\}\}$/;
 
+  // SVG elements must be created with createElementNS, or they land in the
+  // HTML namespace and render as nothing (no fill/stroke/paint at all).
+  var SVG_NS = 'http://www.w3.org/2000/svg';
+  var SVG_TAGS = {
+    svg: 1, g: 1, path: 1, circle: 1, ellipse: 1, line: 1, rect: 1,
+    polyline: 1, polygon: 1, text: 1, tspan: 1, defs: 1, use: 1, symbol: 1,
+    lineargradient: 1, radialgradient: 1, stop: 1, clippath: 1, mask: 1,
+    pattern: 1, marker: 1, image: 1, foreignobject: 1
+  };
+
   function lookup(path, scope) {
     path = path.trim();
     if (path === 'true') return true;
@@ -66,7 +76,7 @@
       return;
     }
     if (tag === 'helmet') return;
-    var el = doc.createElement(tag);
+    var el = SVG_TAGS[tag] ? doc.createElementNS(SVG_NS, tag) : doc.createElement(tag);
     var attrs = n.attributes;
     for (var a = 0; a < attrs.length; a++) {
       var name = attrs[a].name, val = attrs[a].value;

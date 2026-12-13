@@ -51,7 +51,7 @@ body.grobo-open .grobo-launch{transform:scale(.86); opacity:.5;}
   position:fixed; bottom:20px; right:20px; z-index:71;
   width:min(390px, calc(100vw - 24px));
   height:min(600px, calc(100dvh - 40px));
-  background:#FBF7F1; color:#0B1640;
+  background:#FFFFFF; color:#0B1640;
   border:1px solid #ECE4D6;
   border-radius:24px;
   box-shadow:0 30px 70px rgba(11,22,64,.22);
@@ -86,7 +86,7 @@ body.grobo-open .grobo-launch{transform:scale(.86); opacity:.5;}
 
 .grobo-msgs{flex:1; overflow-y:auto; padding:16px 14px; display:flex; flex-direction:column; gap:12px;}
 
-.grobo-msgs{background:#FBF7F1;}
+.grobo-msgs{background:#FFFFFF;}
 
 
 .gm{display:flex; align-items:flex-end; gap:8px; max-width:92%; animation:rise .3s ease both;}
@@ -94,7 +94,7 @@ body.grobo-open .grobo-launch{transform:scale(.86); opacity:.5;}
 .gm-face{width:28px; height:28px; border-radius:50%; object-fit:cover; object-position:top center; background:rgba(255,255,255,.9); flex:none;}
 .gm-b{padding:10px 14px; border-radius:14px; font-size:.87rem; line-height:1.55;}
 .gm.bot .gm-b{background:#FFFFFF; border:1px solid var(--line); border-bottom-left-radius:4px; box-shadow:0 2px 8px rgba(11,22,64,.06);}
-.gm.user .gm-b{background:#0B1640; color:#FBF7F1; border:1px solid #0B1640; border-bottom-right-radius:4px; box-shadow:0 2px 8px rgba(11,22,64,.06);}
+.gm.user .gm-b{background:#0B1640; color:#FFFFFF; border:1px solid #0B1640; border-bottom-right-radius:4px; box-shadow:0 2px 8px rgba(11,22,64,.06);}
 .gm.bot a{color:#9A5800;}
 .gacts{display:flex; flex-wrap:wrap; gap:8px; margin-top:4px;}
 .gact{
