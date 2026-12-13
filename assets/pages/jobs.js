@@ -103,7 +103,7 @@ class Component extends DCLogic {
     if (!l) return 'Remote';
     if (/canada/.test(l) || endsWithCode(l, CA_PROV) || hasAny(l, CA_CITY)) return 'Canada';
     if (/australia|\baus\b/.test(l) || endsWithCode(l, AU_STATE) || hasAny(l, AU_CITY)) return 'Australia';
-    if (/\busa\b|\bu\.s\.a?\.?\b|united states|\bamerica\b/.test(l) || endsWithCode(l, US_STATE)) return 'USA';
+    if (/\busa\b|\bus\b|\bu\.s\.a?\.?\b|united states|\bamerica\b/.test(l) || endsWithCode(l, US_STATE)) return 'USA';
     if (/remote|anywhere|worldwide|global/.test(l)) return 'Remote';
     return 'Other';
   }
@@ -120,21 +120,34 @@ class Component extends DCLogic {
 
   Component.prototype.pageMount = function () {
     var self = this;
+    // Jobicy's geo filter does the USA/Canada/Australia targeting for us
+    // directly (jobGeo), which is far more reliable than guessing a market
+    // from free-text location strings alone. Arbeitnow was dropped: it is a
+    // Germany/Europe job board, so virtually every listing it returned was
+    // getting classified 'Other' and thrown away anyway — pure wasted load.
     var sources = [
       getJSON('https://remotive.com/api/remote-jobs?limit=100').then(function (d) {
         return (d.jobs || []).map(function (j) { return { t: j.title, c: j.company_name, l: j.candidate_required_location || 'Remote', u: j.url, d: j.publication_date, g: j.tags || [] }; });
       }),
-      getJSON('https://www.arbeitnow.com/api/job-board-api').then(function (d) {
-        return (d.data || []).map(function (j) { return { t: j.title, c: j.company_name, l: j.location || (j.remote ? 'Remote' : ''), u: j.url, d: new Date((j.created_at || 0) * 1000).toISOString(), g: j.tags || [] }; });
-      }),
       getJSON('https://remoteok.com/api').then(function (d) {
         return (Array.isArray(d) ? d : []).filter(function (j) { return j && j.position; }).map(function (j) { return { t: j.position, c: j.company, l: j.location || 'Remote', u: j.url, d: j.date, g: j.tags || [] }; });
+      }),
+      getJSON('https://jobicy.com/api/v2/remote-jobs?count=100&geo=usa').then(function (d) {
+        return (d.jobs || []).map(function (j) { return { t: j.jobTitle, c: j.companyName, l: 'USA', u: j.url, d: j.pubDate, g: j.jobIndustry || [] }; });
+      }),
+      getJSON('https://jobicy.com/api/v2/remote-jobs?count=100&geo=canada').then(function (d) {
+        return (d.jobs || []).map(function (j) { return { t: j.jobTitle, c: j.companyName, l: 'Canada', u: j.url, d: j.pubDate, g: j.jobIndustry || [] }; });
+      }),
+      getJSON('https://jobicy.com/api/v2/remote-jobs?count=100&geo=australia').then(function (d) {
+        return (d.jobs || []).map(function (j) { return { t: j.jobTitle, c: j.companyName, l: 'Australia', u: j.url, d: j.pubDate, g: j.jobIndustry || [] }; });
       })
     ];
     Promise.allSettled(sources).then(function (res) {
       var all = [];
       res.forEach(function (r) { if (r.status === 'fulfilled') all = all.concat(r.value); });
       all = all.filter(function (j) { return j.t && j.u; });
+      var seen = {};
+      all = all.filter(function (j) { if (seen[j.u]) return false; seen[j.u] = 1; return true; });
       all.forEach(function (j) { j.m = market(j.l); });
       // This page only has tabs for USA/Canada/Australia/Remote, so a job
       // that lands in no real market (say, a Berlin or Mumbai listing) is
