@@ -12,7 +12,7 @@
 <style>
 body{margin:0;background:#FFFFFF}*{box-sizing:border-box}a{color:#0B1640}a:not([class]):hover{color:#9A5800}
 :focus-visible{outline:3px solid #F39F1B;outline-offset:3px}
-details summary{cursor:pointer;list-style:none}details summary::-webkit-details-marker{display:none}details[open] .gx-plus{transform:rotate(45deg)}.gx-menu:not(.gx-mnav)>summary{border-bottom:2px solid transparent;transition:border-color .15s ease}.gx-menu:not(.gx-mnav):hover>.gx-pop{display:grid!important}.gx-menu:not(.gx-mnav):hover>summary{border-bottom:2px solid #0B1640;font-weight:700}
+details summary{cursor:pointer;list-style:none}details summary::-webkit-details-marker{display:none}details[open] .gx-plus{transform:rotate(45deg)}.gx-menu:not(.gx-mnav)>summary{border-bottom:2px solid transparent;transition:border-color .15s ease}.gx-svitem,.gx-svitem:visited,.gx-svitem:active,.gx-svitem:focus{color:#0B1640!important}.gx-svname{display:block;font-weight:500}.gx-svitem:hover .gx-svname{font-weight:700}.gx-menu:not(.gx-mnav):hover>.gx-pop{display:grid!important}.gx-menu:not(.gx-mnav):hover>summary{border-bottom:2px solid #0B1640;font-weight:700}
 .gx-menu[open] .gx-pop{display:grid!important}
 .gx-btn{transition:transform .15s ease,box-shadow .15s ease}.gx-btn:hover{transform:translateY(-2px)}
 .gx-lift{transition:transform .25s ease,box-shadow .25s ease}.gx-lift:hover{transform:translateY(-6px);box-shadow:0 22px 44px rgba(11,22,64,.12)}
@@ -46,7 +46,7 @@ input,select,textarea{font:inherit;color:#0B1640}
 <summary style="display: flex; align-items: center; gap: 6px; padding: 7px 0; color: #9A5800; font-weight: 700">Services <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#0B1640" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></summary>
 <div class="gx-pop" style="display: none; position: absolute; top: calc(100% + 10px); left: -8px; width: 380px; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 18px; padding: 8px; box-shadow: 0 24px 48px rgba(11,22,64,.16); gap: 2px; z-index: 5">
 <sc-for list="{{ services }}" as="sv" hint-placeholder-count="5">
-<a href="{{ sv.href }}" style="display: flex; gap: 12px; align-items: center; padding: 10px; border-radius: 12px; text-decoration: none"><span style="width: 38px; height: 38px; border-radius: 10px; background: {{ sv.bg }}; display: grid; place-items: center; font-family: 'Fraunces', serif; font-weight: 800; flex-shrink: 0">{{ sv.n }}</span><span><span style="display: block; font-weight: 600">{{ sv.name }}</span><span style="font-size: 13px; color: #5B6483">{{ sv.short }}</span></span></a>
+<a href="{{ sv.href }}" class="gx-svitem" style="display: flex; gap: 12px; align-items: center; padding: 10px; border-radius: 12px; text-decoration: none"><span style="width: 38px; height: 38px; border-radius: 10px; background: {{ sv.bg }}; display: grid; place-items: center; font-family: 'Fraunces', serif; font-weight: 800; flex-shrink: 0">{{ sv.n }}</span><span><span class="gx-svname">{{ sv.name }}</span><span style="font-size: 13px; color: #5B6483">{{ sv.short }}</span></span></a>
 </sc-for>
 </div>
 </details>
@@ -54,7 +54,7 @@ input,select,textarea{font:inherit;color:#0B1640}
 <summary style="display: flex; align-items: center; gap: 6px; padding: 7px 0">Free tools <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#0B1640" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></summary>
 <div class="gx-pop" style="display: none; position: absolute; top: calc(100% + 10px); left: -8px; width: 330px; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 18px; padding: 8px; box-shadow: 0 24px 48px rgba(11,22,64,.16); gap: 2px; z-index: 5">
 <sc-for list="{{ tools }}" as="t" hint-placeholder-count="5">
-<a href="{{ t.href }}" style="display: flex; gap: 12px; align-items: center; padding: 10px; border-radius: 12px; text-decoration: none"><span style="width: 38px; height: 38px; border-radius: 10px; background: {{ t.bg }}; display: grid; place-items: center; font-family: 'Fraunces', serif; font-weight: 800; flex-shrink: 0">{{ t.mark }}</span><span><span style="display: block; font-weight: 600">{{ t.name }}</span><span style="font-size: 13px; color: #5B6483">{{ t.short }}</span></span></a>
+<a href="{{ t.href }}" class="gx-svitem" style="display: flex; gap: 12px; align-items: center; padding: 10px; border-radius: 12px; text-decoration: none"><span style="width: 38px; height: 38px; border-radius: 10px; background: {{ t.bg }}; display: grid; place-items: center; font-family: 'Fraunces', serif; font-weight: 800; flex-shrink: 0">{{ t.mark }}</span><span><span class="gx-svname">{{ t.name }}</span><span style="font-size: 13px; color: #5B6483">{{ t.short }}</span></span></a>
 </sc-for>
 </div>
 </details>
