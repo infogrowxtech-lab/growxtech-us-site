@@ -52,7 +52,7 @@ class Component extends DCLogic {
     var out = this.common();
     out.modes = [['resume', 'Score my resume'], ['linkedin', 'Score my LinkedIn PDF']].map((m) => {
       var on = this.state.mode === m[0];
-      return { label: m[1], sel: on ? 'true' : 'false', bg: on ? '#0B1640' : 'transparent', fg: on ? '#FBF7F1' : '#0B1640', pick: () => this.setState({ mode: m[0] }) };
+      return { label: m[1], sel: on ? 'true' : 'false', bg: on ? '#0B1640' : 'transparent', fg: on ? '#FFFFFF' : '#0B1640', pick: () => this.setState({ mode: m[0] }) };
     });
     out.dropTitle = this.state.mode === 'resume' ? 'Drop your resume PDF here' : 'Drop your LinkedIn PDF here';
     out.fileName = this.state.file ? 'Ready: ' + this.state.file : '';

@@ -2,7 +2,7 @@
    with holes for each page's own content. Same rules as patches.js. */
 'use strict';
 
-const BTN_DARK = 'background: #0B1640; color: #FBF7F1; border: 2px solid #0B1640; text-decoration: none; font-weight: 700; font-size: 16px; padding: 13px 22px; border-radius: 14px; display: inline-flex; align-items: center; gap: 9px';
+const BTN_DARK = 'background: #0B1640; color: #FFFFFF; border: 2px solid #0B1640; text-decoration: none; font-weight: 700; font-size: 16px; padding: 13px 22px; border-radius: 14px; display: inline-flex; align-items: center; gap: 9px';
 
 module.exports = {
   'CourseResumeWriting.dc.html': [
@@ -16,7 +16,7 @@ module.exports = {
      '<div id="lesson" style="position: relative; aspect-ratio: 16 / 9; border-radius: 26px; overflow: hidden; background: linear-gradient(135deg, #FFEDB8, #FDE2BC); border: 1px solid #F3D58A; scroll-margin-top: 90px">'],
     ['max-width: 12em">Resume Writing Fundamentals</b></div>', 'max-width: 12em">{{ c.title }}</b></div>'],
     [/<button type="button" aria-label="Play the lesson video"[\s\S]*?<\/button>\n<\/div>/,
-     '<span aria-hidden="true" class="gx-pulse" style="position: absolute; left: 50%; top: 58%; transform: translate(-50%, -50%); width: 78px; height: 78px; border-radius: 50%; background: #0B1640; display: grid; place-items: center"><svg width="28" height="28" viewBox="0 0 24 24" fill="#FBF7F1" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span>\n<div class="gx-player"><div id="gxPlayer"></div></div>\n</div>'],
+     '<span aria-hidden="true" class="gx-pulse" style="position: absolute; left: 50%; top: 58%; transform: translate(-50%, -50%); width: 78px; height: 78px; border-radius: 50%; background: #0B1640; display: grid; place-items: center"><svg width="28" height="28" viewBox="0 0 24 24" fill="#FFFFFF" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span>\n<div class="gx-player"><div id="gxPlayer"></div></div>\n</div>'],
     ['<div style="width: 0%; height: 100%; background: #F39F1B"></div></div><span style="font-family: \'JetBrains Mono\', monospace; font-size: 13px">0%</span></div>',
      '<div id="gxProgressBar" style="width: 0%; height: 100%; background: #F39F1B; transition: width .4s ease"></div></div><span id="gxProgressPct" style="font-family: \'JetBrains Mono\', monospace; font-size: 13px">0%</span></div>'],
     ['<a href="https://www.youtube.com/" style="font-size: 14px; color: #3A4468">Prefer to watch on YouTube directly?</a>',

@@ -90,7 +90,7 @@ function ctaActions(html) {
     const href = grab(/href="([^"]*)"/, attrs);
     const gro = /data-grobo/.test(attrs) ? unescape(grab(/data-grobo="([^"]*)"/, attrs)) || ' ' : null;
     const first = out.length === 0;
-    out.push({ label: text(inner), href: href || '/contact', grobo: gro, bg: first ? '#0B1640' : '#FFFFFF', fg: first ? '#FBF7F1' : '#0B1640' });
+    out.push({ label: text(inner), href: href || '/contact', grobo: gro, bg: first ? '#0B1640' : '#FFFFFF', fg: first ? '#FFFFFF' : '#0B1640' });
     return m;
   });
   return out.slice(0, 2);
@@ -180,7 +180,7 @@ function docData(html, file) {
       cta_h2: text(grab(/<h2[^>]*>([\s\S]*?)<\/h2>/, band)) || 'Questions? Talk to a real person.',
       cta_p: text(grab(/<p>([\s\S]*?)<\/p>/, band)) || 'Call us, message us on WhatsApp, or book a free consultation.',
       actions: acts.length ? acts : [
-        { label: 'Book a free call', href: '/contact#book', grobo: null, bg: '#0B1640', fg: '#FBF7F1' },
+        { label: 'Book a free call', href: '/contact#book', grobo: null, bg: '#0B1640', fg: '#FFFFFF' },
         { label: 'Call +1 (628) 202-3466', href: 'tel:+16282023466', grobo: null, bg: '#FFFFFF', fg: '#0B1640' }
       ]
     }

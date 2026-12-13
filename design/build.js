@@ -55,7 +55,7 @@ function transformHead(h, helmet) {
   h = h.replace(/<link rel="stylesheet" href="\/assets\/style\.css">\s*/g, '');
   h = h.replace(/<link rel="stylesheet" href="https:\/\/fonts\.googleapis\.com\/css2\?family=Sora[^"]*">\s*/g, '');
   h = h.replace(/<link rel="preconnect" href="https:\/\/fonts\.(googleapis|gstatic)\.com"( crossorigin)?>\s*/g, '');
-  h = h.replace(/<meta name="theme-color" content="[^"]*">/, '<meta name="theme-color" content="#FBF7F1">');
+  h = h.replace(/<meta name="theme-color" content="[^"]*">/, '<meta name="theme-color" content="#FFFFFF">');
   return h.trimEnd() + '\n' + FONT_PRECONNECT + '\n' + helmet.trim() + '\n' + HEAD_EXTRA;
 }
 
