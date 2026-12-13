@@ -12,7 +12,7 @@
 <style>
 body{margin:0;background:#FFFFFF}*{box-sizing:border-box}a{color:#0B1640}a:not([class]):hover{color:#9A5800}
 :focus-visible{outline:3px solid #F39F1B;outline-offset:3px}
-details summary{cursor:pointer;list-style:none}details summary::-webkit-details-marker{display:none}details[open] .gx-plus{transform:rotate(45deg)}.gx-menu:not(.gx-mnav)>summary{border-bottom:2px solid transparent;transition:border-color .15s ease}@media (hover:hover){.gx-menu:not(.gx-mnav):hover>.gx-pop{display:grid!important}.gx-menu:not(.gx-mnav):hover>summary{border-bottom:2px solid #0B1640;font-weight:700}}
+details summary{cursor:pointer;list-style:none}details summary::-webkit-details-marker{display:none}details[open] .gx-plus{transform:rotate(45deg)}.gx-menu:not(.gx-mnav)>summary{border-bottom:2px solid transparent;transition:border-color .15s ease}.gx-menu:not(.gx-mnav):hover>.gx-pop{display:grid!important}.gx-menu:not(.gx-mnav):hover>summary{border-bottom:2px solid #0B1640;font-weight:700}
 .gx-menu[open] .gx-pop{display:grid!important}
 .gx-btn{transition:transform .15s ease,box-shadow .15s ease}.gx-btn:hover{transform:translateY(-2px)}
 .gx-lift{transition:transform .25s ease,box-shadow .25s ease}.gx-lift:hover{transform:translateY(-6px);box-shadow:0 22px 44px rgba(11,22,64,.12)}
@@ -162,11 +162,14 @@ input,select,textarea{font:inherit;color:#0B1640}
 <section id="refer-form" style="padding: 24px max(12px, env(safe-area-inset-right, 0px)) 24px max(12px, env(safe-area-inset-left, 0px))">
 <div class="gx-rev" style="position: relative; overflow: hidden; background: #FFEDB8; border: 1px solid #F3D58A; border-radius: 40px; padding: clamp(28px, 5vw, 56px) clamp(22px, 5vw, 64px)">
 <div aria-hidden="true" class="gx-float" style="position: absolute; right: -70px; top: -70px; width: 260px; height: 260px; border-radius: 50%; border: 40px solid rgba(243,159,27,.25)"></div>
-<div style="position: relative; max-width: 620px; display: flex; flex-direction: column; gap: 18px">
+<div class="gx-2col" style="position: relative; display: grid; grid-template-columns: 0.9fr 1.1fr; gap: clamp(24px, 4vw, 56px); align-items: center">
+<div style="display: flex; flex-direction: column; gap: 18px">
 <h2 style="margin: 0; font-family: 'Fraunces', serif; font-weight: 800; font-size: clamp(30px, 4vw, 44px); line-height: 1.05; letter-spacing: -0.02em; text-wrap: balance">Refer a friend and earn up to $500 per successful referral!</h2>
-<p style="margin: 0; font-size: 18px; color: #3A4468; max-width: 34em">Fill in their details below, we'll take it from there.</p>
+<p style="margin: 0; font-size: 18px; color: #3A4468; max-width: 34em">Fill in their details, we'll take it from there.</p>
+</div>
+<div>
 <sc-if value="{{ sent }}" hint-placeholder-val="{{ false }}">
-<div class="gx-in" style="display: flex; flex-direction: column; gap: 14px; align-items: flex-start; padding-block: 14px">
+<div class="gx-in" style="background: #FFFFFF; border: 1px solid #F3D58A; border-radius: 24px; padding: clamp(18px, 3vw, 28px); display: flex; flex-direction: column; gap: 14px; align-items: flex-start">
 <span style="width: 64px; height: 64px; border-radius: 50%; background: #D5F0E2; display: grid; place-items: center"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#157A52" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span>
 <h3 style="margin: 0; font-family: 'Fraunces', serif; font-weight: 800; font-size: 28px">Thanks, got it!</h3>
 <p style="margin: 0; color: #3A4468">We'll reach out to your friend shortly. You'll hear from us once they enrol.</p>
@@ -189,6 +192,7 @@ input,select,textarea{font:inherit;color:#0B1640}
 <button type="button" onClick="{{ send }}" class="gx-btn" style="cursor: pointer; align-self: flex-start; background: #F39F1B; color: #0B1640; border: 0; border-radius: 14px; padding: 15px 26px; font-weight: 800; font-size: 17px">{{ sendLabel }}</button>
 </div>
 </sc-if>
+</div>
 </div>
 </div>
 </section>
