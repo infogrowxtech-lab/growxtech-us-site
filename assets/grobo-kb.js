@@ -579,44 +579,5 @@ window.GROBO_KB = (function () {
     'contactno':'contact', 'phoneno':'phone', 'mobile':'phone', 'whatsup':'whatsapp', 'wapp':'whatsapp'
   };
 
-  /* Many visitors type in Hindi script on a phone keyboard, not Hinglish.
-     normalise() strips anything outside a-z0-9, which wipes Devanagari
-     text to blank spaces and leaves Charlie with zero signal — that is
-     the main reason it looked like it "understood nothing" for a lot of
-     real users. This maps the common job-search words people actually
-     type (several spellings each) to the same English keywords SYN
-     already expands, so a Hindi-script message gets matched the same
-     way a Hinglish one does. It does not need to be a full dictionary,
-     just cover the words this chatbot's topics actually turn on. */
-  var HI = {
-    'नौकरी':'job', 'नौकरियां':'job', 'नौकरियाँ':'job', 'जॉब':'job', 'काम':'job', 'वेकेंसी':'job',
-    'रिज्यूमे':'resume', 'रिज्यूम':'resume', 'रिज़्यूमे':'resume', 'सीवी':'cv', 'बायोडाटा':'resume',
-    'कीमत':'price', 'दाम':'price', 'पैसा':'price', 'पैसे':'price', 'फीस':'price', 'शुल्क':'price',
-    'कितना':'kitna', 'कितने':'kitna', 'कितनी':'kitna',
-    'वीज़ा':'visa', 'वीजा':'visa',
-    'ट्रेनिंग':'training', 'प्रशिक्षण':'training', 'कोर्स':'training', 'क्लास':'training',
-    'इंटरव्यू':'interview', 'साक्षात्कार':'interview',
-    'मदद':'help', 'सहायता':'help',
-    'हां':'yes', 'हाँ':'yes', 'जी':'yes', 'नहीं':'no',
-    'कैसे':'how', 'क्या':'what', 'कब':'when', 'कहाँ':'where', 'कहा':'where', 'कौन':'who', 'क्यों':'why',
-    'धन्यवाद':'thanks', 'शुक्रिया':'thanks',
-    'सैलरी':'salary', 'तनख्वाह':'salary', 'वेतन':'salary',
-    'इंसान':'human', 'व्यक्ति':'human', 'एजेंट':'agent', 'एडवाइजर':'advisor',
-    'रेफरल':'referral', 'रेफर':'refer',
-    'कंपनी':'company', 'सेवा':'service', 'सेवाएं':'service',
-    'चाहिए':'need', 'जरूरत':'need', 'जल्दी':'urgent', 'अभी':'now',
-    'प्लेसमेंट':'placement', 'नियुक्ति':'placement',
-    'बात':'talk', 'फोन':'phone', 'कॉल':'call', 'बुलाओ':'call'
-  };
-  // Precompiled so grobo.js can run one global replace per message instead
-  // of a per-word loop; longer keys first so e.g. "नौकरियां" matches before
-  // a shorter overlapping key would.
-  var HI_KEYS = Object.keys(HI).sort(function (a, b) { return b.length - a.length; });
-  var HI_RE = HI_KEYS.length ? new RegExp(HI_KEYS.join('|'), 'g') : null;
-  function translit(s) {
-    if (!HI_RE || !s || !/[ऀ-ॿ]/.test(s)) return s;
-    return s.replace(HI_RE, function (m) { return ' ' + HI[m] + ' '; });
-  }
-
-  return { KB: KB, RULES: RULES, FALLBACK: FALLBACK, CLARIFY: CLARIFY, SYN: SYN, translit: translit };
+  return { KB: KB, RULES: RULES, FALLBACK: FALLBACK, CLARIFY: CLARIFY, SYN: SYN };
 })();
