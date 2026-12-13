@@ -151,11 +151,11 @@ class Component extends DCLogic {
         { name: 'OPT clock', short: 'Count the days you have left', href: '/opt-clock', bg: '#0B1640; color: #F39F1B', mark: 'O' },
         { name: 'Free courses', short: 'Resume, ATS, LinkedIn, tech', href: '/courses', bg: '#D5F0E2', mark: 'C' }      ],
       services: [
-        { n: '1', bg: '#FFEDB8', name: 'Resume Writing & LinkedIn Optimization', short: 'ATS-friendly resume and a LinkedIn makeover' },
-        { n: '2', bg: '#D6E6FB', name: 'Recruiter-Led Profile Marketing', short: 'A recruiter markets your profile every day' },
-        { n: '3', bg: '#D5F0E2', name: 'Technical Training for Job Roles', short: '20 days of hands-on projects' },
-        { n: '4', bg: '#E4DDFB', name: 'Interview Preparation & Mock Interviews', short: 'Mock rounds until you feel ready' },
-        { n: '5', bg: '#F6E3DF', name: 'Background Verification', short: 'Get ready for employer background checks' }
+        { n: '1', bg: '#FFEDB8', name: 'Resume Writing & LinkedIn Optimization', short: 'ATS-friendly resume and a LinkedIn makeover', href: '/service-resume-writing-linkedin' },
+        { n: '2', bg: '#D6E6FB', name: 'Recruiter-Led Profile Marketing', short: 'A recruiter markets your profile every day', href: '/service-recruiter-led-marketing' },
+        { n: '3', bg: '#D5F0E2', name: 'Technical Training for Job Roles', short: '20 days of hands-on projects', href: '/service-technical-training' },
+        { n: '4', bg: '#E4DDFB', name: 'Interview Preparation & Mock Interviews', short: 'Mock rounds until you feel ready', href: '/service-interview-preparation' },
+        { n: '5', bg: '#F6E3DF', name: 'Background Verification', short: 'Get ready for employer background checks', href: '/service-background-verification' }
       ],
       journey: [
         { n: 1, tag: 'BEFORE', text: 'Hundreds of applications. Then silence.', bg: '#ECE6F5', fg: '#0B1640', tilt: '-2deg', ring: 'rgba(11,22,64,.06)', tagBg: '#FFFFFF', tagFg: '#0B1640', panel: 'rgba(255,255,255,.7)', k: 'No reply', kc: '#6B7393', kl: 'Applied, applied, applied' },

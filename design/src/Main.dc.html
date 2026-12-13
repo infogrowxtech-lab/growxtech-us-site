@@ -93,7 +93,7 @@ details summary{cursor:pointer;list-style:none}details summary::-webkit-details-
 <summary style="display: flex; align-items: center; gap: 6px; padding: 7px 0">Services <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#0B1640" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></summary>
 <div class="gx-pop" style="display: none; position: absolute; top: calc(100% + 10px); left: -8px; width: 380px; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 18px; padding: 8px; box-shadow: 0 24px 48px rgba(11,22,64,.16); gap: 2px; z-index: 5">
 <sc-for list="{{ services }}" as="sv" hint-placeholder-count="5">
-<a href="Services.dc.html" style="display: flex; gap: 12px; align-items: center; padding: 10px; border-radius: 12px; text-decoration: none"><span style="width: 38px; height: 38px; border-radius: 10px; background: {{ sv.bg }}; display: grid; place-items: center; font-family: 'Fraunces', serif; font-weight: 800; flex-shrink: 0">{{ sv.n }}</span><span><span style="display: block; font-weight: 600">{{ sv.name }}</span><span style="font-size: 13px; color: #5B6483">{{ sv.short }}</span></span></a>
+<a href="{{ sv.href }}" style="display: flex; gap: 12px; align-items: center; padding: 10px; border-radius: 12px; text-decoration: none"><span style="width: 38px; height: 38px; border-radius: 10px; background: {{ sv.bg }}; display: grid; place-items: center; font-family: 'Fraunces', serif; font-weight: 800; flex-shrink: 0">{{ sv.n }}</span><span><span style="display: block; font-weight: 600">{{ sv.name }}</span><span style="font-size: 13px; color: #5B6483">{{ sv.short }}</span></span></a>
 </sc-for>
 </div>
 </details>
@@ -117,7 +117,7 @@ details summary{cursor:pointer;list-style:none}details summary::-webkit-details-
 <div class="gx-mpanel" style="display: none; position: absolute; left: 0; right: 0; top: 100%; max-height: calc(100vh - 80px); max-height: calc(100dvh - 80px); overflow-y: auto; overscroll-behavior: contain; background: #FFFFFF; border-top: 1px solid #ECE4D6; box-shadow: 0 24px 48px rgba(11,22,64,.18); padding: 14px max(16px, env(safe-area-inset-right, 0px)) 22px max(16px, env(safe-area-inset-left, 0px)); flex-direction: column; gap: 4px; z-index: 50">
 <p style="margin: 6px 4px; font-family: 'JetBrains Mono', monospace; font-size: 11.5px; letter-spacing: .1em; color: #5B6483">SERVICES</p>
 <sc-for list="{{ services }}" as="sv" hint-placeholder-count="5">
-<a href="Services.dc.html" style="display: flex; gap: 12px; align-items: center; padding: 9px 6px; border-radius: 12px; text-decoration: none"><span style="width: 36px; height: 36px; border-radius: 10px; background: {{ sv.bg }}; display: grid; place-items: center; font-family: 'Fraunces', serif; font-weight: 800; flex-shrink: 0">{{ sv.n }}</span><span style="font-weight: 600; font-size: 16px">{{ sv.name }}</span></a>
+<a href="{{ sv.href }}" style="display: flex; gap: 12px; align-items: center; padding: 9px 6px; border-radius: 12px; text-decoration: none"><span style="width: 36px; height: 36px; border-radius: 10px; background: {{ sv.bg }}; display: grid; place-items: center; font-family: 'Fraunces', serif; font-weight: 800; flex-shrink: 0">{{ sv.n }}</span><span style="font-weight: 600; font-size: 16px">{{ sv.name }}</span></a>
 </sc-for>
 <p style="margin: 12px 4px 6px; font-family: 'JetBrains Mono', monospace; font-size: 11.5px; letter-spacing: .1em; color: #5B6483">FREE TOOLS</p>
 <sc-for list="{{ tools }}" as="t" hint-placeholder-count="4">
@@ -654,11 +654,11 @@ class Component extends DCLogic {
         { name: 'OPT clock', short: 'Count the days you have left', href: 'OptClock.dc.html', bg: '#0B1640; color: #F39F1B', mark: 'O' },
         { name: 'Free courses', short: 'Resume, ATS, LinkedIn, tech', href: 'Courses.dc.html', bg: '#D5F0E2', mark: 'C' }      ],
       services: [
-        { n: '1', bg: '#FFEDB8', name: 'Resume Writing & LinkedIn Optimization', short: 'ATS-friendly resume and a LinkedIn makeover' },
-        { n: '2', bg: '#D6E6FB', name: 'Recruiter-Led Profile Marketing', short: 'A recruiter markets your profile every day' },
-        { n: '3', bg: '#D5F0E2', name: 'Technical Training for Job Roles', short: '20 days of hands-on projects' },
-        { n: '4', bg: '#E4DDFB', name: 'Interview Preparation & Mock Interviews', short: 'Mock rounds until you feel ready' },
-        { n: '5', bg: '#F6E3DF', name: 'Background Verification', short: 'Get ready for employer background checks' }
+        { n: '1', bg: '#FFEDB8', name: 'Resume Writing & LinkedIn Optimization', short: 'ATS-friendly resume and a LinkedIn makeover', href: '/service-resume-writing-linkedin' },
+        { n: '2', bg: '#D6E6FB', name: 'Recruiter-Led Profile Marketing', short: 'A recruiter markets your profile every day', href: '/service-recruiter-led-marketing' },
+        { n: '3', bg: '#D5F0E2', name: 'Technical Training for Job Roles', short: '20 days of hands-on projects', href: '/service-technical-training' },
+        { n: '4', bg: '#E4DDFB', name: 'Interview Preparation & Mock Interviews', short: 'Mock rounds until you feel ready', href: '/service-interview-preparation' },
+        { n: '5', bg: '#F6E3DF', name: 'Background Verification', short: 'Get ready for employer background checks', href: '/service-background-verification' }
       ],
       journey: [
         { n: 1, tag: 'BEFORE', text: 'Hundreds of applications. Then silence.', bg: '#ECE6F5', fg: '#0B1640', tilt: '-2deg', ring: 'rgba(11,22,64,.06)', tagBg: '#FFFFFF', tagFg: '#0B1640', panel: 'rgba(255,255,255,.7)', k: 'No reply', kc: '#6B7393', kl: 'Applied, applied, applied' },
