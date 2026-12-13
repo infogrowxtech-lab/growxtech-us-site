@@ -11,7 +11,7 @@ Setup once: `npm ci --prefix design`
 |---|---|
 | `node design/build.js` | Rebuilds the 10 standalone pages (index, services, contact, referral, resume-linkedin-score, jobs, opt-clock, courses, locations, blog). Add a file name (`blog.html`) to rebuild one. |
 | `node design/convert.js FILE...` | Turns an old-format generated page (course-*, blog-*, location-*, pricing, privacy-policy) into the light design, in place. Pages already converted are skipped. |
-| `node design/convert.js --from-git FILE...` | Same, reading the file from git HEAD. |
+| `node design/convert.js --from-git[=REV] FILE...` | Same, reading the file from git HEAD (or REV). |
 
 - `src/` design files, unmodified from the handoff. Images live in `/assets/gx/`.
 - `patches.js`, `patches_templates.js` connect the design's mock controls and

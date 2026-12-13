@@ -229,7 +229,10 @@ module.exports = { convert, kindOf, text };
 
 if (require.main === module) {
   const args = process.argv.slice(2);
-  const fromGit = args[0] === '--from-git' && args.shift();
+  // --from-git reads HEAD; --from-git=REV reads another commit (e.g. the last old-format one).
+  let rev = null;
+  if (/^--from-git(=|$)/.test(args[0] || '')) rev = (args.shift().split('=')[1]) || 'HEAD';
+  const fromGit = !!rev;
   if (args[0] === '--stdin') {
     if (args[2]) META = JSON.parse(args[2]);
     const out = convert(fs.readFileSync(0, 'utf8'), args[1]);
@@ -239,7 +242,7 @@ if (require.main === module) {
   let n = 0;
   for (const f of args) {
     const rel = path.relative(ROOT, path.resolve(f));
-    const src = fromGit ? require('child_process').execFileSync('git', ['show', 'HEAD:' + rel], { cwd: ROOT, encoding: 'utf8', maxBuffer: 1 << 26 }) : fs.readFileSync(path.join(ROOT, rel), 'utf8');
+    const src = fromGit ? require('child_process').execFileSync('git', ['show', rev + ':' + rel], { cwd: ROOT, encoding: 'utf8', maxBuffer: 1 << 26 }) : fs.readFileSync(path.join(ROOT, rel), 'utf8');
     const out = convert(src, rel);
     if (out) { fs.writeFileSync(path.join(ROOT, rel), out); n++; }
   }

@@ -73,12 +73,12 @@ var GX_POSTS = [{"slug":"blog-november-2026-jobs-report-layoffs-explained","titl
     var self = this;
     var out = base.call(this);
     var cat = this.state.cat || 'All';
-    var shown = this.state.shown || 13;
+    var shown = 100000; // list every post: crawlers need a link to each one
     var known = ['All', 'Job Market', 'Visa & Work Authorization', 'Resume & ATS', 'Career Change', 'LinkedIn', 'Certifications', 'Salary & Negotiation', 'Remote Work'];
     GX_POSTS.forEach(function (p) { if (known.indexOf(p.category) === -1) known.push(p.category); });
     out.cats = known.map(function (k) {
       var on = cat === k;
-      return { label: k, count: k === 'All' ? GX_POSTS.length : GX_POSTS.filter(function (p) { return p.category === k; }).length, sel: on ? 'true' : 'false', bg: on ? '#FFEDB8' : '#FFFFFF', border: on ? '#F39F1B' : '#E3D9C6', pick: function () { self.setState({ cat: k, shown: 13 }); } };
+      return { label: k, count: k === 'All' ? GX_POSTS.length : GX_POSTS.filter(function (p) { return p.category === k; }).length, sel: on ? 'true' : 'false', bg: on ? '#FFEDB8' : '#FFFFFF', border: on ? '#F39F1B' : '#E3D9C6', pick: function () { self.setState({ cat: k }); } };
     }).filter(function (c) { return c.count > 0; });
     var list = GX_POSTS.filter(function (p) { return cat === 'All' || p.category === cat; }).map(function (p) {
       return { title: p.title, date: p.date_display, slug: p.slug, catUp: p.category.toUpperCase(), bg: BG[p.category] || '#F3ECDF', excerpt: p.excerpt };
