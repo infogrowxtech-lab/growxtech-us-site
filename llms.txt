@@ -136,7 +136,7 @@ Growx publishes research-backed articles on the US job market at [/insights](htt
 - [Resume & LinkedIn Score](https://growxtech-it.us/resume-linkedin-score): free tool scoring a resume or LinkedIn PDF out of 100 against recruiter/ATS best practices, analyzed entirely in the browser
 - [Locations](https://growxtech-it.us/locations): metro-specific pages on the local IT/tech job market across the US, Canada, and Australia
 - [Insights](https://growxtech-it.us/insights): research-backed articles on the US job market and job search, updated weekly
-- [Reviews](https://growxtech-it.us/reviews): Google reviews and client reviews of Growx Tech IT
+- [About Us](https://growxtech-it.us/about-us): about Growx Tech IT (part of Arya Groups), with Google and client reviews
 - [Referral program](https://growxtech-it.us/referral): referral rewards for existing clients
 - [Contact](https://growxtech-it.us/contact): consultation booking, phone, WhatsApp, email, all office addresses
 

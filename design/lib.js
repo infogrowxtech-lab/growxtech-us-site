@@ -54,7 +54,7 @@ const PAGES = {
   'LocationSeattle.dc.html': '/location-seattle',
   'Blog.dc.html': '/insights',
   'BlogPost.dc.html': '/insights',
-  'Reviews.dc.html': '/reviews'
+  'AboutUs.dc.html': '/about-us'
 };
 
 // The blog lives at /insights: posts keep their registry slug ("blog-x",
@@ -109,6 +109,14 @@ function siteFixes(s, name) {
       return `<a href="/location-${CITY[key]}"${mid}${city}</b>`;
     });
   }
+  if (name === 'Referral.dc.html') {
+    // The referral form comes right after the hero, before the how-it-works steps.
+    const form = /<section id="refer-form"[\s\S]*?<\/section>\n?/.exec(s);
+    if (!form) throw new Error('Referral: no #refer-form section');
+    s = s.replace(form[0], '');
+    const i = s.indexOf('</section>') + '</section>'.length;
+    s = s.slice(0, i) + '\n' + form[0].trimEnd() + s.slice(i);
+  }
   if (name === 'Blog.dc.html') {
     s = s.replace('<span style="color: #0B1640; font-weight: 600">Blog</span></nav>', '<span style="color: #0B1640; font-weight: 600">Insights</span></nav>');
     s = s.replace('>The Growx Blog. Straight answers on the US job market.</h1>', '>Growx Insights. Straight answers on the US job market.</h1>');
@@ -126,15 +134,19 @@ function siteFixes(s, name) {
   // Home footer lists the contact details as plain text: make them links.
   s = s.replace('<span style="color: #FFFFFF; line-height: 1.7">+1 (628) 202-3466<br>WhatsApp +1 (302) 683-1622<br>hi@growxtech-it.us</span>',
     '<span style="color: #FFFFFF; line-height: 1.7"><a href="tel:+16282023466" style="color: inherit; text-decoration: none">+1 (628) 202-3466</a><br><a href="https://wa.me/13026831622" style="color: inherit; text-decoration: none">WhatsApp +1 (302) 683-1622</a><br><a href="mailto:hi@growxtech-it.us" style="color: inherit; text-decoration: none">hi@growxtech-it.us</a></span>');
-  // Reviews has its own page: header, mobile menu and footer link to it.
-  s = s.replace(/<a href="#reviews" style="/g, '<a href="Reviews.dc.html" style="');
-  if (!/href="Reviews\.dc\.html" style="text-decoration: none[^"]*">Reviews</.test(s)) {
-    s = s.replace(/(Refer &amp; earn<\/a>\s*)(<a href="Blog\.dc\.html" style="(?:text-decoration: none[^"]*|{{ p.navBlog }})">)/, '$1<a href="Reviews.dc.html" style="text-decoration: none">Reviews</a>\n$2');
+  // Header and mobile menu: Services, Free tools, Refer & earn, About Us,
+  // Insights. Locations stays in the footer only.
+  s = s.replace(/(<\/details>\s*)<a href="Locations\.dc\.html" style="text-decoration: none[^"]*">Locations<\/a>\s*/, '$1');
+  s = s.replace(/<a href="Locations\.dc\.html" style="flex: 1; min-width: 120px;[^"]*">Locations<\/a>\s*/, '');
+  // About Us (company intro and reviews) has its own page: header, mobile menu and footer link to it.
+  s = s.replace(/<a href="#reviews" (style="[^"]*")>Reviews<\/a>/g, '<a href="AboutUs.dc.html" $1>About Us</a>');
+  if (!/href="AboutUs\.dc\.html" style="text-decoration: none[^"]*"[^>]*>About Us</.test(s)) {
+    s = s.replace(/(Refer &amp; earn<\/a>\s*)(<a href="Blog\.dc\.html" style="(?:text-decoration: none[^"]*|{{ p.navBlog }})">)/, '$1<a href="AboutUs.dc.html" style="text-decoration: none">About Us</a>\n$2');
   }
-  if (!/href="Reviews\.dc\.html" style="flex: 1;/.test(s)) {
-    s = s.replace(/<a href="Blog\.dc\.html" (style="flex: 1; min-width: 120px;[^"]*")>Blog<\/a>/, (m, st) => `<a href="Reviews.dc.html" ${st.replace(/color: #9A5800; ?|font-weight: 700; ?/g, '')}>Reviews</a>\n` + m);
+  if (!/href="AboutUs\.dc\.html" style="flex: 1;/.test(s)) {
+    s = s.replace(/<a href="Blog\.dc\.html" (style="flex: 1; min-width: 120px;[^"]*")>Blog<\/a>/, (m, st) => `<a href="AboutUs.dc.html" ${st.replace(/color: #9A5800; ?|font-weight: 700; ?/g, '')}>About Us</a>\n` + m);
   }
-  s = s.replace(/(>Referral program<\/a>)(<a href="Blog\.dc\.html" style="([^"]*)">Blog<\/a>)/g, (m, a, b, st) => a + b + `<a href="Reviews.dc.html" style="${st.replace(/color: #9A5800; ?|font-weight: 700; ?/g, '')}">Reviews</a>`);
+  s = s.replace(/(>Referral program<\/a>)(<a href="Blog\.dc\.html" style="([^"]*)">Blog<\/a>)/g, (m, a, b, st) => a + b + `<a href="AboutUs.dc.html" style="${st.replace(/color: #9A5800; ?|font-weight: 700; ?/g, '')}">About Us</a>`);
   s = s.replace(/>Blog<\/a>/g, '>Insights</a>');
   return s.replace(/href="https:\/\/growxtech-it\.us\/privacy-policy"/g, 'href="/privacy-policy"');
 }

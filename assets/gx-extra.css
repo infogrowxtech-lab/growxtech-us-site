@@ -34,3 +34,12 @@
   body.gx-menu-on .grobo-launch,body.gx-menu-on .grobo-hello,
   body.gx-foot-on .grobo-launch,body.gx-foot-on .grobo-hello{opacity:0;pointer-events:none;transform:translateY(24px)}
 }
+
+/* Top menu: every item (links and the Services / Free tools triggers) has the
+   same size, weight, box and one solid hover colour across the whole item,
+   chevron included. */
+.gx-nav{gap:22px!important;align-items:center!important}
+.gx-nav>a,.gx-nav>details>summary{display:inline-flex!important;align-items:center;gap:6px;padding:7px 0!important;font-size:15.5px!important;font-weight:500!important;line-height:1.2;color:#0B1640;text-decoration:none;border-bottom:2px solid transparent!important;transition:color .15s ease,border-color .15s ease}
+.gx-nav>details>summary svg{stroke:currentColor}
+.gx-nav>a:hover,.gx-nav>details:hover>summary,.gx-nav>details[open]>summary,.gx-nav>details>summary:focus-visible{color:#9A5800!important;border-bottom-color:#9A5800!important;font-weight:500!important}
+.gx-nav>a[aria-current="page"],.gx-nav>a[style*="#9A5800"]{color:#9A5800!important;border-bottom-color:#9A5800!important}

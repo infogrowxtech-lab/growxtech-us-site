@@ -113,3 +113,7 @@
 /blog-linkedin-headline-mistakes   /insights/linkedin-headline-mistakes   301!
 /blog-linkedin-headline-mistakes.html   /insights/linkedin-headline-mistakes   301!
 # --- end blog -> insights ---
+
+# Reviews page renamed to About Us
+/reviews        /about-us   301!
+/reviews.html   /about-us   301!
