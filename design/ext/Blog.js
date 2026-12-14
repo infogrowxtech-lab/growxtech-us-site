@@ -15,9 +15,9 @@
       return { label: k, count: k === 'All' ? GX_POSTS.length : GX_POSTS.filter(function (p) { return p.category === k; }).length, sel: on ? 'true' : 'false', bg: on ? '#FFEDB8' : '#FFFFFF', border: on ? '#F39F1B' : '#E3D9C6', pick: function () { self.setState({ cat: k }); } };
     }).filter(function (c) { return c.count > 0; });
     var list = GX_POSTS.filter(function (p) { return cat === 'All' || p.category === cat; }).map(function (p) {
-      return { title: p.title, date: p.date_display, slug: p.slug, catUp: p.category.toUpperCase(), bg: BG[p.category] || '#F3ECDF', excerpt: p.excerpt };
+      return { title: p.title, date: p.date_display, slug: (p.path || '/' + p.slug).slice(1), catUp: p.category.toUpperCase(), bg: BG[p.category] || '#F3ECDF', excerpt: p.excerpt };
     });
-    out.top = list[0] || { title: '', date: '', slug: 'blog', catUp: '', bg: '#F3ECDF' };
+    out.top = list[0] || { title: '', date: '', slug: 'insights', catUp: '', bg: '#F3ECDF' };
     out.rest = list.slice(1, shown);
     out.hasMore = list.length > shown;
     out.more = function () { self.setState({ shown: shown + 12 }); };

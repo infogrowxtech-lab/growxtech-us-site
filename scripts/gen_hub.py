@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Regenerates blog.html (the /blog hub page) from scripts/posts_registry.json.
+Regenerates insights.html (the /insights hub page, formerly /blog) from scripts/posts_registry.json.
 Run from the repo root: python3 scripts/gen_hub.py
 Newest post (last in the registry... no: registry order = display order, so
 append new posts to the END of posts_registry.json and this script will show
@@ -18,7 +18,7 @@ with open(os.path.join(ROOT, "scripts", "posts_registry.json")) as f:
 item_list = {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    "name": "Growx Tech IT blog",
+    "name": "Growx Tech IT Insights",
     "itemListElement": [
         {
             "@type": "ListItem",
@@ -26,7 +26,7 @@ item_list = {
             "item": {
                 "@type": "BlogPosting",
                 "headline": p["title"],
-                "url": f"https://growxtech-it.us/{p['slug']}",
+                "url": f"https://growxtech-it.us/insights/{p['slug'][5:] if p['slug'].startswith('blog-') else p['slug']}",
                 "datePublished": p["date_iso"],
             },
         }
@@ -39,7 +39,7 @@ breadcrumb = {
     "@type": "BreadcrumbList",
     "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://growxtech-it.us/"},
-        {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://growxtech-it.us/blog"},
+        {"@type": "ListItem", "position": 2, "name": "Insights", "item": "https://growxtech-it.us/insights"},
     ],
 }
 
@@ -58,13 +58,13 @@ PAGE = f'''<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Blog: US Job Search &amp; Career Advice | Growx Tech IT</title>
+<title>Insights: US Job Search &amp; Career Advice | Growx Tech IT</title>
 <meta name="description" content="Research-backed articles on the US job market, ATS resume screening, LinkedIn optimization and job search strategy from Growx Tech IT. New posts weekly.">
-<link rel="canonical" href="https://growxtech-it.us/blog">
+<link rel="canonical" href="https://growxtech-it.us/insights">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Blog: US Job Search &amp; Career Advice | Growx Tech IT">
+<meta property="og:title" content="Insights: US Job Search &amp; Career Advice | Growx Tech IT">
 <meta property="og:description" content="Research-backed articles on the US job market, ATS resume screening, LinkedIn optimization and job search strategy. New posts weekly.">
-<meta property="og:url" content="https://growxtech-it.us/blog">
+<meta property="og:url" content="https://growxtech-it.us/insights">
 <meta property="og:site_name" content="Growx Tech IT">
 <meta name="theme-color" content="#070B14">
 <link rel="icon" type="image/png" href="/assets/favicon.png">
@@ -184,12 +184,15 @@ PAGE = f'''<!doctype html>
 </html>
 '''
 
-out_path = os.path.join(ROOT, "blog.html")
+out_path = os.path.join(ROOT, "insights.html")
 with open(out_path, "w", encoding="utf-8") as f:
     f.write(PAGE)
 print(f"wrote {out_path} ({len(PAGE)} chars, {len(posts)} posts)")
 
-# The live page uses the light design: rebuild blog.html from design/ (keeps the
+# The live page uses the light design: rebuild insights.html from design/ (keeps the
 # <head> written above, rerenders the cards from the registry).
 import subprocess
-subprocess.run(["node", os.path.join(ROOT, "design", "build.js"), "blog.html"], check=True, cwd=ROOT)
+subprocess.run(["node", os.path.join(ROOT, "design", "build.js"), "insights.html"], check=True, cwd=ROOT)
+
+# The blog is served at /insights: keep the old /blog URLs redirecting.
+subprocess.run(["python3", os.path.join(ROOT, "scripts", "update_redirects.py")], check=True, cwd=ROOT)

@@ -52,9 +52,23 @@ const PAGES = {
   'CourseResumeWriting.dc.html': '/course-resume-writing',
   'Locations.dc.html': '/locations',
   'LocationSeattle.dc.html': '/location-seattle',
-  'Blog.dc.html': '/blog',
-  'BlogPost.dc.html': '/blog'
+  'Blog.dc.html': '/insights',
+  'BlogPost.dc.html': '/insights',
+  'Reviews.dc.html': '/reviews'
 };
+
+// The blog lives at /insights: posts keep their registry slug ("blog-x",
+// also the RSS guid) but are served at /insights/x.
+function postPath(slug) { return slug === 'blog' ? '/insights' : '/insights/' + String(slug).replace(/^blog-/, ''); }
+
+// Rewrite any leftover /blog links (in page bodies, heads, JSON-LD) to /insights.
+function insightsUrls(s) {
+  s = s.replace(/(["'(=]|growxtech-it\.us)\/blog-([a-z0-9][a-z0-9-]*)(?:\.html)?(?=["'#?)<\s])/g, (m, pre, x) => pre + '/insights/' + x);
+  s = s.replace(/(["'(=]|growxtech-it\.us)\/blog(?:\.html)?(?=["'#?)<\s])/g, (m, pre) => pre + '/insights');
+  s = s.replace(/("name": ?")Blog(")/g, '$1Insights$2');
+  s = s.replace(/>Blog<\/a>/g, '>Insights</a>');
+  return s;
+}
 
 const COURSE_COUNT = JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts/courses_registry.json'), 'utf8')).length;
 
@@ -95,6 +109,11 @@ function siteFixes(s, name) {
       return `<a href="/location-${CITY[key]}"${mid}${city}</b>`;
     });
   }
+  if (name === 'Blog.dc.html') {
+    s = s.replace('<span style="color: #0B1640; font-weight: 600">Blog</span></nav>', '<span style="color: #0B1640; font-weight: 600">Insights</span></nav>');
+    s = s.replace('>The Growx Blog. Straight answers on the US job market.</h1>', '>Growx Insights. Straight answers on the US job market.</h1>');
+    s = s.replace('aria-label="Blog topics"', 'aria-label="Insights topics"');
+  }
   if (name === 'Main.dc.html') {
     // The home #book section is only a WhatsApp banner: send these to the contact form.
     s = s.replace(/href="#book"/g, 'href="/contact#book"');
@@ -107,6 +126,16 @@ function siteFixes(s, name) {
   // Home footer lists the contact details as plain text: make them links.
   s = s.replace('<span style="color: #FFFFFF; line-height: 1.7">+1 (628) 202-3466<br>WhatsApp +1 (302) 683-1622<br>hi@growxtech-it.us</span>',
     '<span style="color: #FFFFFF; line-height: 1.7"><a href="tel:+16282023466" style="color: inherit; text-decoration: none">+1 (628) 202-3466</a><br><a href="https://wa.me/13026831622" style="color: inherit; text-decoration: none">WhatsApp +1 (302) 683-1622</a><br><a href="mailto:hi@growxtech-it.us" style="color: inherit; text-decoration: none">hi@growxtech-it.us</a></span>');
+  // Reviews has its own page: header, mobile menu and footer link to it.
+  s = s.replace(/<a href="#reviews" style="/g, '<a href="Reviews.dc.html" style="');
+  if (!/href="Reviews\.dc\.html" style="text-decoration: none[^"]*">Reviews</.test(s)) {
+    s = s.replace(/(Refer &amp; earn<\/a>\s*)(<a href="Blog\.dc\.html" style="(?:text-decoration: none[^"]*|{{ p.navBlog }})">)/, '$1<a href="Reviews.dc.html" style="text-decoration: none">Reviews</a>\n$2');
+  }
+  if (!/href="Reviews\.dc\.html" style="flex: 1;/.test(s)) {
+    s = s.replace(/<a href="Blog\.dc\.html" (style="flex: 1; min-width: 120px;[^"]*")>Blog<\/a>/, (m, st) => `<a href="Reviews.dc.html" ${st.replace(/color: #9A5800; ?|font-weight: 700; ?/g, '')}>Reviews</a>\n` + m);
+  }
+  s = s.replace(/(>Referral program<\/a>)(<a href="Blog\.dc\.html" style="([^"]*)">Blog<\/a>)/g, (m, a, b, st) => a + b + `<a href="Reviews.dc.html" style="${st.replace(/color: #9A5800; ?|font-weight: 700; ?/g, '')}">Reviews</a>`);
+  s = s.replace(/>Blog<\/a>/g, '>Insights</a>');
   return s.replace(/href="https:\/\/growxtech-it\.us\/privacy-policy"/g, 'href="/privacy-policy"');
 }
 
@@ -142,4 +171,4 @@ function prerender(markup, Component, props) {
   return out.innerHTML;
 }
 
-module.exports = { COURSE_COUNT, ROOT, SRC, readDesign, loadComponent, prerender, fixUrls, BLOBS, PAGES };
+module.exports = { postPath, insightsUrls, COURSE_COUNT, ROOT, SRC, readDesign, loadComponent, prerender, fixUrls, BLOBS, PAGES };

@@ -10,8 +10,10 @@ Safe to re-run; it always regenerates the whole file from the registry
 (newest 25 posts). Run from repo root after the registry is updated:
     python3 scripts/update_feed.py
 
-IMPORTANT: each item's <guid> is the post URL and must never change for an
-existing post, otherwise feed watchers will treat it as new and re-post it.
+IMPORTANT: each item's <guid> must never change for an existing post, otherwise
+feed watchers (Zapier) treat it as new and re-post it. The guid is the post's
+original URL, https://growxtech-it.us/<registry slug> (e.g. /blog-x), kept as is
+after the blog moved to /insights; <link> is the current URL, /insights/x.
 """
 import json
 import os
@@ -37,12 +39,13 @@ def rfc822(date_iso: str) -> str:
 
 items = []
 for p in posts:
-    url = f"{SITE}/{p['slug']}"
+    guid = f"{SITE}/{p['slug']}"
+    url = f"{SITE}/insights/{p['slug'][5:]}" if p['slug'].startswith("blog-") else guid
     items.append(
         "    <item>\n"
         f"      <title>{escape(p['title'])}</title>\n"
         f"      <link>{url}</link>\n"
-        f'      <guid isPermaLink="true">{url}</guid>\n'
+        f'      <guid isPermaLink="true">{guid}</guid>\n'
         f"      <pubDate>{rfc822(p['date_iso'])}</pubDate>\n"
         f"      <category>{escape(p.get('category', ''))}</category>\n"
         f"      <description>{escape(p.get('excerpt', ''))}</description>\n"
@@ -54,8 +57,8 @@ last_build = rfc822(posts[0]["date_iso"]) if posts else format_datetime(datetime
 feed = f"""<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Growx Tech IT Blog</title>
-    <link>{SITE}/blog</link>
+    <title>Growx Tech IT Insights</title>
+    <link>{SITE}/insights</link>
     <atom:link href="{SITE}/feed.xml" rel="self" type="application/rss+xml" />
     <description>Career, resume, interview and IT job-market insights from Growx Tech IT.</description>
     <language>en-us</language>

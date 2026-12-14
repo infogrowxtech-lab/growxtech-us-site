@@ -28,7 +28,8 @@ const STANDALONE = [
   { design: 'OptClock.dc.html', out: 'opt-clock.html', live: true },
   { design: 'Courses.dc.html', out: 'courses.html', live: true },
   { design: 'Locations.dc.html', out: 'locations.html' },
-  { design: 'Blog.dc.html', out: 'blog.html', live: true }
+  { design: 'Blog.dc.html', out: 'insights.html', live: true },
+  { design: 'Reviews.dc.html', out: 'reviews.html', live: true }
 ];
 
 // Netlify only learns a form's fields from static HTML at deploy time.
@@ -81,7 +82,7 @@ function page({ head, body, template, pageScript, scripts, forms, inline }) {
   if (inline) tags.push(`<script>document.addEventListener('DOMContentLoaded', function () { ${inline} });</script>`);
   tags.push('<script src="/assets/grobo-kb.js" defer></script>');
   tags.push('<script src="/assets/grobo.js" defer></script>');
-  return `<!doctype html>
+  return L.insightsUrls(`<!doctype html>
 <html lang="en">
 <head>
 ${head}</head>
@@ -91,7 +92,7 @@ ${template ? `<template id="dc-tpl">${template}</template>\n` : ''}${formDefs(fo
 ${tags.join('\n')}
 </body>
 </html>
-`;
+`);
 }
 
 function extData(name) {
@@ -102,7 +103,7 @@ function extData(name) {
   }
   if (name === 'Blog.dc.html') {
     const reg = JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts/posts_registry.json'), 'utf8'));
-    return 'var GX_POSTS = ' + JSON.stringify(reg) + ';\n';
+    return 'var GX_POSTS = ' + JSON.stringify(reg.map((p) => Object.assign({}, p, { path: L.postPath(p.slug) }))) + ';\n';
   }
   return '';
 }

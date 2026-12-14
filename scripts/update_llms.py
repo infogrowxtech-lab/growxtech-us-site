@@ -19,13 +19,13 @@ with open(LLMS, encoding="utf-8") as f:
     content = f.read()
 
 post_lines = "\n".join(
-    f"- [{p['title']}](https://growxtech-it.us/{p['slug']}): {p['excerpt']}"
+    f"- [{p['title']}](https://growxtech-it.us/insights/{p['slug'][5:] if p['slug'].startswith('blog-') else p['slug']}): {p['excerpt']}"
     for p in posts
 )
 
 new_section = f"""## Blog
 
-Growx publishes research-backed articles on the US job market at [/blog](https://growxtech-it.us/blog), aimed at job seekers rather than at search engines. Every factual claim is sourced. New posts are added weekly. Current posts:
+Growx publishes research-backed articles on the US job market at [/insights](https://growxtech-it.us/insights), aimed at job seekers rather than at search engines. Every factual claim is sourced. New posts are added weekly. Current posts:
 
 {post_lines}
 

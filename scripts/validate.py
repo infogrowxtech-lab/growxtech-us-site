@@ -14,8 +14,13 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 
-files = sorted(glob.glob("*.html"))
+files = sorted(glob.glob("*.html") + glob.glob("insights/*.html"))
 problems = []
+
+# 0. blog posts live under insights/ (served at /insights/<slug>); a root
+# blog-*.html means a generator wrote to the old place.
+for f in glob.glob("blog*.html"):
+    problems.append(f"[old-blog-path] {f}: posts go in insights/<slug without blog->.html, the hub is insights.html")
 
 # 1. JSON-LD validity
 for f in files:

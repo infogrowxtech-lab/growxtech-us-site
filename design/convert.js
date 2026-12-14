@@ -96,7 +96,8 @@ function ctaActions(html) {
   return out.slice(0, 2);
 }
 function blogData(html, file) {
-  const slug = path.basename(file, '.html');
+  let slug = path.basename(file, '.html');
+  if (!/^blog-/.test(slug)) slug = 'blog-' + slug; // insights/x.html
   const reg = JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts/posts_registry.json'), 'utf8'));
   const me = reg.find((x) => x.slug === slug) || META || {};
   const hero = need(grab(/<header class="page-hero">([\s\S]*?)<\/header>/, html), 'page-hero', file);
@@ -112,7 +113,7 @@ function blogData(html, file) {
     p: {
       title: me.title || need(text(grab(/<h1>([\s\S]*?)<\/h1>/, hero)), 'h1', file),
       category, catUp: category.toUpperCase(), bg: PBG[category] || '#F3ECDF',
-      crumbHref: '/blog', crumbLabel: 'Blog', navBlog: 'text-decoration: none; color: #9A5800; font-weight: 700', crumbLast: category, hasRelated: true,
+      crumbHref: '/insights', crumbLabel: 'Insights', navBlog: 'text-decoration: none; color: #9A5800; font-weight: 700', crumbLast: category, hasRelated: true,
       date: me.date_display || spans[0] || '',
       read: me.read_time ? me.read_time + ' read' : (spans.find((x) => /read/.test(x)) || ''),
       lede: text(grab(/<\/div>\s*<p>([\s\S]*?)<\/p>\s*<\/div>\s*$/, hero.trim() + '\n') || grab(/<\/div>\s*<p>([\s\S]*?)<\/p>/, hero)),
@@ -122,7 +123,7 @@ function blogData(html, file) {
       cta_p: text(grab(/<p>([\s\S]*?)<\/p>/, band)),
       actions: ctaActions(html),
       moreHead: 'More on ' + category,
-      related: rel.map((x) => ({ slug: x.slug, title: x.title, date: x.date_display, catUp: x.category.toUpperCase(), bg: PBG[x.category] || '#F3ECDF' }))
+      related: rel.map((x) => ({ slug: L.postPath(x.slug).slice(1), title: x.title, date: x.date_display, catUp: x.category.toUpperCase(), bg: PBG[x.category] || '#F3ECDF' }))
     }
   };
 }
@@ -204,7 +205,7 @@ const KINDS = {
 function kindOf(file) {
   const b = path.basename(file);
   if (/^course-.+\.html$/.test(b)) return 'course';
-  if (/^blog-.+\.html$/.test(b)) return 'blog';
+  if (/^blog-.+\.html$/.test(b) || /^insights\/.+\.html$/.test(file.replace(/\\/g, '/'))) return 'blog';
   if (/^location-.+\.html$/.test(b)) return 'location';
   if (b === 'pricing.html' || b === 'privacy-policy.html') return 'doc';
   return null;
@@ -233,7 +234,13 @@ function convert(html, file) {
   return B.page({ head, body, scripts: K.scripts, inline: data.inline, forms: ['newsletter'] });
 }
 
-module.exports = { convert, kindOf, text };
+// Blog posts are served from /insights/<slug without "blog-">.
+function outPath(rel) {
+  const b = path.basename(rel);
+  return /^blog-.+\.html$/.test(b) ? path.join('insights', b.replace(/^blog-/, '')) : rel;
+}
+
+module.exports = { convert, kindOf, text, outPath };
 
 if (require.main === module) {
   const args = process.argv.slice(2);
@@ -252,7 +259,7 @@ if (require.main === module) {
     const rel = path.relative(ROOT, path.resolve(f));
     const src = fromGit ? require('child_process').execFileSync('git', ['show', rev + ':' + rel], { cwd: ROOT, encoding: 'utf8', maxBuffer: 1 << 26 }) : fs.readFileSync(path.join(ROOT, rel), 'utf8');
     const out = convert(src, rel);
-    if (out) { fs.writeFileSync(path.join(ROOT, rel), out); n++; }
+    if (out) { const dest = outPath(rel); fs.mkdirSync(path.dirname(path.join(ROOT, dest)), { recursive: true }); fs.writeFileSync(path.join(ROOT, dest), out); n++; }
   }
   console.log(`converted ${n} of ${args.length} file(s)`);
 }

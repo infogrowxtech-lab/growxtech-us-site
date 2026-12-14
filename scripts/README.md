@@ -42,7 +42,7 @@ needs to add 3 posts and redeploy without losing anything.
    (the registry is newest-first) with slug, title, category, date_iso
    (today), date_display, read_time (~200 words/min), excerpt (1-2 sentence
    card blurb, hand-written, not copy-pasted from the lede).
-7. **Regenerate the hub page:** `python3 scripts/gen_hub.py`
+7. **Regenerate the hub page:** `python3 scripts/gen_hub.py` (writes `insights.html` and refreshes the `/blog` → `/insights` redirects in `_redirects`)
 8. **Update sitemap.xml:** `python3 scripts/update_sitemap.py`
 9. **Update llms.txt:** `python3 scripts/update_llms.py`
    - **Update RSS feed:** `python3 scripts/update_feed.py` (regenerates `feed.xml`; Zapier watches it to auto-share new posts to the LinkedIn company page — never change an existing post's slug, or it gets re-shared)
@@ -60,7 +60,7 @@ needs to add 3 posts and redeploy without losing anything.
       shared with the session, e.g. `/mnt/user-data/outputs/`).
     - Wait for "Your deploy completed successfully" and check the deploy
       summary shows the expected file count changed.
-13. **Verify live:** fetch `/blog` and at least one new post URL, confirm
+13. **Verify live:** fetch `/insights` and at least one new post URL, confirm
     they render (title, dates, sources list all present).
 14. **Commit and push back to GitHub** so next week's session has this
     week's posts as its starting point:
@@ -71,7 +71,8 @@ needs to add 3 posts and redeploy without losing anything.
 - `blog_template.py` — the post-page HTML template + `render_post()`.
 - `posts_registry.json` — canonical list of every published post
   (newest first). Source of truth for the hub page, sitemap, and llms.txt.
-- `gen_hub.py` — rebuilds `blog.html` from the registry.
+- `gen_hub.py` — rebuilds `insights.html` (the hub, formerly /blog) from the registry.
+- `update_redirects.py` — keeps `_redirects` sending every old /blog URL to /insights.
 - `update_sitemap.py` — idempotently adds missing sitemap entries.
 - `update_llms.py` — regenerates the `## Blog` section of `llms.txt`.
 - `update_feed.py` — regenerates `feed.xml` (RSS 2.0, newest 25 posts) for LinkedIn auto-posting.
