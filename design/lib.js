@@ -175,7 +175,7 @@ function siteFixes(s, name) {
   return s.replace(/href="https:\/\/growxtech-it\.us\/privacy-policy"/g, 'href="/privacy-policy"');
 }
 
-const NAV_CSS = '.gx-nav a,.gx-nav summary{white-space:nowrap}@media (min-width:901px) and (max-width:1199px){header .gx-hide-sm[href^="tel:"]{display:none!important}}';
+const NAV_CSS = 'section[id]{scroll-margin-top:90px}@media (max-width:600px){label[for=r-consent],label[for=c-consent]{padding-right:60px}}.gx-nav a,.gx-nav summary{white-space:nowrap}@media (min-width:901px) and (max-width:1199px){header .gx-hide-sm[href^="tel:"]{display:none!important}}';
 function readDesign(name) {
   const raw = fs.readFileSync(path.join(SRC, name), 'utf8');
   let helmet = (raw.match(/<helmet>([\s\S]*?)<\/helmet>/) || [, ''])[1];

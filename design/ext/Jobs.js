@@ -46,10 +46,16 @@
   var NOT_IT = /\b(nurse|nursing|rn|lpn|therap(ist|y)|counsel(or|ing)|social work(er)?|psychologist|physician|doctor|dentist|dental|pharmac(ist|y)|caregiver|clinician|clinical|medical assistant|teacher|tutor|driver|warehouse|cashier|retail|barista|chef|cook|nanny|housekeep|janitor|sales associate|account executive|recruiter|accountant|bookkeep|paralegal|attorney|lawyer|copywriter|writer|editor|translator|customer service|call center)\b/i;
   // Roles our candidates are not placed into: senior leadership, internships,
   // and defense / security-clearance jobs (those need US citizenship).
-  var SKIP = /\b(director|vp|svp|evp|vice president|head of|chief|ciso|cto|cio|cpo|intern|interns|internship|clearance|cleared|ts\/sci|top secret|secret clearance|polygraph|dod|defense|defence)\b/i;
-  function isIT(j) { return IT.test(j.t) && !NOT_IT.test(j.t) && !SKIP.test(j.t); }
+  var SKIP = /\b(director|vp|svp|evp|vice president|head of|chief|ciso|cto|cio|cpo|intern|interns|internship|clearance|cleared|ts\/sci|top secret|secret clearance|polygraph|dod|defense|defence|mission systems|opir|avionics|weapons?|missile|sales|sales engineer|business development|bdr|sdr|mechanical|electrical|payroll|talent acquisition|underwriting|underwriter|contracting|recruiting)\b/i;
+  // Defense contractors whose listings are clearance roles.
+  var SKIP_CO = /(quest defense|rackner|allen integrated|lockheed|raytheon|northrop|general dynamics|leidos|saic|booz allen|caci|anduril|l3harris|bae systems|peraton|mantech)/i;
+  function isIT(j) { return IT.test(j.t) && !NOT_IT.test(j.t) && !SKIP.test(j.t) && !SKIP_CO.test(j.c || ''); }
   var ENTRY = /\b(junior|jr\.?|entry|entry[- ]level|associate|graduate|new grad|trainee|apprentice|early career|level i|engineer i|developer i)\b/i;
-  var VISA = /\b(visa|sponsor|sponsorship|sponsors|h-?1b|opt|cpt|stem opt)\b/i;
+  // Visa friendly: the title, tags or description say sponsorship is offered,
+  // and the description does not say it is not.
+  var VISA = /\b(visa sponsorship|sponsorship available|will sponsor|can sponsor|we sponsor|sponsor (?:your |a |an )?(?:visa|h-?1b|work)|h-?1b (?:sponsorship|transfer)|open to (?:visa|sponsorship)|opt\/cpt|stem opt|opt candidates|cpt candidates)\b/i;
+  var NO_VISA = /\b(no|not|unable to|cannot|can't|won't|will not|without|does not|do not|don't)\b[^.]{0,40}\b(sponsor|sponsorship|visa)/i;
+  function plain(v) { return String(v || '').replace(/<[^>]*>/g, ' ').replace(/&nbsp;/g, ' '); }
   // Feeds send titles HTML-encoded, sometimes twice ("&amp;#038;").
   var ta = null;
   function decode(v) {
@@ -72,19 +78,19 @@
     // getting classified 'Other' and thrown away anyway — pure wasted load.
     var sources = [
       getJSON('https://remotive.com/api/remote-jobs?limit=100').then(function (d) {
-        return (d.jobs || []).map(function (j) { return { t: j.title, c: j.company_name, l: j.candidate_required_location || 'Remote', u: j.url, d: j.publication_date, g: j.tags || [] }; });
+        return (d.jobs || []).map(function (j) { return { t: j.title, c: j.company_name, l: j.candidate_required_location || 'Remote', u: j.url, d: j.publication_date, g: j.tags || [], x: plain(j.description) }; });
       }),
       getJSON('https://remoteok.com/api').then(function (d) {
-        return (Array.isArray(d) ? d : []).filter(function (j) { return j && j.position; }).map(function (j) { return { t: j.position, c: j.company, l: j.location || 'Remote', u: j.url, d: j.date, g: j.tags || [] }; });
+        return (Array.isArray(d) ? d : []).filter(function (j) { return j && j.position; }).map(function (j) { return { t: j.position, c: j.company, l: j.location || 'Remote', u: j.url, d: j.date, g: j.tags || [], x: plain(j.description) }; });
       }),
       getJSON('https://jobicy.com/api/v2/remote-jobs?count=100&geo=usa').then(function (d) {
-        return (d.jobs || []).map(function (j) { return { t: j.jobTitle, c: j.companyName, l: 'USA', u: j.url, d: j.pubDate, g: j.jobIndustry || [] }; });
+        return (d.jobs || []).map(function (j) { return { t: j.jobTitle, c: j.companyName, l: 'USA', u: j.url, d: j.pubDate, g: j.jobIndustry || [], x: plain(j.jobDescription || j.jobExcerpt) }; });
       }),
       getJSON('https://jobicy.com/api/v2/remote-jobs?count=100&geo=canada').then(function (d) {
-        return (d.jobs || []).map(function (j) { return { t: j.jobTitle, c: j.companyName, l: 'Canada', u: j.url, d: j.pubDate, g: j.jobIndustry || [] }; });
+        return (d.jobs || []).map(function (j) { return { t: j.jobTitle, c: j.companyName, l: 'Canada', u: j.url, d: j.pubDate, g: j.jobIndustry || [], x: plain(j.jobDescription || j.jobExcerpt) }; });
       }),
       getJSON('https://jobicy.com/api/v2/remote-jobs?count=100&geo=australia').then(function (d) {
-        return (d.jobs || []).map(function (j) { return { t: j.jobTitle, c: j.companyName, l: 'Australia', u: j.url, d: j.pubDate, g: j.jobIndustry || [] }; });
+        return (d.jobs || []).map(function (j) { return { t: j.jobTitle, c: j.companyName, l: 'Australia', u: j.url, d: j.pubDate, g: j.jobIndustry || [], x: plain(j.jobDescription || j.jobExcerpt) }; });
       })
     ];
     Promise.allSettled(sources).then(function (res) {
@@ -92,7 +98,7 @@
       res.forEach(function (r) { if (r.status === 'fulfilled') all = all.concat(r.value); });
       all.forEach(function (j) { j.t = decode(j.t); j.c = decode(j.c); j.l = decode(j.l); j.g = (j.g || []).map(decode); });
       all = all.filter(function (j) { return j.t && j.u && isIT(j); });
-      all.forEach(function (j) { var hay = j.t + ' ' + j.g.join(' '); j.entry = ENTRY.test(j.t); j.visa = VISA.test(hay); });
+      all.forEach(function (j) { var hay = j.t + ' ' + j.g.join(' '); j.entry = ENTRY.test(j.t); var all2 = hay + ' ' + (j.x || ''); j.visa = VISA.test(all2) && !NO_VISA.test(all2); j.x = ''; });
       var seen = {};
       all = all.filter(function (j) { if (seen[j.u]) return false; seen[j.u] = 1; return true; });
       all.forEach(function (j) { j.m = market(j.l); });
@@ -131,6 +137,8 @@
       out[k + 'Bg'] = on ? '#FFEDB8' : '#FFFFFF';
       out[k + 'Border'] = on ? '#F39F1B' : '#E3D9C6';
       out[k + 'Toggle'] = function () { var o = {}; o[k] = !st[k]; self.setState(o); };
+      // Hide a filter that would show nothing today (feeds rarely mark visa support).
+      out[k + 'Show'] = on || (st.loaded && jobs.some(function (j) { return j[k]; }));
     });
     var list = pool.filter(function (j) { return st.market === 'All' || j.m === st.market; });
     out.rows = list.map(function (j) {
