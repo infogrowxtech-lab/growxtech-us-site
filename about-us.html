@@ -72,11 +72,19 @@ input,select,textarea{font:inherit;color:#0B1640}
 @media (max-width:600px){.gx-jobbtn{flex:1 1 100%}}@media (max-width:520px){.gx-prow{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important}.gx-prow>button{grid-column:span 2;width:100%!important;height:38px!important}.gx-res{grid-template-columns:1fr!important;justify-items:start}.gx-cta-top{padding:10px 13px!important;font-size:14px!important}.gx-logo{height:38px!important}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 
-@keyframes gxFromL{from{opacity:0;transform:translateX(-60px)}to{opacity:1;transform:none}}
-@keyframes gxFromR{from{opacity:0;transform:translateX(60px)}to{opacity:1;transform:none}}
-.gx-rv{width:min(100%,760px)}.gx-rv-l{margin-right:auto}.gx-rv-r{margin-left:auto}
-@supports (animation-timeline: view()){.gx-rv-l{animation:gxFromL linear both;animation-timeline:view();animation-range:entry 0% cover 30%}.gx-rv-r{animation:gxFromR linear both;animation-timeline:view();animation-range:entry 0% cover 30%}}
-@media (max-width:760px){.gx-rv{width:100%;margin-left:0;margin-right:0}}
+.gx-car{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:16px}
+.gx-car-track{display:flex;flex-direction:column;gap:20px;min-width:0}
+.gx-car-btn{width:52px;height:52px;border-radius:50%;border:1.5px solid #0B1640;background:#FFFFFF;color:#0B1640;display:none;place-items:center;cursor:pointer;transition:background .15s ease,color .15s ease}
+.gx-car-btn:hover{background:#0B1640;color:#FFFFFF}
+.gx-car-dots{grid-column:1/-1;display:none;justify-content:center;gap:8px}
+.gx-car-dots span{width:8px;height:8px;border-radius:50%;background:#E3D9C6;transition:background .2s ease,width .2s ease}
+.gx-car-dots span.on{background:#F39F1B;width:22px;border-radius:4px}
+.gx-car.is-on .gx-car-btn{display:grid}.gx-car.is-on .gx-car-dots{display:flex}
+.gx-car.is-on .gx-car-track{display:grid;touch-action:pan-y}
+.gx-car.is-on .gx-slide{grid-area:1/1;opacity:0;visibility:hidden;transform:translateX(24px);transition:opacity .45s ease,transform .45s ease,visibility 0s linear .45s}
+.gx-car.is-on .gx-slide.on{opacity:1;visibility:visible;transform:none;transition:opacity .45s ease,transform .45s ease}
+@media (max-width:640px){.gx-car{grid-template-columns:1fr 1fr;gap:12px}.gx-car-track{grid-column:1/-1;grid-row:1}.gx-car-prev{grid-row:2;justify-self:start}.gx-car-next{grid-row:2;justify-self:end}.gx-car-dots{grid-column:1/-1;grid-row:3}.gx-slide{padding:24px!important}}
+@media (prefers-reduced-motion:reduce){.gx-car.is-on .gx-slide{transform:none;transition:none}}
 </style>
 <link rel="stylesheet" href="/assets/grobo.css">
 <link rel="stylesheet" href="/assets/gx-extra.css">
@@ -175,55 +183,80 @@ input,select,textarea{font:inherit;color:#0B1640}
 <h1 style="margin: 0; font-family: 'Fraunces', serif; font-weight: 800; font-size: clamp(40px, 5.2vw, 70px); line-height: 1; letter-spacing: -0.025em; text-wrap: balance" class="gx-in">About Us</h1>
 <div style="display: flex; flex-direction: column; gap: 14px; font-size: 19px; color: #3A4468; animation-delay: .1s" class="gx-in">
 <p style="margin: 0">Growx Tech IT was established in October 2025 as part of Arya Groups, a group of companies that has served clients in staffing, IT and development across multiple industries since July 2020.</p>
-<p style="margin: 0">What started as a small team of freelancers has grown to more than 100 employees across 3 countries. Growx was founded by Mr. Sharad Mankodiya, who brings 16 years of professional experience in the staffing market.</p>
+<p style="margin: 0">What started as a small team of freelancers has grown to more than 100 employees across 3 countries.</p>
+<p style="margin: 0">At Growx, we help job seekers at every step: resume writing and LinkedIn optimization, recruiter-led profile marketing, technical training for job roles, interview preparation with mock interviews, and background verification. We also offer free tools: an ATS resume check, live jobs, an OPT clock and free courses.</p>
+<p style="margin: 0">Growx was founded by Mr. Sharad Mankodiya, who brings 16 years of professional experience in the staffing market. His years in staffing shape how we work with candidates and clients.</p>
+<p style="margin: 0">The reviews below come from the candidates and clients we have worked with.</p>
 </div>
-<div style="align-self: flex-start; display: flex; align-items: center; gap: 10px; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 14px; padding: 10px 16px; animation-delay: .2s" class="gx-in"><span aria-hidden="true" style="color: #D9820A; letter-spacing: 2px">★★★★★</span><span style="font-weight: 700">4.9 on Google</span><span style="color: #5B6483">8 reviews</span></div>
+<div style="align-self: flex-start; display: flex; align-items: center; gap: 10px; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 14px; padding: 10px 16px; animation-delay: .2s" class="gx-in"><span aria-hidden="true" style="color: #D9820A; letter-spacing: 2px">★★★★★</span><span style="font-weight: 700">4.9 on Google</span></div>
+</div>
+</div>
+</section>
+<section style="padding-block: 72px 0; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px))" aria-labelledby="gx-founder-h">
+<div style="max-width: 900px; margin: 0 auto; display: flex; flex-direction: column; gap: 24px">
+<h2 style="margin: 0; font-family: 'Fraunces', serif; font-weight: 800; font-size: clamp(32px, 4vw, 52px); line-height: 1.04; letter-spacing: -0.02em" id="gx-founder-h">Meet our founder</h2>
+<div style="display: flex; gap: 24px; align-items: center; flex-wrap: wrap; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 28px; padding: 28px; box-shadow: 0 14px 30px rgba(11,22,64,.06)" class="gx-founder">
+
+<span style="width: 112px; height: 112px; flex-shrink: 0; border-radius: 50%; background: #FFEDB8; display: grid; place-items: center; font-family: 'Fraunces', serif; font-weight: 800; font-size: 40px; color: #0B1640" aria-hidden="true">SM</span>
+<div style="display: flex; flex-direction: column; gap: 6px; min-width: 0; flex: 1 1 260px">
+<b style="font-size: 24px; line-height: 1.2">Sharad Mankodiya</b>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12.5px; letter-spacing: .08em; color: #9A5800">FOUNDER</span>
+<p style="margin: 4px 0 0; font-size: 18px; color: #3A4468">16 years of professional experience in the staffing market.</p>
+
+</div>
 </div>
 </div>
 </section>
 <section style="padding-block: 72px 88px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px))" aria-labelledby="gx-reviews-h">
 <div style="max-width: 1100px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px">
-<h2 style="margin: 0 0 8px; font-family: 'Fraunces', serif; font-weight: 800; font-size: clamp(32px, 4vw, 52px); line-height: 1.04; letter-spacing: -0.02em" id="gx-reviews-h">Reviews from our candidates and clients</h2>
-<figure style="margin-top: 0; margin-bottom: 0; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 28px; padding: 30px; display: flex; flex-direction: column; gap: 16px; box-shadow: 0 14px 30px rgba(11,22,64,.06)" class="gx-rv gx-rv-l">
+<h2 style="margin: 0; font-family: 'Fraunces', serif; font-weight: 800; font-size: clamp(32px, 4vw, 52px); line-height: 1.04; letter-spacing: -0.02em" id="gx-reviews-h">Reviews from our candidates and clients</h2>
+<div aria-label="Reviews" aria-roledescription="carousel" class="gx-car">
+<button aria-controls="gx-car-track" aria-label="Previous review" class="gx-car-btn gx-car-prev" type="button"><svg aria-hidden="true" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5" stroke="currentColor" fill="none" viewBox="0 0 24 24" height="22" width="22"><path d="M15 18l-6-6 6-6" /></svg></button>
+<div aria-live="polite" id="gx-car-track" class="gx-car-track">
+<figure style="margin: 0; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 28px; padding: 34px; display: flex; flex-direction: column; gap: 18px; box-shadow: 0 14px 30px rgba(11,22,64,.06)" aria-label="1 of 8" aria-roledescription="slide" role="group" class="gx-slide">
 <div style="display: flex; justify-content: space-between; align-items: center"><span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .06em; padding: 4px 9px; border-radius: 6px; background: #FFEDB8">GOOGLE REVIEW</span><span style="font-family: 'Fraunces', serif; font-size: 48px; line-height: .6; color: #F3C27A" aria-hidden="true">“</span></div>
 <blockquote style="margin: 0; font-size: 19px; line-height: 1.6">“Excellent career coaching and resume services! The team at Growx Tech-IT is professional, knowledgeable, and truly cares about helping you succeed. Their guidance has been invaluable in advancing my career and improving my job applications.”</blockquote>
 <figcaption style="display: flex; align-items: center; gap: 12px; border-top: 1px solid #F1EADD; padding-top: 14px"><span style="width: 40px; height: 40px; border-radius: 50%; background: #FFEDB8; display: grid; place-items: center; font-weight: 700; font-size: 15px" aria-hidden="true">S</span><span style="font-weight: 700; font-size: 15px">Shubh Vyas</span></figcaption>
 </figure>
-<figure style="margin-top: 0; margin-bottom: 0; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 28px; padding: 30px; display: flex; flex-direction: column; gap: 16px; box-shadow: 0 14px 30px rgba(11,22,64,.06)" class="gx-rv gx-rv-r">
+<figure style="margin: 0; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 28px; padding: 34px; display: flex; flex-direction: column; gap: 18px; box-shadow: 0 14px 30px rgba(11,22,64,.06)" aria-label="2 of 8" aria-roledescription="slide" role="group" class="gx-slide">
 <div style="display: flex; justify-content: space-between; align-items: center"><span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .06em; padding: 4px 9px; border-radius: 6px; background: #FFEDB8">GOOGLE REVIEW</span><span style="font-family: 'Fraunces', serif; font-size: 48px; line-height: .6; color: #F3C27A" aria-hidden="true">“</span></div>
 <blockquote style="margin: 0; font-size: 19px; line-height: 1.6">“As a recent graduate, I had no idea how to present my skills effectively. Growx Tech-IT helped me build a strong resume and guided me step by step on how to approach job applications. Their career coaching boosted my confidence, and I landed my first job faster than I expected.”</blockquote>
 <figcaption style="display: flex; align-items: center; gap: 12px; border-top: 1px solid #F1EADD; padding-top: 14px"><span style="width: 40px; height: 40px; border-radius: 50%; background: #D6E6FB; display: grid; place-items: center; font-weight: 700; font-size: 15px" aria-hidden="true">P</span><span style="font-weight: 700; font-size: 15px">Priya Joshi</span></figcaption>
 </figure>
-<figure style="margin-top: 0; margin-bottom: 0; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 28px; padding: 30px; display: flex; flex-direction: column; gap: 16px; box-shadow: 0 14px 30px rgba(11,22,64,.06)" class="gx-rv gx-rv-l">
+<figure style="margin: 0; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 28px; padding: 34px; display: flex; flex-direction: column; gap: 18px; box-shadow: 0 14px 30px rgba(11,22,64,.06)" aria-label="3 of 8" aria-roledescription="slide" role="group" class="gx-slide">
 <div style="display: flex; justify-content: space-between; align-items: center"><span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .06em; padding: 4px 9px; border-radius: 6px; background: #FFEDB8">GOOGLE REVIEW</span><span style="font-family: 'Fraunces', serif; font-size: 48px; line-height: .6; color: #F3C27A" aria-hidden="true">“</span></div>
 <blockquote style="margin: 0; font-size: 19px; line-height: 1.6">“Best option for H4 visa holders to find great opportunities! When I enrolled my profile, I was feeling stuck in my career, but it turned out to be totally worth it. The team guided me at every step and helped me land a perfect opportunity.”</blockquote>
 <figcaption style="display: flex; align-items: center; gap: 12px; border-top: 1px solid #F1EADD; padding-top: 14px"><span style="width: 40px; height: 40px; border-radius: 50%; background: #D5F0E2; display: grid; place-items: center; font-weight: 700; font-size: 15px" aria-hidden="true">D</span><span style="font-weight: 700; font-size: 15px">Darshi Dholariya</span></figcaption>
 </figure>
-<figure style="margin-top: 0; margin-bottom: 0; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 28px; padding: 30px; display: flex; flex-direction: column; gap: 16px; box-shadow: 0 14px 30px rgba(11,22,64,.06)" class="gx-rv gx-rv-r">
+<figure style="margin: 0; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 28px; padding: 34px; display: flex; flex-direction: column; gap: 18px; box-shadow: 0 14px 30px rgba(11,22,64,.06)" aria-label="4 of 8" aria-roledescription="slide" role="group" class="gx-slide">
 <div style="display: flex; justify-content: space-between; align-items: center"><span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .06em; padding: 4px 9px; border-radius: 6px; background: #FFEDB8">GOOGLE REVIEW</span><span style="font-family: 'Fraunces', serif; font-size: 48px; line-height: .6; color: #F3C27A" aria-hidden="true">“</span></div>
 <blockquote style="margin: 0; font-size: 19px; line-height: 1.6">“Very professional team with very good job opportunities. My brother even got a job within 20 days in the US after connecting with the Growx team! Happy with the service.”</blockquote>
 <figcaption style="display: flex; align-items: center; gap: 12px; border-top: 1px solid #F1EADD; padding-top: 14px"><span style="width: 40px; height: 40px; border-radius: 50%; background: #E4DDFB; display: grid; place-items: center; font-weight: 700; font-size: 15px" aria-hidden="true">H</span><span style="font-weight: 700; font-size: 15px">Hetshree Vyas</span></figcaption>
 </figure>
-<figure style="margin-top: 0; margin-bottom: 0; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 28px; padding: 30px; display: flex; flex-direction: column; gap: 16px; box-shadow: 0 14px 30px rgba(11,22,64,.06)" class="gx-rv gx-rv-l">
+<figure style="margin: 0; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 28px; padding: 34px; display: flex; flex-direction: column; gap: 18px; box-shadow: 0 14px 30px rgba(11,22,64,.06)" aria-label="5 of 8" aria-roledescription="slide" role="group" class="gx-slide">
 <div style="display: flex; justify-content: space-between; align-items: center"><span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .06em; padding: 4px 9px; border-radius: 6px; background: #FFEDB8">GOOGLE REVIEW</span><span style="font-family: 'Fraunces', serif; font-size: 48px; line-height: .6; color: #F3C27A" aria-hidden="true">“</span></div>
 <blockquote style="margin: 0; font-size: 19px; line-height: 1.6">“Had a great experience with Growx Tech. Friendly staff, quality work, and excellent support. Highly recommended!”</blockquote>
 <figcaption style="display: flex; align-items: center; gap: 12px; border-top: 1px solid #F1EADD; padding-top: 14px"><span style="width: 40px; height: 40px; border-radius: 50%; background: #FFEDB8; display: grid; place-items: center; font-weight: 700; font-size: 15px" aria-hidden="true">M</span><span style="font-weight: 700; font-size: 15px">Montu Parmar</span></figcaption>
 </figure>
-<figure style="margin-top: 0; margin-bottom: 0; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 28px; padding: 30px; display: flex; flex-direction: column; gap: 16px; box-shadow: 0 14px 30px rgba(11,22,64,.06)" class="gx-rv gx-rv-r">
+<figure style="margin: 0; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 28px; padding: 34px; display: flex; flex-direction: column; gap: 18px; box-shadow: 0 14px 30px rgba(11,22,64,.06)" aria-label="6 of 8" aria-roledescription="slide" role="group" class="gx-slide">
 <div style="display: flex; justify-content: space-between; align-items: center"><span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .06em; padding: 4px 9px; border-radius: 6px; background: #D6E6FB">CLIENT</span><span style="font-family: 'Fraunces', serif; font-size: 48px; line-height: .6; color: #F3C27A" aria-hidden="true">“</span></div>
 <blockquote style="margin: 0; font-size: 19px; line-height: 1.6">“Working with Growx Tech IT for our C2C hiring needs has been a game-changer. Their team understood our requirements quickly and made onboarding smooth.”</blockquote>
 <figcaption style="display: flex; align-items: center; gap: 12px; border-top: 1px solid #F1EADD; padding-top: 14px"><span style="width: 40px; height: 40px; border-radius: 50%; background: #D6E6FB; display: grid; place-items: center; font-weight: 700; font-size: 15px" aria-hidden="true">A</span><span style="font-weight: 700; font-size: 15px">AIMBYS SOLUTIONS</span></figcaption>
 </figure>
-<figure style="margin-top: 0; margin-bottom: 0; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 28px; padding: 30px; display: flex; flex-direction: column; gap: 16px; box-shadow: 0 14px 30px rgba(11,22,64,.06)" class="gx-rv gx-rv-l">
+<figure style="margin: 0; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 28px; padding: 34px; display: flex; flex-direction: column; gap: 18px; box-shadow: 0 14px 30px rgba(11,22,64,.06)" aria-label="7 of 8" aria-roledescription="slide" role="group" class="gx-slide">
 <div style="display: flex; justify-content: space-between; align-items: center"><span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .06em; padding: 4px 9px; border-radius: 6px; background: #D6E6FB">CLIENT</span><span style="font-family: 'Fraunces', serif; font-size: 48px; line-height: .6; color: #F3C27A" aria-hidden="true">“</span></div>
 <blockquote style="margin: 0; font-size: 19px; line-height: 1.6">“The AI software developed by Growx Tech IT exceeded our expectations, deep technical expertise and timely delivery.”</blockquote>
 <figcaption style="display: flex; align-items: center; gap: 12px; border-top: 1px solid #F1EADD; padding-top: 14px"><span style="width: 40px; height: 40px; border-radius: 50%; background: #D5F0E2; display: grid; place-items: center; font-weight: 700; font-size: 15px" aria-hidden="true">T</span><span style="font-weight: 700; font-size: 15px">TAVISH INFOTECH</span></figcaption>
 </figure>
-<figure style="margin-top: 0; margin-bottom: 0; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 28px; padding: 30px; display: flex; flex-direction: column; gap: 16px; box-shadow: 0 14px 30px rgba(11,22,64,.06)" class="gx-rv gx-rv-r">
+<figure style="margin: 0; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 28px; padding: 34px; display: flex; flex-direction: column; gap: 18px; box-shadow: 0 14px 30px rgba(11,22,64,.06)" aria-label="8 of 8" aria-roledescription="slide" role="group" class="gx-slide">
 <div style="display: flex; justify-content: space-between; align-items: center"><span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .06em; padding: 4px 9px; border-radius: 6px; background: #D6E6FB">CLIENT</span><span style="font-family: 'Fraunces', serif; font-size: 48px; line-height: .6; color: #F3C27A" aria-hidden="true">“</span></div>
 <blockquote style="margin: 0; font-size: 19px; line-height: 1.6">“They built us a custom Applicant Tracking System that fits our process perfectly. It’s saved us hours of manual work.”</blockquote>
 <figcaption style="display: flex; align-items: center; gap: 12px; border-top: 1px solid #F1EADD; padding-top: 14px"><span style="width: 40px; height: 40px; border-radius: 50%; background: #E4DDFB; display: grid; place-items: center; font-weight: 700; font-size: 15px" aria-hidden="true">1</span><span style="font-weight: 700; font-size: 15px">100 HIRES</span></figcaption>
 </figure>
+</div>
+<button aria-controls="gx-car-track" aria-label="Next review" class="gx-car-btn gx-car-next" type="button"><svg aria-hidden="true" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5" stroke="currentColor" fill="none" viewBox="0 0 24 24" height="22" width="22"><path d="M9 18l6-6-6-6" /></svg></button>
+<div aria-hidden="true" class="gx-car-dots"></div>
+</div>
 </div>
 </section>
 <section style="padding-block: 0 72px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px))">
@@ -278,177 +311,10 @@ input,select,textarea{font:inherit;color:#0B1640}
 
 </div>
 </div>
-<template id="dc-tpl">
-
-<div style="font-family: 'Figtree', system-ui, sans-serif; color: #0B1640; background: #FFFFFF; font-size: 17px; line-height: 1.55; overflow-x: clip; min-height: 100vh">
-<header style="position: sticky; top: 0; z-index: 30; background: rgba(255,255,255,0.92); backdrop-filter: blur(10px); border-bottom: 1px solid #ECE4D6">
-<div style="max-width: 1200px; margin: 0 auto; padding-block: 12px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: flex; align-items: center; gap: 26px">
-<a href="/" aria-label="Growx Tech IT home" style="display: flex; align-items: center; text-decoration: none">
-<img src="/assets/gx/logo.png" alt="Growx Tech IT" class="gx-logo" style="height: 46px; width: auto; display: block">
-</a>
-<nav class="gx-nav" aria-label="Main" style="display: flex; gap: 22px; align-items: center; font-size: 15.5px; font-weight: 500; flex: 1">
-<details class="gx-menu" style="position: relative">
-<summary style="display: flex; align-items: center; gap: 6px; padding: 7px 0">Services <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#0B1640" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></summary>
-<div class="gx-pop" style="display: none; position: absolute; top: calc(100% + 10px); left: -8px; width: 380px; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 18px; padding: 8px; box-shadow: 0 24px 48px rgba(11,22,64,.16); gap: 2px; z-index: 5">
-<sc-for list="{{ services }}" as="sv" hint-placeholder-count="5">
-<a href="{{ sv.href }}" class="gx-svitem" style="display: flex; gap: 12px; align-items: center; padding: 10px; border-radius: 12px; text-decoration: none"><span aria-hidden="true" style="width: 38px; height: 38px; border-radius: 10px; background: {{ sv.bg }}; display: grid; place-items: center; font-family: 'Fraunces', serif; font-weight: 800; flex-shrink: 0">{{ sv.n }}</span><span><span class="gx-svname">{{ sv.name }}</span><span style="font-size: 13px; color: #5B6483">{{ sv.short }}</span></span></a>
-</sc-for>
-</div>
-</details>
-<details class="gx-menu" style="position: relative">
-<summary style="display: flex; align-items: center; gap: 6px; padding: 7px 0">Free tools <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#0B1640" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></summary>
-<div class="gx-pop" style="display: none; position: absolute; top: calc(100% + 10px); left: -8px; width: 330px; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 18px; padding: 8px; box-shadow: 0 24px 48px rgba(11,22,64,.16); gap: 2px; z-index: 5">
-<sc-for list="{{ tools }}" as="t" hint-placeholder-count="5">
-<a href="{{ t.href }}" class="gx-svitem" style="display: flex; gap: 12px; align-items: center; padding: 10px; border-radius: 12px; text-decoration: none"><span aria-hidden="true" style="width: 38px; height: 38px; border-radius: 10px; background: {{ t.bg }}; display: grid; place-items: center; font-family: 'Fraunces', serif; font-weight: 800; flex-shrink: 0">{{ t.mark }}</span><span><span class="gx-svname">{{ t.name }}</span><span style="font-size: 13px; color: #5B6483">{{ t.short }}</span></span></a>
-</sc-for>
-</div>
-</details>
-<a href="/referral" style="text-decoration: none">Refer &amp; earn</a>
-<a href="/about-us" style="text-decoration: none; color: #9A5800; font-weight: 700" aria-current="page">About Us</a>
-<a href="/insights" style="text-decoration: none">Insights</a>
-</nav>
-<div style="display: flex; align-items: center; gap: 12px; margin-left: auto">
-<a href="tel:+16282023466" class="gx-hide-sm" style="font-size: 15px; font-weight: 600; text-decoration: none">+1 (628) 202-3466</a>
-<a href="/contact" class="gx-btn gx-cta-top" style="background: #0B1640; color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 15px; padding: 11px 18px; border-radius: 12px; white-space: nowrap">Connect with us</a>
-<details class="gx-menu gx-mnav">
-<summary aria-label="Open menu" style="width: 44px; height: 44px; display: grid; place-items: center; border: 1px solid #ECE4D6; border-radius: 12px; background: #FFFFFF"><svg class="gx-burger-open" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0B1640" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg><svg class="gx-burger-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0B1640" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></summary>
-<div class="gx-mpanel" style="display: none; position: absolute; left: 0; right: 0; top: 100%; max-height: calc(100vh - 80px); max-height: calc(100dvh - 80px); overflow-y: auto; overscroll-behavior: contain; background: #FFFFFF; border-top: 1px solid #ECE4D6; box-shadow: 0 24px 48px rgba(11,22,64,.18); padding: 14px max(16px, env(safe-area-inset-right, 0px)) 22px max(16px, env(safe-area-inset-left, 0px)); flex-direction: column; gap: 4px; z-index: 50">
-<p style="margin: 6px 4px; font-family: 'JetBrains Mono', monospace; font-size: 11.5px; letter-spacing: .1em; color: #5B6483">SERVICES</p>
-<sc-for list="{{ services }}" as="sv" hint-placeholder-count="5">
-<a href="{{ sv.href }}" style="display: flex; gap: 12px; align-items: center; padding: 9px 6px; border-radius: 12px; text-decoration: none"><span aria-hidden="true" style="width: 36px; height: 36px; border-radius: 10px; background: {{ sv.bg }}; display: grid; place-items: center; font-family: 'Fraunces', serif; font-weight: 800; flex-shrink: 0">{{ sv.n }}</span><span style="font-weight: 600; font-size: 16px">{{ sv.name }}</span></a>
-</sc-for>
-<p style="margin: 12px 4px 6px; font-family: 'JetBrains Mono', monospace; font-size: 11.5px; letter-spacing: .1em; color: #5B6483">FREE TOOLS</p>
-<sc-for list="{{ tools }}" as="t" hint-placeholder-count="4">
-<a href="{{ t.href }}" style="display: flex; gap: 12px; align-items: center; padding: 9px 6px; border-radius: 12px; text-decoration: none"><span aria-hidden="true" style="width: 36px; height: 36px; border-radius: 10px; background: {{ t.bg }}; display: grid; place-items: center; font-family: 'Fraunces', serif; font-weight: 800; flex-shrink: 0">{{ t.mark }}</span><span style="font-weight: 600; font-size: 16px">{{ t.name }}</span></a>
-</sc-for>
-<div style="display: flex; gap: 10px; margin-top: 12px; flex-wrap: wrap">
-<a href="/referral" style="flex: 1 1 100%; text-align: center; padding: 12px; border: 1px solid #F3D58A; border-radius: 12px; background: #FFEDB8; font-weight: 700; text-decoration: none">Refer a friend &amp; earn</a>
-<a href="/about-us" style="flex: 1; min-width: 120px; text-align: center; padding: 12px; border: 1px solid #ECE4D6; border-radius: 12px; background: #FFFFFF; font-weight: 600; text-decoration: none">About Us</a>
-<a href="/insights" style="flex: 1; min-width: 120px; text-align: center; padding: 12px; border: 1px solid #ECE4D6; border-radius: 12px; background: #FFFFFF; font-weight: 600; text-decoration: none">Insights</a>
-</div>
-<a href="tel:+16282023466" style="margin-top: 10px; text-align: center; padding: 13px; border-radius: 12px; background: #F39F1B; color: #0B1640; font-weight: 700; text-decoration: none">Call +1 (628) 202-3466</a>
-</div>
-</details>
-</div>
-</div>
-</header>
-<section style="padding-block: 14px 0; padding-left: max(12px, env(safe-area-inset-left, 0px)); padding-right: max(12px, env(safe-area-inset-right, 0px))">
-<div style="position: relative; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 40px; overflow: hidden">
-<div aria-hidden="true" style="position: absolute; inset: 0; background-image: radial-gradient(rgba(11,22,64,.07) 1.2px, transparent 1.2px); background-size: 26px 26px"></div>
-<div class="gx-pad" style="position: relative; max-width: 900px; margin: 0 auto; padding: 56px 28px 56px; display: flex; flex-direction: column; gap: 20px">
-<nav aria-label="Breadcrumb" style="font-size: 14px; display: flex; gap: 8px; flex-wrap: wrap"><a href="/" style="color: #5B6483; text-decoration: none">Home</a> <span aria-hidden="true" style="color: #B9AE98">/</span> <span style="color: #0B1640; font-weight: 600">About Us</span></nav>
-<h1 class="gx-in" style="margin: 0; font-family: 'Fraunces', serif; font-weight: 800; font-size: clamp(40px, 5.2vw, 70px); line-height: 1; letter-spacing: -0.025em; text-wrap: balance">About Us</h1>
-<div class="gx-in" style="display: flex; flex-direction: column; gap: 14px; font-size: 19px; color: #3A4468; animation-delay: .1s">
-<p style="margin: 0">Growx Tech IT was established in October 2025 as part of Arya Groups, a group of companies that has served clients in staffing, IT and development across multiple industries since July 2020.</p>
-<p style="margin: 0">What started as a small team of freelancers has grown to more than 100 employees across 3 countries. Growx was founded by Mr. Sharad Mankodiya, who brings 16 years of professional experience in the staffing market.</p>
-</div>
-<div class="gx-in" style="align-self: flex-start; display: flex; align-items: center; gap: 10px; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 14px; padding: 10px 16px; animation-delay: .2s"><span style="color: #D9820A; letter-spacing: 2px" aria-hidden="true">★★★★★</span><span style="font-weight: 700">4.9 on Google</span><span style="color: #5B6483">8 reviews</span></div>
-</div>
-</div>
-</section>
-<section aria-labelledby="gx-reviews-h" style="padding-block: 72px 88px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px))">
-<div style="max-width: 1100px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px">
-<h2 id="gx-reviews-h" style="margin: 0 0 8px; font-family: 'Fraunces', serif; font-weight: 800; font-size: clamp(32px, 4vw, 52px); line-height: 1.04; letter-spacing: -0.02em">Reviews from our candidates and clients</h2>
-<figure class="gx-rv gx-rv-l" style="margin-top: 0; margin-bottom: 0; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 28px; padding: 30px; display: flex; flex-direction: column; gap: 16px; box-shadow: 0 14px 30px rgba(11,22,64,.06)">
-<div style="display: flex; justify-content: space-between; align-items: center"><span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .06em; padding: 4px 9px; border-radius: 6px; background: #FFEDB8">GOOGLE REVIEW</span><span aria-hidden="true" style="font-family: 'Fraunces', serif; font-size: 48px; line-height: .6; color: #F3C27A">“</span></div>
-<blockquote style="margin: 0; font-size: 19px; line-height: 1.6">“Excellent career coaching and resume services! The team at Growx Tech-IT is professional, knowledgeable, and truly cares about helping you succeed. Their guidance has been invaluable in advancing my career and improving my job applications.”</blockquote>
-<figcaption style="display: flex; align-items: center; gap: 12px; border-top: 1px solid #F1EADD; padding-top: 14px"><span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 50%; background: #FFEDB8; display: grid; place-items: center; font-weight: 700; font-size: 15px">S</span><span style="font-weight: 700; font-size: 15px">Shubh Vyas</span></figcaption>
-</figure>
-<figure class="gx-rv gx-rv-r" style="margin-top: 0; margin-bottom: 0; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 28px; padding: 30px; display: flex; flex-direction: column; gap: 16px; box-shadow: 0 14px 30px rgba(11,22,64,.06)">
-<div style="display: flex; justify-content: space-between; align-items: center"><span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .06em; padding: 4px 9px; border-radius: 6px; background: #FFEDB8">GOOGLE REVIEW</span><span aria-hidden="true" style="font-family: 'Fraunces', serif; font-size: 48px; line-height: .6; color: #F3C27A">“</span></div>
-<blockquote style="margin: 0; font-size: 19px; line-height: 1.6">“As a recent graduate, I had no idea how to present my skills effectively. Growx Tech-IT helped me build a strong resume and guided me step by step on how to approach job applications. Their career coaching boosted my confidence, and I landed my first job faster than I expected.”</blockquote>
-<figcaption style="display: flex; align-items: center; gap: 12px; border-top: 1px solid #F1EADD; padding-top: 14px"><span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 50%; background: #D6E6FB; display: grid; place-items: center; font-weight: 700; font-size: 15px">P</span><span style="font-weight: 700; font-size: 15px">Priya Joshi</span></figcaption>
-</figure>
-<figure class="gx-rv gx-rv-l" style="margin-top: 0; margin-bottom: 0; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 28px; padding: 30px; display: flex; flex-direction: column; gap: 16px; box-shadow: 0 14px 30px rgba(11,22,64,.06)">
-<div style="display: flex; justify-content: space-between; align-items: center"><span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .06em; padding: 4px 9px; border-radius: 6px; background: #FFEDB8">GOOGLE REVIEW</span><span aria-hidden="true" style="font-family: 'Fraunces', serif; font-size: 48px; line-height: .6; color: #F3C27A">“</span></div>
-<blockquote style="margin: 0; font-size: 19px; line-height: 1.6">“Best option for H4 visa holders to find great opportunities! When I enrolled my profile, I was feeling stuck in my career, but it turned out to be totally worth it. The team guided me at every step and helped me land a perfect opportunity.”</blockquote>
-<figcaption style="display: flex; align-items: center; gap: 12px; border-top: 1px solid #F1EADD; padding-top: 14px"><span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 50%; background: #D5F0E2; display: grid; place-items: center; font-weight: 700; font-size: 15px">D</span><span style="font-weight: 700; font-size: 15px">Darshi Dholariya</span></figcaption>
-</figure>
-<figure class="gx-rv gx-rv-r" style="margin-top: 0; margin-bottom: 0; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 28px; padding: 30px; display: flex; flex-direction: column; gap: 16px; box-shadow: 0 14px 30px rgba(11,22,64,.06)">
-<div style="display: flex; justify-content: space-between; align-items: center"><span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .06em; padding: 4px 9px; border-radius: 6px; background: #FFEDB8">GOOGLE REVIEW</span><span aria-hidden="true" style="font-family: 'Fraunces', serif; font-size: 48px; line-height: .6; color: #F3C27A">“</span></div>
-<blockquote style="margin: 0; font-size: 19px; line-height: 1.6">“Very professional team with very good job opportunities. My brother even got a job within 20 days in the US after connecting with the Growx team! Happy with the service.”</blockquote>
-<figcaption style="display: flex; align-items: center; gap: 12px; border-top: 1px solid #F1EADD; padding-top: 14px"><span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 50%; background: #E4DDFB; display: grid; place-items: center; font-weight: 700; font-size: 15px">H</span><span style="font-weight: 700; font-size: 15px">Hetshree Vyas</span></figcaption>
-</figure>
-<figure class="gx-rv gx-rv-l" style="margin-top: 0; margin-bottom: 0; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 28px; padding: 30px; display: flex; flex-direction: column; gap: 16px; box-shadow: 0 14px 30px rgba(11,22,64,.06)">
-<div style="display: flex; justify-content: space-between; align-items: center"><span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .06em; padding: 4px 9px; border-radius: 6px; background: #FFEDB8">GOOGLE REVIEW</span><span aria-hidden="true" style="font-family: 'Fraunces', serif; font-size: 48px; line-height: .6; color: #F3C27A">“</span></div>
-<blockquote style="margin: 0; font-size: 19px; line-height: 1.6">“Had a great experience with Growx Tech. Friendly staff, quality work, and excellent support. Highly recommended!”</blockquote>
-<figcaption style="display: flex; align-items: center; gap: 12px; border-top: 1px solid #F1EADD; padding-top: 14px"><span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 50%; background: #FFEDB8; display: grid; place-items: center; font-weight: 700; font-size: 15px">M</span><span style="font-weight: 700; font-size: 15px">Montu Parmar</span></figcaption>
-</figure>
-<figure class="gx-rv gx-rv-r" style="margin-top: 0; margin-bottom: 0; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 28px; padding: 30px; display: flex; flex-direction: column; gap: 16px; box-shadow: 0 14px 30px rgba(11,22,64,.06)">
-<div style="display: flex; justify-content: space-between; align-items: center"><span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .06em; padding: 4px 9px; border-radius: 6px; background: #D6E6FB">CLIENT</span><span aria-hidden="true" style="font-family: 'Fraunces', serif; font-size: 48px; line-height: .6; color: #F3C27A">“</span></div>
-<blockquote style="margin: 0; font-size: 19px; line-height: 1.6">“Working with Growx Tech IT for our C2C hiring needs has been a game-changer. Their team understood our requirements quickly and made onboarding smooth.”</blockquote>
-<figcaption style="display: flex; align-items: center; gap: 12px; border-top: 1px solid #F1EADD; padding-top: 14px"><span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 50%; background: #D6E6FB; display: grid; place-items: center; font-weight: 700; font-size: 15px">A</span><span style="font-weight: 700; font-size: 15px">AIMBYS SOLUTIONS</span></figcaption>
-</figure>
-<figure class="gx-rv gx-rv-l" style="margin-top: 0; margin-bottom: 0; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 28px; padding: 30px; display: flex; flex-direction: column; gap: 16px; box-shadow: 0 14px 30px rgba(11,22,64,.06)">
-<div style="display: flex; justify-content: space-between; align-items: center"><span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .06em; padding: 4px 9px; border-radius: 6px; background: #D6E6FB">CLIENT</span><span aria-hidden="true" style="font-family: 'Fraunces', serif; font-size: 48px; line-height: .6; color: #F3C27A">“</span></div>
-<blockquote style="margin: 0; font-size: 19px; line-height: 1.6">“The AI software developed by Growx Tech IT exceeded our expectations, deep technical expertise and timely delivery.”</blockquote>
-<figcaption style="display: flex; align-items: center; gap: 12px; border-top: 1px solid #F1EADD; padding-top: 14px"><span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 50%; background: #D5F0E2; display: grid; place-items: center; font-weight: 700; font-size: 15px">T</span><span style="font-weight: 700; font-size: 15px">TAVISH INFOTECH</span></figcaption>
-</figure>
-<figure class="gx-rv gx-rv-r" style="margin-top: 0; margin-bottom: 0; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 28px; padding: 30px; display: flex; flex-direction: column; gap: 16px; box-shadow: 0 14px 30px rgba(11,22,64,.06)">
-<div style="display: flex; justify-content: space-between; align-items: center"><span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .06em; padding: 4px 9px; border-radius: 6px; background: #D6E6FB">CLIENT</span><span aria-hidden="true" style="font-family: 'Fraunces', serif; font-size: 48px; line-height: .6; color: #F3C27A">“</span></div>
-<blockquote style="margin: 0; font-size: 19px; line-height: 1.6">“They built us a custom Applicant Tracking System that fits our process perfectly. It’s saved us hours of manual work.”</blockquote>
-<figcaption style="display: flex; align-items: center; gap: 12px; border-top: 1px solid #F1EADD; padding-top: 14px"><span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 50%; background: #E4DDFB; display: grid; place-items: center; font-weight: 700; font-size: 15px">1</span><span style="font-weight: 700; font-size: 15px">100 HIRES</span></figcaption>
-</figure>
-</div>
-</section>
-<section style="padding-block: 0 72px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px))">
-<div style="max-width: 1100px; margin: 0 auto; background: #0B1640; color: #FFFFFF; border-radius: 32px; padding: 40px 32px; display: flex; flex-wrap: wrap; gap: 20px; align-items: center; justify-content: space-between">
-<h2 style="margin: 0; font-family: 'Fraunces', serif; font-weight: 800; font-size: clamp(28px, 3.4vw, 42px); line-height: 1.05; max-width: 16em">Talk to the team behind these reviews.</h2>
-<div style="display: flex; gap: 12px; flex-wrap: wrap">
-<a href="/contact#book" class="gx-btn" style="background: #F39F1B; color: #0B1640; text-decoration: none; font-weight: 700; padding: 14px 22px; border-radius: 14px">Book a free consultation</a>
-<a href="https://wa.me/13026831622" class="gx-btn" style="color: #FFFFFF; text-decoration: none; font-weight: 600; padding: 14px 22px; border-radius: 14px; border: 1.5px solid #FFFFFF">WhatsApp us</a>
-</div>
-</div>
-</section>
-<footer style="background: #F3ECDF; margin: 12px max(12px, env(safe-area-inset-right, 0px)) 12px max(12px, env(safe-area-inset-left, 0px)); border-radius: 36px; font-size: 15px; color: #3A4468">
-<div class="gx-2col" style="max-width: 1160px; margin: 0 auto; padding: 60px 24px 32px; display: grid; grid-template-columns: 1.4fr 0.8fr 0.9fr 1.1fr; gap: 40px">
-<div style="display: flex; flex-direction: column; gap: 16px; min-width: 0">
-<img src="/assets/gx/logo.png" alt="Growx Tech IT" style="height: 46px; width: auto; align-self: flex-start">
-<p style="margin: 0; max-width: 24em">Career services and job placement across every industry we serve. Empower. Enable. Elevate.</p>
-<div style="display: flex; align-items: center; gap: 16px; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 14px; padding: 10px 16px; align-self: flex-start; flex-wrap: wrap">
-<img src="/assets/gx/badge-dhs.png" alt="U.S. Department of Homeland Security" style="height: 44px; width: auto">
-<img src="/assets/gx/badge-ssa.png" alt="Social Security Administration" style="height: 44px; width: auto">
-<img src="/assets/gx/badge-everify.png" alt="E-Verify" style="height: 30px; width: auto">
-</div>
-<div style="display: flex; gap: 10px; flex-wrap: wrap"><a href="https://www.linkedin.com/company/growx-tech-it/" aria-label="LinkedIn" class="gx-btn" style="width: 40px; height: 40px; border-radius: 12px; background: #FFFFFF; border: 1px solid #ECE4D6; display: grid; place-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0B1640" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 10v8M6 6v.01M10 18v-8M10 13.5a3.5 3.5 0 0 1 7 0V18"></path></svg></a><a href="https://www.instagram.com/growxtechit" aria-label="Instagram" class="gx-btn" style="width: 40px; height: 40px; border-radius: 12px; background: #FFFFFF; border: 1px solid #ECE4D6; display: grid; place-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0B1640" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"></rect><circle cx="12" cy="12" r="4"></circle></svg></a><a href="https://www.facebook.com/profile.php?id=61577015033497" aria-label="Facebook" class="gx-btn" style="width: 40px; height: 40px; border-radius: 12px; background: #FFFFFF; border: 1px solid #ECE4D6; display: grid; place-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0B1640" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 4h-2.5A3.5 3.5 0 0 0 9 7.5V10H7v3.5h2V21h3.5v-7.5H15l.5-3.5h-3V8a1 1 0 0 1 1-1H15z"></path></svg></a><a href="https://x.com/growxtechit" aria-label="X" class="gx-btn" style="width: 40px; height: 40px; border-radius: 12px; background: #FFFFFF; border: 1px solid #ECE4D6; display: grid; place-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0B1640" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4l16 16M20 4L4 20"></path></svg></a>
-<a href="https://www.threads.com/@growxtechit" aria-label="Threads" class="gx-btn" style="width: 40px; height: 40px; border-radius: 12px; background: #FFFFFF; border: 1px solid #ECE4D6; display: grid; place-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0B1640" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M16 8v5a3 3 0 0 0 6 0v-1a10 10 0 1 0-4 8"></path></svg></a><a href="https://wa.me/13026831622" aria-label="WhatsApp" class="gx-btn" style="width: 40px; height: 40px; border-radius: 12px; background: #FFFFFF; border: 1px solid #ECE4D6; display: grid; place-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0B1640" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.7 7.1L4 20l1.1-4.1A8 8 0 1 1 20 12z"></path></svg></a></div>
-</div>
-<div style="display: flex; flex-direction: column; gap: 10px">
-<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .1em; color: #9A5800">EXPLORE</span>
-<a href="/services" style="text-decoration: none">Services</a><a href="/locations" style="text-decoration: none">Locations</a><a href="/referral" style="text-decoration: none">Referral program</a><a href="/insights" style="text-decoration: none">Insights</a><a href="/about-us" style="text-decoration: none">About Us</a><a href="/contact" style="text-decoration: none">Contact</a>
-</div>
-<div style="display: flex; flex-direction: column; gap: 10px">
-<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .1em; color: #9A5800">FREE TOOLS</span>
-<a href="/resume-linkedin-score" style="text-decoration: none">ATS resume check</a><a href="/jobs" style="text-decoration: none">Live jobs</a><a href="/opt-clock" style="text-decoration: none">OPT clock</a><a href="/courses" style="text-decoration: none">Free courses</a>
-</div>
-<div style="display: flex; flex-direction: column; gap: 10px">
-<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .1em; color: #9A5800">REACH US</span>
-<a href="tel:+16282023466" style="text-decoration: none; font-weight: 600">+1 (628) 202-3466</a>
-<a href="https://wa.me/13026831622" style="text-decoration: none">WhatsApp +1 (302) 683-1622</a>
-<a href="mailto:hi@growxtech-it.us" style="text-decoration: none">hi@growxtech-it.us</a>
-<label for="gx-news" style="margin-top: 10px; font-weight: 600; color: #0B1640">Job market updates, once a week</label>
-<div style="display: flex; gap: 8px"><input id="gx-news" type="email" class="gx-field" placeholder="you@email.com" style="padding: 11px 12px; font-size: 15px; min-width: 0"><button type="button" class="gx-btn" style="background: #0B1640; color: #FFFFFF; border: 0; border-radius: 12px; padding: 0 16px; font-weight: 700; cursor: pointer">Subscribe</button></div>
-</div>
-</div>
-<div class="gx-3col" style="max-width: 1160px; margin: 0 auto; padding: 0 24px 24px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px">
-<div style="background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 16px; padding: 14px 16px; font-size: 14px; color: #3A4468"><b style="display: block; color: #0B1640; margin-bottom: 4px">USA</b>Growx Tech IT LLC, 30 N Gould St, Sheridan, Wyoming 82801</div>
-<div style="background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 16px; padding: 14px 16px; font-size: 14px; color: #3A4468"><b style="display: block; color: #0B1640; margin-bottom: 4px">Australia</b>Growx Tech IT LLC, Level 36, Gateway, 1 Macquarie Place, Sydney 2000</div>
-<div style="background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 16px; padding: 14px 16px; font-size: 14px; color: #3A4468"><b style="display: block; color: #0B1640; margin-bottom: 4px">India</b>Growx Tech IT LLC, C-706, Siddhi Vinayak Towers, Sarkhej Gandhinagar Hwy, Makarba, Ahmedabad, Gujarat 380051</div>
-</div>
-<div style="max-width: 1160px; margin: 0 auto; padding: 18px 24px 28px; border-top: 1px solid #E3D9C6; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 14px">
-<span>&#169; 2026 Growx Tech IT LLC. All rights reserved.</span>
-<span style="display: flex; gap: 20px"><a href="/privacy-policy">Privacy policy</a><a href="/contact">Contact</a></span>
-</div>
-</footer>
-
-</div>
-</template>
 <form name="newsletter" data-netlify="true" netlify-honeypot="bot-field" hidden aria-hidden="true"><input name="bot-field"><input name="email"></form>
 <script src="/assets/config.js"></script>
 <script src="/assets/site.js" defer></script>
-<script src="/assets/morphdom.min.js" defer></script>
-<script src="/assets/dc.js" defer></script>
-<script src="/assets/pages/about-us.js" defer></script>
+<script src="/assets/carousel.js" defer></script>
 <script src="/assets/grobo-kb.js" defer></script>
 <script src="/assets/grobo.js" defer></script>
 </body>

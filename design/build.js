@@ -29,7 +29,7 @@ const STANDALONE = [
   { design: 'Courses.dc.html', out: 'courses.html', live: true },
   { design: 'Locations.dc.html', out: 'locations.html' },
   { design: 'Blog.dc.html', out: 'insights.html', live: true },
-  { design: 'AboutUs.dc.html', out: 'about-us.html', live: true }
+  { design: 'AboutUs.dc.html', out: 'about-us.html', scripts: ['/assets/carousel.js'] }
 ];
 
 // Netlify only learns a form's fields from static HTML at deploy time.

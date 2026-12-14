@@ -125,6 +125,9 @@ function siteFixes(s, name) {
   if (name === 'Main.dc.html') {
     // The home #book section is only a WhatsApp banner: send these to the contact form.
     s = s.replace(/href="#book"/g, 'href="/contact#book"');
+    // Keep the Google rating, drop the review count.
+    s = s.replace('>Google, 8 reviews</div>', '>on Google</div>');
+    s = s.replace('<span style="font-weight: 700">4.9 on Google</span><span style="color: #5B6483">8 reviews</span>', '<span style="font-weight: 700">4.9 on Google</span>');
     // DHS and SSA logos only in the footer; the hero keeps E-Verify.
     s = s.replace(/<img src="\/_blob\/7eb8fd21091397b4933aca09650df3d1" alt="U\.S\. Department of Homeland Security" style="height: 30px; width: auto"><img src="\/_blob\/b9e20e5db6444743752efa98648947d3" alt="Social Security Administration" style="height: 30px; width: auto">/, '');
   }
