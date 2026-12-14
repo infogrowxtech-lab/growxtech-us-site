@@ -70,7 +70,7 @@ input,select,textarea{font:inherit;color:#0B1640}
 @media (max-width:900px){.gx-2col{grid-template-columns:minmax(0,1fr)!important}.gx-3col{grid-template-columns:minmax(0,1fr)!important}.gx-nav{display:none!important}.gx-hide-sm{display:none!important}.gx-mnav{display:block!important}.gx-sticky{position:relative!important;top:auto!important}.gx-pad{padding:40px 20px 28px!important}.gx-row-sm{flex-direction:column!important;align-items:stretch!important}}
 @media (min-width:901px) and (max-width:1100px){.gx-3col{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
 @media (max-width:600px){.gx-jobbtn{flex:1 1 100%}}@media (max-width:520px){.gx-prow{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important}.gx-prow>button{grid-column:span 2;width:100%!important;height:38px!important}.gx-res{grid-template-columns:1fr!important;justify-items:start}.gx-cta-top{padding:10px 13px!important;font-size:14px!important}.gx-logo{height:38px!important}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.gx-nav a,.gx-nav summary{white-space:nowrap}@media (min-width:901px) and (max-width:1199px){header .gx-hide-sm[href^="tel:"]{display:none!important}}@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 
 </style>
 <link rel="stylesheet" href="/assets/grobo.css">
@@ -122,6 +122,7 @@ input,select,textarea{font:inherit;color:#0B1640}
 <a style="text-decoration: none" href="/referral">Refer &amp; earn</a>
 <a style="text-decoration: none" href="/about-us">About Us</a>
 <a style="text-decoration: none" href="/insights">Insights</a>
+<a style="text-decoration: none" href="/contact?need=hire#book">For employers</a>
 </nav>
 <div style="display: flex; align-items: center; gap: 12px; margin-left: auto">
 <a style="font-size: 15px; font-weight: 600; text-decoration: none" class="gx-hide-sm" href="tel:+16282023466">+1 (628) 202-3466</a>
@@ -155,6 +156,7 @@ input,select,textarea{font:inherit;color:#0B1640}
 <a style="flex: 1 1 100%; text-align: center; padding: 12px; border: 1px solid #F3D58A; border-radius: 12px; background: #FFEDB8; font-weight: 700; text-decoration: none" href="/referral">Refer a friend &amp; earn</a>
 <a style="flex: 1; min-width: 120px; text-align: center; padding: 12px; border: 1px solid #ECE4D6; border-radius: 12px; background: #FFFFFF; font-weight: 600; text-decoration: none" href="/about-us">About Us</a>
 <a style="flex: 1; min-width: 120px; text-align: center; padding: 12px; border: 1px solid #ECE4D6; border-radius: 12px; background: #FFFFFF; font-weight: 600; text-decoration: none" href="/insights">Insights</a>
+<a style="flex: 1; min-width: 120px; text-align: center; padding: 12px; border: 1px solid #ECE4D6; border-radius: 12px; background: #FFFFFF; font-weight: 600; text-decoration: none" href="/contact?need=hire#book">For employers</a>
 </div>
 <a style="margin-top: 10px; text-align: center; padding: 13px; border-radius: 12px; background: #F39F1B; color: #0B1640; font-weight: 700; text-decoration: none" href="tel:+16282023466">Call +1 (628) 202-3466</a>
 </div>
@@ -189,20 +191,20 @@ input,select,textarea{font:inherit;color:#0B1640}
 <div style="display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap" class="gx-row-sm">
 <div style="display: flex; gap: 8px; flex-wrap: wrap" aria-label="Filter by market" role="tablist">
 
-<button style="cursor: pointer; border-radius: 999px; padding: 10px 18px; font-weight: 700; font-size: 15px; border: 1.5px solid #F39F1B; background: #FFEDB8; color: #0B1640" class="gx-chip" data-dc-on="1" aria-selected="true" role="tab" type="button">All <span style="opacity: .6; font-weight: 600">0</span></button>
+<button style="cursor: pointer; border-radius: 999px; padding: 10px 18px; font-weight: 700; font-size: 15px; border: 1.5px solid #F39F1B; background: #FFEDB8; color: #0B1640" class="gx-chip" data-dc-on="1" aria-selected="true" role="tab" type="button">All <span style="opacity: .6; font-weight: 600">…</span></button>
 
-<button style="cursor: pointer; border-radius: 999px; padding: 10px 18px; font-weight: 700; font-size: 15px; border: 1.5px solid #E3D9C6; background: #FFFFFF; color: #0B1640" class="gx-chip" data-dc-on="1" aria-selected="false" role="tab" type="button">USA <span style="opacity: .6; font-weight: 600">0</span></button>
+<button style="cursor: pointer; border-radius: 999px; padding: 10px 18px; font-weight: 700; font-size: 15px; border: 1.5px solid #E3D9C6; background: #FFFFFF; color: #0B1640" class="gx-chip" data-dc-on="1" aria-selected="false" role="tab" type="button">USA <span style="opacity: .6; font-weight: 600">…</span></button>
 
-<button style="cursor: pointer; border-radius: 999px; padding: 10px 18px; font-weight: 700; font-size: 15px; border: 1.5px solid #E3D9C6; background: #FFFFFF; color: #0B1640" class="gx-chip" data-dc-on="1" aria-selected="false" role="tab" type="button">Canada <span style="opacity: .6; font-weight: 600">0</span></button>
+<button style="cursor: pointer; border-radius: 999px; padding: 10px 18px; font-weight: 700; font-size: 15px; border: 1.5px solid #E3D9C6; background: #FFFFFF; color: #0B1640" class="gx-chip" data-dc-on="1" aria-selected="false" role="tab" type="button">Canada <span style="opacity: .6; font-weight: 600">…</span></button>
 
-<button style="cursor: pointer; border-radius: 999px; padding: 10px 18px; font-weight: 700; font-size: 15px; border: 1.5px solid #E3D9C6; background: #FFFFFF; color: #0B1640" class="gx-chip" data-dc-on="1" aria-selected="false" role="tab" type="button">Australia <span style="opacity: .6; font-weight: 600">0</span></button>
+<button style="cursor: pointer; border-radius: 999px; padding: 10px 18px; font-weight: 700; font-size: 15px; border: 1.5px solid #E3D9C6; background: #FFFFFF; color: #0B1640" class="gx-chip" data-dc-on="1" aria-selected="false" role="tab" type="button">Australia <span style="opacity: .6; font-weight: 600">…</span></button>
 
-<button style="cursor: pointer; border-radius: 999px; padding: 10px 18px; font-weight: 700; font-size: 15px; border: 1.5px solid #E3D9C6; background: #FFFFFF; color: #0B1640" class="gx-chip" data-dc-on="1" aria-selected="false" role="tab" type="button">Remote <span style="opacity: .6; font-weight: 600">0</span></button>
+<button style="cursor: pointer; border-radius: 999px; padding: 10px 18px; font-weight: 700; font-size: 15px; border: 1.5px solid #E3D9C6; background: #FFFFFF; color: #0B1640" class="gx-chip" data-dc-on="1" aria-selected="false" role="tab" type="button">Remote <span style="opacity: .6; font-weight: 600">…</span></button>
 
 </div>
 <span style="display: flex; align-items: center; gap: 8px; font-size: 14px; color: #3A4468"><span style="width: 10px; height: 10px; border-radius: 50%; background: #F39F1B" class="gx-pulse"></span>Updated daily</span>
 </div>
-<div style="display: flex; flex-direction: column; gap: 8px"><label style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)" for="j-search">Search jobs</label><input style="width: 100%" placeholder="Search title, company or skill (e.g. Java, React, Data)" data-dc-on="1" class="gx-field" type="search" id="j-search"><p style="margin: 0; font-size: 14px; color: #5B6483; background: #F3ECDF; border-radius: 12px; padding: 10px 14px" role="status">Loading live openings…</p></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><label style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)" for="j-search">Search jobs</label><input style="width: 100%" placeholder="Search title, company or skill (e.g. Java, React, Data)" data-dc-on="1" class="gx-field" type="search" id="j-search"><div style="display: flex; gap: 8px; flex-wrap: wrap" aria-label="More filters" role="group"><button style="cursor: pointer; border-radius: 999px; padding: 8px 16px; font-weight: 700; font-size: 14px; border: 1.5px solid #E3D9C6; background: #FFFFFF; color: #0B1640" class="gx-chip" data-dc-on="1" aria-pressed="false" type="button">Entry level</button><button style="cursor: pointer; border-radius: 999px; padding: 8px 16px; font-weight: 700; font-size: 14px; border: 1.5px solid #E3D9C6; background: #FFFFFF; color: #0B1640" class="gx-chip" data-dc-on="1" aria-pressed="false" type="button">Visa friendly</button></div><p style="margin: 0; font-size: 14px; color: #5B6483; background: #F3ECDF; border-radius: 12px; padding: 10px 14px" role="status">Loading live openings…</p></div>
 <div style="display: flex; flex-direction: column; gap: 10px">
 
 </div>
@@ -233,7 +235,7 @@ input,select,textarea{font:inherit;color:#0B1640}
 </div>
 <div style="display: flex; flex-direction: column; gap: 10px">
 <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .1em; color: #9A5800">EXPLORE</span>
-<a style="text-decoration: none" href="/services">Services</a><a style="text-decoration: none" href="/locations">Locations</a><a style="text-decoration: none" href="/referral">Referral program</a><a style="text-decoration: none" href="/insights">Insights</a><a style="text-decoration: none" href="/about-us">About Us</a><a style="text-decoration: none" href="/contact">Contact</a>
+<a style="text-decoration: none" href="/services">Services</a><a style="text-decoration: none" href="/locations">Locations</a><a style="text-decoration: none" href="/referral">Referral program</a><a style="text-decoration: none" href="/insights">Insights</a><a style="text-decoration: none" href="/about-us">About Us</a><a style="text-decoration: none" href="/contact?need=hire#book">For employers</a><a style="text-decoration: none" href="/contact">Contact</a>
 </div>
 <div style="display: flex; flex-direction: column; gap: 10px">
 <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .1em; color: #9A5800">FREE TOOLS</span>
@@ -249,7 +251,7 @@ input,select,textarea{font:inherit;color:#0B1640}
 </div>
 </div>
 <div style="max-width: 1160px; margin: 0 auto; padding: 0 24px 24px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px" class="gx-3col">
-<div style="background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 16px; padding: 14px 16px; font-size: 14px; color: #3A4468"><b style="display: block; color: #0B1640; margin-bottom: 4px">USA</b>Growx Tech IT LLC, 30 N Gould St, Sheridan, Wyoming 82801</div>
+<div style="background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 16px; padding: 14px 16px; font-size: 14px; color: #3A4468"><b style="display: block; color: #0B1640; margin-bottom: 4px">USA, registered office</b>Growx Tech IT LLC, 30 N Gould St, Sheridan, Wyoming 82801</div>
 <div style="background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 16px; padding: 14px 16px; font-size: 14px; color: #3A4468"><b style="display: block; color: #0B1640; margin-bottom: 4px">Australia</b>Growx Tech IT LLC, Level 36, Gateway, 1 Macquarie Place, Sydney 2000</div>
 <div style="background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 16px; padding: 14px 16px; font-size: 14px; color: #3A4468"><b style="display: block; color: #0B1640; margin-bottom: 4px">India</b>Growx Tech IT LLC, C-706, Siddhi Vinayak Towers, Sarkhej Gandhinagar Hwy, Makarba, Ahmedabad, Gujarat 380051</div>
 </div>
@@ -289,6 +291,7 @@ input,select,textarea{font:inherit;color:#0B1640}
 <a href="/referral" style="text-decoration: none">Refer &amp; earn</a>
 <a href="/about-us" style="text-decoration: none">About Us</a>
 <a href="/insights" style="text-decoration: none">Insights</a>
+<a href="/contact?need=hire#book" style="text-decoration: none">For employers</a>
 </nav>
 <div style="display: flex; align-items: center; gap: 12px; margin-left: auto">
 <a href="tel:+16282023466" class="gx-hide-sm" style="font-size: 15px; font-weight: 600; text-decoration: none">+1 (628) 202-3466</a>
@@ -308,6 +311,7 @@ input,select,textarea{font:inherit;color:#0B1640}
 <a href="/referral" style="flex: 1 1 100%; text-align: center; padding: 12px; border: 1px solid #F3D58A; border-radius: 12px; background: #FFEDB8; font-weight: 700; text-decoration: none">Refer a friend &amp; earn</a>
 <a href="/about-us" style="flex: 1; min-width: 120px; text-align: center; padding: 12px; border: 1px solid #ECE4D6; border-radius: 12px; background: #FFFFFF; font-weight: 600; text-decoration: none">About Us</a>
 <a href="/insights" style="flex: 1; min-width: 120px; text-align: center; padding: 12px; border: 1px solid #ECE4D6; border-radius: 12px; background: #FFFFFF; font-weight: 600; text-decoration: none">Insights</a>
+<a href="/contact?need=hire#book" style="flex: 1; min-width: 120px; text-align: center; padding: 12px; border: 1px solid #ECE4D6; border-radius: 12px; background: #FFFFFF; font-weight: 600; text-decoration: none">For employers</a>
 </div>
 <a href="tel:+16282023466" style="margin-top: 10px; text-align: center; padding: 13px; border-radius: 12px; background: #F39F1B; color: #0B1640; font-weight: 700; text-decoration: none">Call +1 (628) 202-3466</a>
 </div>
@@ -347,7 +351,7 @@ input,select,textarea{font:inherit;color:#0B1640}
 </div>
 <span style="display: flex; align-items: center; gap: 8px; font-size: 14px; color: #3A4468"><span class="gx-pulse" style="width: 10px; height: 10px; border-radius: 50%; background: #F39F1B"></span>Updated daily</span>
 </div>
-<div style="display: flex; flex-direction: column; gap: 8px"><label for="j-search" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Search jobs</label><input id="j-search" type="search" class="gx-field" onInput="{{ onSearch }}" placeholder="Search title, company or skill (e.g. Java, React, Data)" style="width: 100%"><p role="status" style="margin: 0; font-size: 14px; color: #5B6483; background: #F3ECDF; border-radius: 12px; padding: 10px 14px">{{ jobsNote }}</p></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><label for="j-search" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Search jobs</label><input id="j-search" type="search" class="gx-field" onInput="{{ onSearch }}" placeholder="Search title, company or skill (e.g. Java, React, Data)" style="width: 100%"><div role="group" aria-label="More filters" style="display: flex; gap: 8px; flex-wrap: wrap"><button type="button" aria-pressed="{{ entryOn }}" onClick="{{ entryToggle }}" class="gx-chip" style="cursor: pointer; border-radius: 999px; padding: 8px 16px; font-weight: 700; font-size: 14px; border: 1.5px solid {{ entryBorder }}; background: {{ entryBg }}; color: #0B1640">Entry level</button><button type="button" aria-pressed="{{ visaOn }}" onClick="{{ visaToggle }}" class="gx-chip" style="cursor: pointer; border-radius: 999px; padding: 8px 16px; font-weight: 700; font-size: 14px; border: 1.5px solid {{ visaBorder }}; background: {{ visaBg }}; color: #0B1640">Visa friendly</button></div><p role="status" style="margin: 0; font-size: 14px; color: #5B6483; background: #F3ECDF; border-radius: 12px; padding: 10px 14px">{{ jobsNote }}</p></div>
 <div style="display: flex; flex-direction: column; gap: 10px">
 <sc-for list="{{ rows }}" as="r" hint-placeholder-count="6">
 <div class="gx-lift" style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 20px; padding: 18px 20px">
@@ -385,7 +389,7 @@ input,select,textarea{font:inherit;color:#0B1640}
 </div>
 <div style="display: flex; flex-direction: column; gap: 10px">
 <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .1em; color: #9A5800">EXPLORE</span>
-<a href="/services" style="text-decoration: none">Services</a><a href="/locations" style="text-decoration: none">Locations</a><a href="/referral" style="text-decoration: none">Referral program</a><a href="/insights" style="text-decoration: none">Insights</a><a href="/about-us" style="text-decoration: none">About Us</a><a href="/contact" style="text-decoration: none">Contact</a>
+<a href="/services" style="text-decoration: none">Services</a><a href="/locations" style="text-decoration: none">Locations</a><a href="/referral" style="text-decoration: none">Referral program</a><a href="/insights" style="text-decoration: none">Insights</a><a href="/about-us" style="text-decoration: none">About Us</a><a href="/contact?need=hire#book" style="text-decoration: none">For employers</a><a href="/contact" style="text-decoration: none">Contact</a>
 </div>
 <div style="display: flex; flex-direction: column; gap: 10px">
 <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .1em; color: #9A5800">FREE TOOLS</span>
@@ -401,7 +405,7 @@ input,select,textarea{font:inherit;color:#0B1640}
 </div>
 </div>
 <div class="gx-3col" style="max-width: 1160px; margin: 0 auto; padding: 0 24px 24px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px">
-<div style="background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 16px; padding: 14px 16px; font-size: 14px; color: #3A4468"><b style="display: block; color: #0B1640; margin-bottom: 4px">USA</b>Growx Tech IT LLC, 30 N Gould St, Sheridan, Wyoming 82801</div>
+<div style="background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 16px; padding: 14px 16px; font-size: 14px; color: #3A4468"><b style="display: block; color: #0B1640; margin-bottom: 4px">USA, registered office</b>Growx Tech IT LLC, 30 N Gould St, Sheridan, Wyoming 82801</div>
 <div style="background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 16px; padding: 14px 16px; font-size: 14px; color: #3A4468"><b style="display: block; color: #0B1640; margin-bottom: 4px">Australia</b>Growx Tech IT LLC, Level 36, Gateway, 1 Macquarie Place, Sydney 2000</div>
 <div style="background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 16px; padding: 14px 16px; font-size: 14px; color: #3A4468"><b style="display: block; color: #0B1640; margin-bottom: 4px">India</b>Growx Tech IT LLC, C-706, Siddhi Vinayak Towers, Sarkhej Gandhinagar Hwy, Makarba, Ahmedabad, Gujarat 380051</div>
 </div>

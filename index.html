@@ -135,7 +135,6 @@
   "mainEntity": [
     {"@type":"Question","name":"How does Growx Tech IT help me get a U.S. IT job?","acceptedAnswer":{"@type":"Answer","text":"We run every candidate through a six-stage process: a free consultation, a professional resume and LinkedIn makeover, active profile marketing to targeted employers, 20 days of hands-on technical training, structured interview preparation with mock interviews, and ongoing mentorship after you are hired."}},
     {"@type":"Question","name":"How long does the process take?","acceptedAnswer":{"@type":"Answer","text":"The consultation takes 1–2 days and the resume and LinkedIn makeover takes 7–10 days. Technical training runs about 20 days. Profile marketing and interview scheduling are ongoing until you land an offer."}},
-    {"@type":"Question","name":"What does resume writing and LinkedIn optimization cost?","acceptedAnswer":{"@type":"Answer","text":"Our plans use an enrollment plus pay-after-placement model. Chat with Charlie or call us and we will recommend the right plan for your profile."}},
     {"@type":"Question","name":"Which industries do you place candidates in?","acceptedAnswer":{"@type":"Answer","text":"We place candidates across 11 industries including information technology, healthcare, banking and finance, engineering, education, retail and e-commerce, legal, logistics, hospitality, manufacturing, and construction and real estate."}},
     {"@type":"Question","name":"How do I get started?","acceptedAnswer":{"@type":"Answer","text":"Message us on WhatsApp, or call +1 (628) 202-3466 with your current resume and target role. The initial consultation is free."}}
   ]
@@ -210,7 +209,7 @@ details summary{cursor:pointer;list-style:none}details summary::-webkit-details-
 .gx-menu[open] .gx-pop{display:grid!important}input[type=range]{accent-color:#F39F1B;width:100%;height:28px}
 .gx-row{scroll-snap-type:x mandatory;scrollbar-width:none}.gx-row::-webkit-scrollbar{display:none}.gx-row>*{scroll-snap-align:start}
 @media (max-width:900px){.gx-2col{grid-template-columns:minmax(0,1fr)!important}.gx-nav{display:none!important}.gx-sticky{position:relative!important;top:auto!important}.gx-hide-sm{display:none!important}.gx-bento{grid-template-columns:minmax(0,1fr)!important}.gx-collage{zoom:.62}.gx-bento>*{grid-column:auto!important}.gx-mnav{display:block!important}.gx-bub{display:none!important}.gx-bimg{height:96px!important}.gx-deco-img{height:110px!important;opacity:.9}}@media (max-width:520px){.gx-collage{zoom:.5}.gx-cta-top{padding:10px 13px!important;font-size:14px!important}.gx-logo{height:38px!important}}.gx-mnav{display:none}.gx-mnav[open] .gx-mpanel{display:flex!important}.gx-mnav[open] .gx-burger-open{display:none}.gx-mnav:not([open]) .gx-burger-close{display:none}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.gx-intro{display:none!important}}
+.gx-nav a,.gx-nav summary{white-space:nowrap}@media (min-width:901px) and (max-width:1199px){header .gx-hide-sm[href^="tel:"]{display:none!important}}@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.gx-intro{display:none!important}}
 </style>
 <link rel="stylesheet" href="/assets/grobo.css">
 <link rel="stylesheet" href="/assets/gx-extra.css">
@@ -277,6 +276,7 @@ details summary{cursor:pointer;list-style:none}details summary::-webkit-details-
 <a style="text-decoration: none" href="/referral">Refer &amp; earn</a>
 <a style="text-decoration: none" href="/about-us">About Us</a>
 <a style="text-decoration: none" href="/insights">Insights</a>
+<a style="text-decoration: none" href="/contact?need=hire#book">For employers</a>
 </nav>
 <div style="display: flex; align-items: center; gap: 12px; margin-left: auto">
 <a style="font-size: 15px; font-weight: 600; text-decoration: none" class="gx-hide-sm" href="tel:+16282023466">+1 (628) 202-3466</a>
@@ -310,6 +310,7 @@ details summary{cursor:pointer;list-style:none}details summary::-webkit-details-
 <a style="flex: 1 1 100%; text-align: center; padding: 12px; border: 1px solid #F3D58A; border-radius: 12px; background: #FFEDB8; font-weight: 700; text-decoration: none" href="/referral">Refer a friend &amp; earn</a>
 <a style="flex: 1; min-width: 120px; text-align: center; padding: 12px; border: 1px solid #ECE4D6; border-radius: 12px; background: #FFFFFF; font-weight: 600; text-decoration: none" href="/about-us">About Us</a>
 <a style="flex: 1; min-width: 120px; text-align: center; padding: 12px; border: 1px solid #ECE4D6; border-radius: 12px; background: #FFFFFF; font-weight: 600; text-decoration: none" href="/insights">Insights</a>
+<a style="flex: 1; min-width: 120px; text-align: center; padding: 12px; border: 1px solid #ECE4D6; border-radius: 12px; background: #FFFFFF; font-weight: 600; text-decoration: none" href="/contact?need=hire#book">For employers</a>
 </div>
 <a style="margin-top: 10px; text-align: center; padding: 13px; border-radius: 12px; background: #F39F1B; color: #0B1640; font-weight: 700; text-decoration: none" href="tel:+16282023466">Call +1 (628) 202-3466</a>
 </div>
@@ -756,7 +757,7 @@ details summary{cursor:pointer;list-style:none}details summary::-webkit-details-
 <div style="display: flex; flex-direction: column; gap: 16px; padding-bottom: 64px; min-width: 0">
 <span style="align-self: flex-start; background: #0B1640; color: #E4DDFB; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .08em; padding: 6px 12px; border-radius: 8px">MEET CHARLIE AND ELLIE</span>
 <h2 style="margin: 0; font-family: 'Fraunces', serif; font-weight: 800; font-size: clamp(36px, 4.6vw, 60px); line-height: 1.02; letter-spacing: -0.02em" class="gx-rev">Ask Charlie. Or ask a person.</h2>
-<p style="margin: 0; color: #3A4468; max-width: 32em">Charlie and Ellie answer questions about pricing, timelines, visas, live openings and referrals, any hour. When you'd rather talk to someone, a call or WhatsApp chat is one tap away.</p>
+<p style="margin: 0; color: #3A4468; max-width: 32em">Charlie and Ellie answer questions about services, timelines, visas, live openings and referrals, any hour. When you'd rather talk to someone, a call or WhatsApp chat is one tap away.</p>
 <div style="display: flex; flex-direction: column; gap: 10px; max-width: 470px">
 <div style="align-self: flex-end; background: #0B1640; color: #FFFFFF; border-radius: 18px 18px 4px 18px; padding: 10px 14px; font-size: 15px">How long does the whole process take?</div>
 <div style="align-self: flex-start; background: #FFFFFF; border-radius: 18px 18px 18px 4px; padding: 10px 14px; font-size: 15px">Resume and LinkedIn take 7 to 10 days. Technical training is 20 days. Recruiter marketing and interview prep run alongside until you're placed.</div>
@@ -783,11 +784,6 @@ details summary{cursor:pointer;list-style:none}details summary::-webkit-details-
 <details style="background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 18px; padding: 18px 22px">
 <summary style="display: flex; justify-content: space-between; gap: 16px; font-weight: 700; font-size: 18px"><span>How long does the whole process take?</span><span style="font-size: 26px; line-height: 1; transition: transform .2s ease; color: #D9820A" aria-hidden="true" class="gx-plus">+</span></summary>
 <p style="margin: 12px 0 0; color: #3A4468">Resume and LinkedIn take 7 to 10 days and technical training takes 20 days. Recruiter marketing and interview prep continue until you are placed.</p>
-</details>
-
-<details style="background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 18px; padding: 18px 22px">
-<summary style="display: flex; justify-content: space-between; gap: 16px; font-weight: 700; font-size: 18px"><span>What does resume writing and LinkedIn optimization cost?</span><span style="font-size: 26px; line-height: 1; transition: transform .2s ease; color: #D9820A" aria-hidden="true" class="gx-plus">+</span></summary>
-<p style="margin: 12px 0 0; color: #3A4468">Every package starts with a free consultation. Ask Charlie or message us on WhatsApp for the exact breakdown.</p>
 </details>
 
 <details style="background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 18px; padding: 18px 22px">
@@ -845,7 +841,7 @@ details summary{cursor:pointer;list-style:none}details summary::-webkit-details-
 </div>
 <div style="display: flex; flex-direction: column; gap: 10px">
 <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .1em; color: #F39F1B">EXPLORE</span>
-<a style="color: #FFFFFF; text-decoration: none" href="/services">Services</a><a style="color: #FFFFFF; text-decoration: none" href="/locations">Locations</a><a style="color: #FFFFFF; text-decoration: none" href="/referral">Referral program</a><a style="color: #FFFFFF; text-decoration: none" href="/insights">Insights</a><a style="color: #FFFFFF; text-decoration: none" href="/about-us">About Us</a><a style="color: #FFFFFF; text-decoration: none" href="/contact">Contact</a>
+<a style="color: #FFFFFF; text-decoration: none" href="/services">Services</a><a style="color: #FFFFFF; text-decoration: none" href="/locations">Locations</a><a style="color: #FFFFFF; text-decoration: none" href="/referral">Referral program</a><a style="color: #FFFFFF; text-decoration: none" href="/insights">Insights</a><a style="color: #FFFFFF; text-decoration: none" href="/about-us">About Us</a><a style="color: #FFFFFF; text-decoration: none" href="/contact?need=hire#book">For employers</a><a style="color: #FFFFFF; text-decoration: none" href="/contact">Contact</a>
 </div>
 <div style="display: flex; flex-direction: column; gap: 10px">
 <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .1em; color: #F39F1B">FREE TOOLS</span>
@@ -860,7 +856,7 @@ details summary{cursor:pointer;list-style:none}details summary::-webkit-details-
 </div>
 <div style="max-width: 1160px; margin: 0 auto; padding: 0 24px 36px; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px">
 
-<div style="border: 1px solid #22306A; border-radius: 16px; padding: 14px 16px; font-size: 14px"><b style="color: #FFFFFF">USA</b><br>Growx Tech IT LLC, 30 N Gould St, Sheridan, Wyoming 82801</div>
+<div style="border: 1px solid #22306A; border-radius: 16px; padding: 14px 16px; font-size: 14px"><b style="color: #FFFFFF">USA, registered office</b><br>Growx Tech IT LLC, 30 N Gould St, Sheridan, Wyoming 82801</div>
 
 <div style="border: 1px solid #22306A; border-radius: 16px; padding: 14px 16px; font-size: 14px"><b style="color: #FFFFFF">Australia</b><br>Growx Tech IT LLC, Level 36, Gateway, 1 Macquarie Place, Sydney 2000</div>
 
@@ -946,6 +942,7 @@ details summary{cursor:pointer;list-style:none}details summary::-webkit-details-
 <a href="/referral" style="text-decoration: none">Refer &amp; earn</a>
 <a href="/about-us" style="text-decoration: none">About Us</a>
 <a href="/insights" style="text-decoration: none">Insights</a>
+<a href="/contact?need=hire#book" style="text-decoration: none">For employers</a>
 </nav>
 <div style="display: flex; align-items: center; gap: 12px; margin-left: auto">
 <a href="tel:+16282023466" class="gx-hide-sm" style="font-size: 15px; font-weight: 600; text-decoration: none">+1 (628) 202-3466</a>
@@ -965,6 +962,7 @@ details summary{cursor:pointer;list-style:none}details summary::-webkit-details-
 <a href="/referral" style="flex: 1 1 100%; text-align: center; padding: 12px; border: 1px solid #F3D58A; border-radius: 12px; background: #FFEDB8; font-weight: 700; text-decoration: none">Refer a friend &amp; earn</a>
 <a href="/about-us" style="flex: 1; min-width: 120px; text-align: center; padding: 12px; border: 1px solid #ECE4D6; border-radius: 12px; background: #FFFFFF; font-weight: 600; text-decoration: none">About Us</a>
 <a href="/insights" style="flex: 1; min-width: 120px; text-align: center; padding: 12px; border: 1px solid #ECE4D6; border-radius: 12px; background: #FFFFFF; font-weight: 600; text-decoration: none">Insights</a>
+<a href="/contact?need=hire#book" style="flex: 1; min-width: 120px; text-align: center; padding: 12px; border: 1px solid #ECE4D6; border-radius: 12px; background: #FFFFFF; font-weight: 600; text-decoration: none">For employers</a>
 </div>
 <a href="tel:+16282023466" style="margin-top: 10px; text-align: center; padding: 13px; border-radius: 12px; background: #F39F1B; color: #0B1640; font-weight: 700; text-decoration: none">Call +1 (628) 202-3466</a>
 </div>
@@ -1241,7 +1239,7 @@ details summary{cursor:pointer;list-style:none}details summary::-webkit-details-
 <div style="display: flex; flex-direction: column; gap: 16px; padding-bottom: 64px; min-width: 0">
 <span style="align-self: flex-start; background: #0B1640; color: #E4DDFB; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .08em; padding: 6px 12px; border-radius: 8px">MEET CHARLIE AND ELLIE</span>
 <h2 class="gx-rev" style="margin: 0; font-family: 'Fraunces', serif; font-weight: 800; font-size: clamp(36px, 4.6vw, 60px); line-height: 1.02; letter-spacing: -0.02em">Ask Charlie. Or ask a person.</h2>
-<p style="margin: 0; color: #3A4468; max-width: 32em">Charlie and Ellie answer questions about pricing, timelines, visas, live openings and referrals, any hour. When you'd rather talk to someone, a call or WhatsApp chat is one tap away.</p>
+<p style="margin: 0; color: #3A4468; max-width: 32em">Charlie and Ellie answer questions about services, timelines, visas, live openings and referrals, any hour. When you'd rather talk to someone, a call or WhatsApp chat is one tap away.</p>
 <div style="display: flex; flex-direction: column; gap: 10px; max-width: 470px">
 <div style="align-self: flex-end; background: #0B1640; color: #FFFFFF; border-radius: 18px 18px 4px 18px; padding: 10px 14px; font-size: 15px">How long does the whole process take?</div>
 <div style="align-self: flex-start; background: #FFFFFF; border-radius: 18px 18px 18px 4px; padding: 10px 14px; font-size: 15px">Resume and LinkedIn take 7 to 10 days. Technical training is 20 days. Recruiter marketing and interview prep run alongside until you're placed.</div>
@@ -1310,7 +1308,7 @@ details summary{cursor:pointer;list-style:none}details summary::-webkit-details-
 </div>
 <div style="display: flex; flex-direction: column; gap: 10px">
 <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .1em; color: #F39F1B">EXPLORE</span>
-<a href="/services" style="color: #FFFFFF; text-decoration: none">Services</a><a href="/locations" style="color: #FFFFFF; text-decoration: none">Locations</a><a href="/referral" style="color: #FFFFFF; text-decoration: none">Referral program</a><a href="/insights" style="color: #FFFFFF; text-decoration: none">Insights</a><a href="/about-us" style="color: #FFFFFF; text-decoration: none">About Us</a><a href="/contact" style="color: #FFFFFF; text-decoration: none">Contact</a>
+<a href="/services" style="color: #FFFFFF; text-decoration: none">Services</a><a href="/locations" style="color: #FFFFFF; text-decoration: none">Locations</a><a href="/referral" style="color: #FFFFFF; text-decoration: none">Referral program</a><a href="/insights" style="color: #FFFFFF; text-decoration: none">Insights</a><a href="/about-us" style="color: #FFFFFF; text-decoration: none">About Us</a><a href="/contact?need=hire#book" style="color: #FFFFFF; text-decoration: none">For employers</a><a href="/contact" style="color: #FFFFFF; text-decoration: none">Contact</a>
 </div>
 <div style="display: flex; flex-direction: column; gap: 10px">
 <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .1em; color: #F39F1B">FREE TOOLS</span>

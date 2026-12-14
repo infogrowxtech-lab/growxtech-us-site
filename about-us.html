@@ -70,7 +70,7 @@ input,select,textarea{font:inherit;color:#0B1640}
 @media (max-width:900px){.gx-2col{grid-template-columns:minmax(0,1fr)!important}.gx-3col{grid-template-columns:minmax(0,1fr)!important}.gx-nav{display:none!important}.gx-hide-sm{display:none!important}.gx-mnav{display:block!important}.gx-sticky{position:relative!important;top:auto!important}.gx-pad{padding:40px 20px 28px!important}.gx-row-sm{flex-direction:column!important;align-items:stretch!important}}
 @media (min-width:901px) and (max-width:1100px){.gx-3col{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
 @media (max-width:600px){.gx-jobbtn{flex:1 1 100%}}@media (max-width:520px){.gx-prow{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important}.gx-prow>button{grid-column:span 2;width:100%!important;height:38px!important}.gx-res{grid-template-columns:1fr!important;justify-items:start}.gx-cta-top{padding:10px 13px!important;font-size:14px!important}.gx-logo{height:38px!important}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.gx-nav a,.gx-nav summary{white-space:nowrap}@media (min-width:901px) and (max-width:1199px){header .gx-hide-sm[href^="tel:"]{display:none!important}}@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 
 .gx-car{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:16px}
 .gx-car-track{display:flex;flex-direction:column;gap:20px;min-width:0}
@@ -135,6 +135,7 @@ input,select,textarea{font:inherit;color:#0B1640}
 <a style="text-decoration: none" href="/referral">Refer &amp; earn</a>
 <a aria-current="page" style="text-decoration: none; color: #9A5800; font-weight: 700" href="/about-us">About Us</a>
 <a style="text-decoration: none" href="/insights">Insights</a>
+<a style="text-decoration: none" href="/contact?need=hire#book">For employers</a>
 </nav>
 <div style="display: flex; align-items: center; gap: 12px; margin-left: auto">
 <a style="font-size: 15px; font-weight: 600; text-decoration: none" class="gx-hide-sm" href="tel:+16282023466">+1 (628) 202-3466</a>
@@ -168,6 +169,7 @@ input,select,textarea{font:inherit;color:#0B1640}
 <a style="flex: 1 1 100%; text-align: center; padding: 12px; border: 1px solid #F3D58A; border-radius: 12px; background: #FFEDB8; font-weight: 700; text-decoration: none" href="/referral">Refer a friend &amp; earn</a>
 <a style="flex: 1; min-width: 120px; text-align: center; padding: 12px; border: 1px solid #ECE4D6; border-radius: 12px; background: #FFFFFF; font-weight: 600; text-decoration: none" href="/about-us">About Us</a>
 <a style="flex: 1; min-width: 120px; text-align: center; padding: 12px; border: 1px solid #ECE4D6; border-radius: 12px; background: #FFFFFF; font-weight: 600; text-decoration: none" href="/insights">Insights</a>
+<a style="flex: 1; min-width: 120px; text-align: center; padding: 12px; border: 1px solid #ECE4D6; border-radius: 12px; background: #FFFFFF; font-weight: 600; text-decoration: none" href="/contact?need=hire#book">For employers</a>
 </div>
 <a style="margin-top: 10px; text-align: center; padding: 13px; border-radius: 12px; background: #F39F1B; color: #0B1640; font-weight: 700; text-decoration: none" href="tel:+16282023466">Call +1 (628) 202-3466</a>
 </div>
@@ -180,6 +182,7 @@ input,select,textarea{font:inherit;color:#0B1640}
 <div style="position: absolute; inset: 0; background-image: radial-gradient(rgba(11,22,64,.07) 1.2px, transparent 1.2px); background-size: 26px 26px" aria-hidden="true"></div>
 <div style="position: relative; max-width: 900px; margin: 0 auto; padding: 56px 28px 56px; display: flex; flex-direction: column; gap: 20px" class="gx-pad">
 <nav style="font-size: 14px; display: flex; gap: 8px; flex-wrap: wrap" aria-label="Breadcrumb"><a style="color: #5B6483; text-decoration: none" href="/">Home</a> <span style="color: #B9AE98" aria-hidden="true">/</span> <span style="color: #0B1640; font-weight: 600">About Us</span></nav>
+<div style="display: flex; gap: 10px; flex-wrap: wrap" class="gx-in"><span style="display: inline-flex; align-items: center; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 12.5px; letter-spacing: .06em; text-transform: uppercase; color: #0B1640; background: #FFEDB8; border: 1px solid #F3D58A; border-radius: 999px; padding: 7px 14px">Arya Groups since 2020</span><span style="display: inline-flex; align-items: center; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 12.5px; letter-spacing: .06em; text-transform: uppercase; color: #0B1640; background: #D6E6FB; border: 1px solid #BFD6F2; border-radius: 999px; padding: 7px 14px">Growx brand since Oct 2025</span></div>
 <h1 style="margin: 0; font-family: 'Fraunces', serif; font-weight: 800; font-size: clamp(40px, 5.2vw, 70px); line-height: 1; letter-spacing: -0.025em; text-wrap: balance" class="gx-in">About Us</h1>
 <div style="display: flex; flex-direction: column; gap: 14px; font-size: 19px; color: #3A4468; animation-delay: .1s" class="gx-in">
 <p style="margin: 0">Growx Tech IT was established in October 2025 as part of Arya Groups, a group of companies that has served clients in staffing, IT and development across multiple industries since July 2020.</p>
@@ -282,7 +285,7 @@ input,select,textarea{font:inherit;color:#0B1640}
 </div>
 <div style="display: flex; flex-direction: column; gap: 10px">
 <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .1em; color: #9A5800">EXPLORE</span>
-<a style="text-decoration: none" href="/services">Services</a><a style="text-decoration: none" href="/locations">Locations</a><a style="text-decoration: none" href="/referral">Referral program</a><a style="text-decoration: none" href="/insights">Insights</a><a style="text-decoration: none" href="/about-us">About Us</a><a style="text-decoration: none" href="/contact">Contact</a>
+<a style="text-decoration: none" href="/services">Services</a><a style="text-decoration: none" href="/locations">Locations</a><a style="text-decoration: none" href="/referral">Referral program</a><a style="text-decoration: none" href="/insights">Insights</a><a style="text-decoration: none" href="/about-us">About Us</a><a style="text-decoration: none" href="/contact?need=hire#book">For employers</a><a style="text-decoration: none" href="/contact">Contact</a>
 </div>
 <div style="display: flex; flex-direction: column; gap: 10px">
 <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .1em; color: #9A5800">FREE TOOLS</span>
@@ -298,7 +301,7 @@ input,select,textarea{font:inherit;color:#0B1640}
 </div>
 </div>
 <div style="max-width: 1160px; margin: 0 auto; padding: 0 24px 24px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px" class="gx-3col">
-<div style="background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 16px; padding: 14px 16px; font-size: 14px; color: #3A4468"><b style="display: block; color: #0B1640; margin-bottom: 4px">USA</b>Growx Tech IT LLC, 30 N Gould St, Sheridan, Wyoming 82801</div>
+<div style="background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 16px; padding: 14px 16px; font-size: 14px; color: #3A4468"><b style="display: block; color: #0B1640; margin-bottom: 4px">USA, registered office</b>Growx Tech IT LLC, 30 N Gould St, Sheridan, Wyoming 82801</div>
 <div style="background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 16px; padding: 14px 16px; font-size: 14px; color: #3A4468"><b style="display: block; color: #0B1640; margin-bottom: 4px">Australia</b>Growx Tech IT LLC, Level 36, Gateway, 1 Macquarie Place, Sydney 2000</div>
 <div style="background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 16px; padding: 14px 16px; font-size: 14px; color: #3A4468"><b style="display: block; color: #0B1640; margin-bottom: 4px">India</b>Growx Tech IT LLC, C-706, Siddhi Vinayak Towers, Sarkhej Gandhinagar Hwy, Makarba, Ahmedabad, Gujarat 380051</div>
 </div>

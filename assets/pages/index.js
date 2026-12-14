@@ -205,12 +205,11 @@ class Component extends DCLogic {
       faqs: [
         { q: 'How does Growx Tech IT help me get a US IT job?', a: 'We rebuild your resume and LinkedIn, train you for the role, prepare you for interviews, and a dedicated recruiter markets your profile directly to hiring managers.' },
         { q: 'How long does the whole process take?', a: 'Resume and LinkedIn take 7 to 10 days and technical training takes 20 days. Recruiter marketing and interview prep continue until you are placed.' },
-        { q: 'What does resume writing and LinkedIn optimization cost?', a: 'Every package starts with a free consultation. Ask Charlie or message us on WhatsApp for the exact breakdown.' },
         { q: 'Which industries do you place candidates in?', a: 'Eleven, including Information Technology, Healthcare, Banking and Finance, Engineering, Education and Logistics.' },
         { q: 'How do I get started?', a: 'Book a free call, or send your current resume and target role on WhatsApp at +1 (302) 683-1622.' }
       ],
       offices: [
-        { country: 'USA', addr: 'Growx Tech IT LLC, 30 N Gould St, Sheridan, Wyoming 82801' },
+        { country: 'USA, registered office', addr: 'Growx Tech IT LLC, 30 N Gould St, Sheridan, Wyoming 82801' },
         { country: 'Australia', addr: 'Growx Tech IT LLC, Level 36, Gateway, 1 Macquarie Place, Sydney 2000' },
         { country: 'India', addr: 'Growx Tech IT LLC, C-706, Siddhi Vinayak Towers, Sarkhej Gandhinagar Hwy, Makarba, Ahmedabad, Gujarat 380051' }
       ]

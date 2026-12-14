@@ -3509,7 +3509,7 @@ input,select,textarea{font:inherit;color:#0B1640}
 @media (max-width:900px){.gx-2col{grid-template-columns:minmax(0,1fr)!important}.gx-3col{grid-template-columns:minmax(0,1fr)!important}.gx-nav{display:none!important}.gx-hide-sm{display:none!important}.gx-mnav{display:block!important}.gx-sticky{position:relative!important;top:auto!important}.gx-pad{padding:40px 20px 28px!important}.gx-row-sm{flex-direction:column!important;align-items:stretch!important}}
 @media (min-width:901px) and (max-width:1100px){.gx-3col{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
 @media (max-width:600px){.gx-jobbtn{flex:1 1 100%}}@media (max-width:520px){.gx-prow{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important}.gx-prow>button{grid-column:span 2;width:100%!important;height:38px!important}.gx-res{grid-template-columns:1fr!important;justify-items:start}.gx-cta-top{padding:10px 13px!important;font-size:14px!important}.gx-logo{height:38px!important}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.gx-nav a,.gx-nav summary{white-space:nowrap}@media (min-width:901px) and (max-width:1199px){header .gx-hide-sm[href^="tel:"]{display:none!important}}@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 
 </style>
 <link rel="stylesheet" href="/assets/grobo.css">
@@ -3561,6 +3561,7 @@ input,select,textarea{font:inherit;color:#0B1640}
 <a style="text-decoration: none" href="/referral">Refer &amp; earn</a>
 <a style="text-decoration: none" href="/about-us">About Us</a>
 <a style="text-decoration: none" href="/insights">Insights</a>
+<a style="text-decoration: none" href="/contact?need=hire#book">For employers</a>
 </nav>
 <div style="display: flex; align-items: center; gap: 12px; margin-left: auto">
 <a style="font-size: 15px; font-weight: 600; text-decoration: none" class="gx-hide-sm" href="tel:+16282023466">+1 (628) 202-3466</a>
@@ -3594,6 +3595,7 @@ input,select,textarea{font:inherit;color:#0B1640}
 <a style="flex: 1 1 100%; text-align: center; padding: 12px; border: 1px solid #F3D58A; border-radius: 12px; background: #FFEDB8; font-weight: 700; text-decoration: none" href="/referral">Refer a friend &amp; earn</a>
 <a style="flex: 1; min-width: 120px; text-align: center; padding: 12px; border: 1px solid #ECE4D6; border-radius: 12px; background: #FFFFFF; font-weight: 600; text-decoration: none" href="/about-us">About Us</a>
 <a style="flex: 1; min-width: 120px; text-align: center; padding: 12px; border: 1px solid #ECE4D6; border-radius: 12px; background: #FFFFFF; font-weight: 600; text-decoration: none" href="/insights">Insights</a>
+<a style="flex: 1; min-width: 120px; text-align: center; padding: 12px; border: 1px solid #ECE4D6; border-radius: 12px; background: #FFFFFF; font-weight: 600; text-decoration: none" href="/contact?need=hire#book">For employers</a>
 </div>
 <a style="margin-top: 10px; text-align: center; padding: 13px; border-radius: 12px; background: #F39F1B; color: #0B1640; font-weight: 700; text-decoration: none" href="tel:+16282023466">Call +1 (628) 202-3466</a>
 </div>
@@ -3682,7 +3684,7 @@ input,select,textarea{font:inherit;color:#0B1640}
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-agile-scrum-basics">
 <div style="height: 86px; background: #FFEDB8; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/VFQtSqChlsk/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">CAREER SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Agile and Scrum Fundamentals</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 4 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Agile and Scrum Fundamentals</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 4 hrs · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-remote-work-skills">
@@ -3692,12 +3694,12 @@ input,select,textarea{font:inherit;color:#0B1640}
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-public-speaking">
 <div style="height: 86px; background: #FFEDB8; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/eIho2S0ZahI/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">CAREER SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Public Speaking and Presentation Skills</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Short course · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Public Speaking and Presentation Skills</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Self-paced · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-conflict-resolution">
 <div style="height: 86px; background: #FFEDB8; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/MnaLS7OE2pk/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">CAREER SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Conflict Resolution in the Workplace</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Short course · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Conflict Resolution in the Workplace</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Self-paced · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-giving-receiving-feedback">
@@ -3787,32 +3789,32 @@ input,select,textarea{font:inherit;color:#0B1640}
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-cold-emailing">
 <div style="height: 86px; background: #D6E6FB; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/bxqp_dHKk_w/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">JOB SEARCH STRATEGY</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Cold Emailing Recruiters That Works</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Short course · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Cold Emailing Recruiters That Works</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Self-paced · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-referrals">
 <div style="height: 86px; background: #D6E6FB; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/yxXurZ6C0XM/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">JOB SEARCH STRATEGY</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Getting Hired Through Referrals</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Short course · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Getting Hired Through Referrals</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Self-paced · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-beating-the-ats">
 <div style="height: 86px; background: #D6E6FB; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/zh4g0igX-m4/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">JOB SEARCH STRATEGY</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Beat the ATS Resume Screen</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Short course · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Beat the ATS Resume Screen</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Self-paced · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-salary-negotiation">
 <div style="height: 86px; background: #D6E6FB; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/jDCxSKUeo6U/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">JOB SEARCH STRATEGY</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Salary Negotiation Fundamentals</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Short course · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Salary Negotiation Fundamentals</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Self-paced · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-linkedin-networking">
 <div style="height: 86px; background: #D6E6FB; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/CClT6zNCbvQ/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">JOB SEARCH STRATEGY</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">LinkedIn Networking for Job Search</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Short course · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">LinkedIn Networking for Job Search</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Self-paced · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-handling-job-rejection">
 <div style="height: 86px; background: #D6E6FB; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/hwcVxKWJisc/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">JOB SEARCH STRATEGY</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Handling Job Search Rejection</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Short course · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Handling Job Search Rejection</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Self-paced · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-behavioral-interview-star">
@@ -3827,12 +3829,12 @@ input,select,textarea{font:inherit;color:#0B1640}
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-cover-letter-writing">
 <div style="height: 86px; background: #D6E6FB; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/Ok2KpPfvap4/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">JOB SEARCH STRATEGY</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Cover Letter Writing That Gets Noticed</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Short course · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Cover Letter Writing That Gets Noticed</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Self-paced · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-informational-interviews-networking">
 <div style="height: 86px; background: #D6E6FB; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/l4ZXFTc6R-g/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">JOB SEARCH STRATEGY</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Informational Interviews and Networking Events</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Short course · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Informational Interviews and Networking Events</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Self-paced · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-technical-interview-prep">
@@ -3857,12 +3859,12 @@ input,select,textarea{font:inherit;color:#0B1640}
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-portfolio-website-job-search">
 <div style="height: 86px; background: #D6E6FB; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/xV7S8BhIeBo/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">JOB SEARCH STRATEGY</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Building a Personal Portfolio Website</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 2 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Building a Personal Portfolio Website</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 2 hrs · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-career-change-into-tech">
 <div style="height: 86px; background: #D6E6FB; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/YdWkUdMxMvM/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">JOB SEARCH STRATEGY</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Changing Careers Into Tech</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 3 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Changing Careers Into Tech</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 3 hrs · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-video-interview-tips">
@@ -3892,7 +3894,7 @@ input,select,textarea{font:inherit;color:#0B1640}
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-mock-interview-practice">
 <div style="height: 86px; background: #D6E6FB; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/1qw5ITr3k9E/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">JOB SEARCH STRATEGY</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Mock Interview Practice and Feedback</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 1 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Mock Interview Practice and Feedback</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 1 hr · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-linkedin-headline-writing">
@@ -3907,102 +3909,102 @@ input,select,textarea{font:inherit;color:#0B1640}
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-python-basics">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/rfscVS0vtbw/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Python Programming for Beginners</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Short course · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Python Programming for Beginners</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Self-paced · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-sql-basics">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/rB382wSHuTg/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">SQL for Beginners</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Short course · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">SQL for Beginners</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Self-paced · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-aws-fundamentals">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/1UrW8kFnFlc/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">AWS Cloud Fundamentals</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Short course · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">AWS Cloud Fundamentals</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Self-paced · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-java-basics">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/eIrMbAQSU34/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Java Programming for Beginners</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Short course · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Java Programming for Beginners</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Self-paced · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-devops-basics">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/roc5tzp0zXQ/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">DevOps and CI/CD Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Short course · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">DevOps and CI/CD Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Self-paced · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-excel-for-it">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/Ex2qyJIWsf4/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Excel Skills for IT Jobs</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Short course · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Excel Skills for IT Jobs</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Self-paced · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-javascript-basics">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/PkZNo7MFNFg/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">JavaScript Programming for Beginners</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Short course · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">JavaScript Programming for Beginners</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Self-paced · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-git-github-basics">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/Ez8F0nW6S-w/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Git and GitHub for Beginners</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Short course · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Git and GitHub for Beginners</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Self-paced · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-linux-fundamentals">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/pkZEKIXe3u4/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Linux Fundamentals</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Short course · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Linux Fundamentals</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Self-paced · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-networking-fundamentals">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/qiQR5rTSshw/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Computer Networking Fundamentals</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Short course · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Computer Networking Fundamentals</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Self-paced · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-cybersecurity-basics">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/hbf9V9Qajdo/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Cybersecurity Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Short course · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Cybersecurity Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Self-paced · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-docker-kubernetes-basics">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/Wf2eSG3owoA/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Docker and Kubernetes Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Short course · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Docker and Kubernetes Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Self-paced · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-react-basics">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/bMknfKXIFA8/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">React Programming for Beginners</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 3 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">React Programming for Beginners</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 3 hrs · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-power-bi-basics">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/3u7MQz1EyPY/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Power BI for Data Analysis</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 4 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Power BI for Data Analysis</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 4 hrs · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-software-testing-basics">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/VQEJJifXqhQ/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Software Testing and QA Fundamentals</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 3 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Software Testing and QA Fundamentals</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 3 hrs · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-google-cloud-fundamentals">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/6VRatA0SAwE/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Google Cloud Platform Fundamentals</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 3 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Google Cloud Platform Fundamentals</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 3 hrs · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-html-css-basics">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/a_iQb1lnAEQ/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">HTML &amp; CSS for Beginners</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Short course · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">HTML &amp; CSS for Beginners</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Self-paced · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-nodejs-basics">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/Oe421EPjeBE/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Node.js and Express.js for Beginners</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Short course · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Node.js and Express.js for Beginners</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Self-paced · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-data-structures-algorithms">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/pkYVOmU3MgA/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Data Structures and Algorithms Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Short course · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Data Structures and Algorithms Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Self-paced · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-azure-administration">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/t5j065cchmc/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Microsoft Azure Administration Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Short course · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Microsoft Azure Administration Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Self-paced · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-tableau-basics">
@@ -4022,12 +4024,12 @@ input,select,textarea{font:inherit;color:#0B1640}
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-terraform-basics">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/SLB_c_ayRMo/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Terraform and Infrastructure as Code Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 1 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Terraform and Infrastructure as Code Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 1 hr · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-android-app-development">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/0Vs8IDLW680/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Android App Development for Beginners</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 2 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Android App Development for Beginners</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 2 hrs · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-it-help-desk-fundamentals">
@@ -4037,7 +4039,7 @@ input,select,textarea{font:inherit;color:#0B1640}
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-typescript-basics">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/gp5H0Vw39yw/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">TypeScript Programming for Beginners</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 1 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">TypeScript Programming for Beginners</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 1 hr · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-prompt-engineering-basics">
@@ -4047,32 +4049,32 @@ input,select,textarea{font:inherit;color:#0B1640}
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-csharp-basics">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/YrtFtdTTfv0/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">C# Programming for Beginners</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 2 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">C# Programming for Beginners</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 2 hrs · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-bash-scripting-basics">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/tK9Oc6AEnR4/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Bash Scripting for Beginners</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 1 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Bash Scripting for Beginners</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 1 hr · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-go-programming-basics">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/YS4e4q9oBaU/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Go Programming for Beginners</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 7 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Go Programming for Beginners</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 7 hrs · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-machine-learning-fundamentals">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/ukzFI9rgwfU/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Machine Learning Fundamentals</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 1 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Machine Learning Fundamentals</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 1 hr · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-mongodb-nosql-basics">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/-56x56UppqQ/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">MongoDB and NoSQL Databases Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 1 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">MongoDB and NoSQL Databases Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 1.5 hrs · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-vuejs-basics">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/FXpIoQ_rT_c/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Vue.js Programming for Beginners</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 3 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Vue.js Programming for Beginners</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 3 hrs · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-system-design-fundamentals">
@@ -4082,147 +4084,147 @@ input,select,textarea{font:inherit;color:#0B1640}
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-jenkins-cicd-basics">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/f4idgaq2VqA/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Jenkins and CI/CD Fundamentals</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 2 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Jenkins and CI/CD Fundamentals</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 2.5 hrs · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-selenium-test-automation">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/j7VZsCCnptM/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">QA Test Automation with Selenium</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 2 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">QA Test Automation with Selenium</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 2.5 hrs · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-pandas-data-analysis">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/gtjxAH8uaP0/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Data Analysis with Python and Pandas</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 4 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Data Analysis with Python and Pandas</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 4 hrs · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-ios-swiftui-basics">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/-VC3hIEL7eQ/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">iOS App Development with SwiftUI</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 3 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">iOS App Development with SwiftUI</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 3 hrs · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-ruby-on-rails-basics">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/fmyvWz5TUWg/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Ruby on Rails for Beginners</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 3 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Ruby on Rails for Beginners</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 3.5 hrs · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-graphql-basics">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/5199E50O7SI/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">GraphQL for Beginners</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 2 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">GraphQL for Beginners</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 2 hrs · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-cpp-programming-basics">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/8jLOx1hD3_o/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">C++ Programming for Beginners</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Short course · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">C++ Programming for Beginners</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Self-paced · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-kotlin-basics">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/F9UC9DY-vIU/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Kotlin Programming for Beginners</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 3 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Kotlin Programming for Beginners</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 3.5 hrs · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-php-basics">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/OK_JCtrrv-c/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">PHP Programming for Beginners</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 7 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">PHP Programming for Beginners</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 7 hrs · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-rust-basics">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Rust Programming for Beginners</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 1 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Rust Programming for Beginners</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 1.5 hrs · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-angular-basics">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/AAu8bjj6-UI/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Angular Fundamentals</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 4 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Angular Fundamentals</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 4 hrs · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-r-programming-basics">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/_V8eKsto3Ug/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">R Programming for Data Analysis</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 1 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">R Programming for Data Analysis</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 1 hr · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-data-engineering-basics">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/PHsC_t0j1dU/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Data Engineering Fundamentals</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 2 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Data Engineering Fundamentals</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 2 hrs · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-redis-basics">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/XCsS_NVAa1g/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Redis and In-Memory Databases Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 1 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Redis and In-Memory Databases Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 1 hr · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-unity-game-development">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/gB1F9G0JXOo/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Unity Game Development Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 1 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Unity Game Development Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 1 hr · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-blockchain-solidity-basics">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/gyMwXuJrbJQ/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Blockchain and Solidity Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Short course · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Blockchain and Solidity Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Self-paced · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-flutter-dart-basics">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/pTJJsmejUOQ/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Flutter and Dart for Beginners</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 3 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Flutter and Dart for Beginners</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 3.5 hrs · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-nextjs-basics">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/1WmNXEVia8I/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Next.js for Beginners</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 4 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Next.js for Beginners</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 4 hrs · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-spring-boot-basics">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/31KTdfRH6nY/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Spring Boot for Java Web Applications</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 5 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Spring Boot for Java Web Applications</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 5 hrs · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-apache-kafka-basics">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/MsnHKOyTN_0/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Apache Kafka Fundamentals</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 4 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Apache Kafka Fundamentals</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 4 hrs · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-windows-server-administration">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/r6EDUTU0ppo/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Windows Server Administration Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 6 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Windows Server Administration Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 6 hrs · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-salesforce-admin-basics">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/qcTDDMYWm8E/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Salesforce Administrator Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 5 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Salesforce Administrator Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 5 hrs · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-pyspark-big-data-basics">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/_C8kWso4ne4/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">PySpark and Big Data Processing Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 2 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">PySpark and Big Data Processing Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 2.5 hrs · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-elasticsearch-basics">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/a4HBKEda_F8/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Elasticsearch for Beginners</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 3 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Elasticsearch for Beginners</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 3 hrs · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-ansible-basics">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/YI48bKykx7k/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Ansible and IT Automation Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 2 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Ansible and IT Automation Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 2 hrs · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-prometheus-grafana-monitoring">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/zZcxdWJ_tRc/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Prometheus and Grafana Monitoring Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 3 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Prometheus and Grafana Monitoring Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 3 hrs · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-snowflake-basics">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/nV1n06MAYM0/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Snowflake and Cloud Data Warehousing Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 1 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Snowflake and Cloud Data Warehousing Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 1 hr · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-microservices-fastapi-basics">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/Cy9fAvsXGZA/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Microservices Architecture with FastAPI Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 3 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Microservices Architecture with FastAPI Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 3.5 hrs · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-cloud-security-fundamentals">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/Ijkvx1u0w6o/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Cloud Security Fundamentals</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 3 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Cloud Security Fundamentals</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 3 hrs · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-ux-ui-design-career-path">
@@ -4237,12 +4239,12 @@ input,select,textarea{font:inherit;color:#0B1640}
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-apache-spark-basics">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/528ojyDmJTk/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Apache Spark Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 3 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Apache Spark Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 3 hrs · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-postman-api-testing-basics">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/VywxIQ2ZXw4/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Postman API Testing Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 2 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Postman API Testing Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 2 hrs · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-site-reliability-engineering-basics">
@@ -4252,27 +4254,27 @@ input,select,textarea{font:inherit;color:#0B1640}
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-scala-programming-basics">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/OfngvXKNkpM/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Scala Programming Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 2 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Scala Programming Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 2.5 hrs · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-figma-basics">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/HoKD1qIcchQ/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Figma Basics for UI/UX Design</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 2 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Figma Basics for UI/UX Design</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 2 hrs · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-github-actions-basics">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/0PbxpIao_EU/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">GitHub Actions Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 1 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">GitHub Actions Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 1.5 hrs · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-qa-manual-testing-basics">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/bSpFNf6P4Ew/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">QA Manual Testing Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 2 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">QA Manual Testing Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 2 hrs · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-servicenow-itsm-basics">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/cJt402YpFAM/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">ServiceNow ITSM Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 2 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">ServiceNow ITSM Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 2.5 hrs · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-zero-trust-security-fundamentals">
@@ -4282,77 +4284,77 @@ input,select,textarea{font:inherit;color:#0B1640}
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-power-platform-fundamentals">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/ZTPcRWK0ytE/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Microsoft Power Platform Fundamentals</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 2 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Microsoft Power Platform Fundamentals</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 2 hrs · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-iam-fundamentals">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/LYWJR2WpHqQ/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Identity and Access Management (IAM) Fundamentals</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 1 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Identity and Access Management (IAM) Fundamentals</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 1.5 hrs · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-soc-analyst-fundamentals">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/dVnzvF4423E/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">SOC Analyst Fundamentals</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 1 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">SOC Analyst Fundamentals</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 1.5 hrs · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-cypress-test-automation">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/u8vMu7viCm8/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Cypress Test Automation Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 2 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Cypress Test Automation Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 2 hrs · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-wordpress-development">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/IPo71JPKUmg/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">WordPress Development Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 2 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">WordPress Development Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 2.5 hrs · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-databricks-lakehouse-basics">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/0Hd5vYqin7w/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Databricks and Data Lakehouse Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 2 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Databricks and Data Lakehouse Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 2 hrs · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-apache-airflow-basics">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/eeSLDdz-aLg/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Apache Airflow Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 1 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Apache Airflow Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 1.5 hrs · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-aspnet-core-web-api-basics">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/f63mo1ZRobM/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">ASP.NET Core Web API Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 3 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">ASP.NET Core Web API Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 3 hrs · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-penetration-testing-fundamentals">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/X4eRbHgRawI/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Penetration Testing Fundamentals</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 4 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Penetration Testing Fundamentals</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 4 hrs · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-jira-agile-project-tracking">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/8rrW11HpzCg/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Jira &amp; Agile Project Tracking Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 1 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Jira &amp; Agile Project Tracking Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 1 hr · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-sharepoint-online-basics">
 <div style="height: 86px; background: #D5F0E2; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/pBj_LRzYEUM/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">IT TECHNICAL SKILLS</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">SharePoint Online Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 1 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">SharePoint Online Basics</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 1.5 hrs · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-aws-cloud-practitioner">
 <div style="height: 86px; background: #E4DDFB; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/K_m81bp8fEE/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">CERTIFICATIONS OVERVIEW</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">AWS Cloud Practitioner Overview</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Short course · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">AWS Cloud Practitioner Overview</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Self-paced · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-azure-fundamentals">
 <div style="height: 86px; background: #E4DDFB; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/9URvNb_NaJw/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">CERTIFICATIONS OVERVIEW</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Azure Fundamentals (AZ-900) Overview</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Short course · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Azure Fundamentals (AZ-900) Overview</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Self-paced · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-pmp-certification">
 <div style="height: 86px; background: #E4DDFB; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/n_P0hEXyr4o/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">CERTIFICATIONS OVERVIEW</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">PMP Certification Overview</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Short course · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">PMP Certification Overview</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Self-paced · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-comptia-a-plus">
 <div style="height: 86px; background: #E4DDFB; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/nvawguQHR68/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">CERTIFICATIONS OVERVIEW</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">CompTIA A+ Certification Overview</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Short course · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">CompTIA A+ Certification Overview</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Self-paced · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-comptia-network-plus">
@@ -4402,12 +4404,12 @@ input,select,textarea{font:inherit;color:#0B1640}
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-azure-administrator-az104-overview">
 <div style="height: 86px; background: #E4DDFB; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/urAOSAsaXUE/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">CERTIFICATIONS OVERVIEW</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Microsoft Azure Administrator (AZ-104) Certification Overview</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 1 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Microsoft Azure Administrator (AZ-104) Certification Overview</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 1 hr · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-google-it-support-certificate-overview">
 <div style="height: 86px; background: #E4DDFB; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/R5MbQq-W1PQ/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">CERTIFICATIONS OVERVIEW</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Google IT Support Professional Certificate Overview</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 1 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Google IT Support Professional Certificate Overview</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 1 hr · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-cka-certification-overview">
@@ -4427,7 +4429,7 @@ input,select,textarea{font:inherit;color:#0B1640}
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-gcp-associate-cloud-engineer">
 <div style="height: 86px; background: #E4DDFB; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/jpno8FSqpc8/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">CERTIFICATIONS OVERVIEW</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Google Cloud Associate Cloud Engineer Overview</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 1 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Google Cloud Associate Cloud Engineer Overview</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 1 hr · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-comptia-cloud-plus-overview">
@@ -4447,62 +4449,62 @@ input,select,textarea{font:inherit;color:#0B1640}
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-microsoft-365-fundamentals-ms900-overview">
 <div style="height: 86px; background: #E4DDFB; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/Vw7KklJ8Lj8/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">CERTIFICATIONS OVERVIEW</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Microsoft 365 Fundamentals (MS-900) Certification Overview</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 4 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Microsoft 365 Fundamentals (MS-900) Certification Overview</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 4 hrs · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-aws-developer-associate-overview">
 <div style="height: 86px; background: #E4DDFB; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/_KVRrh3y6cY/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">CERTIFICATIONS OVERVIEW</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">AWS Certified Developer - Associate Certification Overview</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 5 min · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">AWS Certified Developer - Associate Certification Overview</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">About 5 hrs · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-healthcare-careers">
 <div style="height: 86px; background: #F6E3DF; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/qm6c7KDIQq0/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">INDUSTRY CAREER GUIDES</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Healthcare Careers 101</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Short course · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Healthcare Careers 101</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Self-paced · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-banking-finance-careers">
 <div style="height: 86px; background: #F6E3DF; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/RpNlX_S5dDc/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">INDUSTRY CAREER GUIDES</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Banking &amp; Finance Careers</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Short course · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Banking &amp; Finance Careers</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Self-paced · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-engineering-careers">
 <div style="height: 86px; background: #F6E3DF; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/Kk6qbNK8EyU/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">INDUSTRY CAREER GUIDES</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Engineering Career Overview</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Short course · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Engineering Career Overview</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Self-paced · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-education-careers">
 <div style="height: 86px; background: #F6E3DF; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/JEJ-kSuYbfM/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">INDUSTRY CAREER GUIDES</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Teaching Career Guide</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Short course · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Teaching Career Guide</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Self-paced · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-retail-ecommerce-careers">
 <div style="height: 86px; background: #F6E3DF; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/DORveNUG7nw/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">INDUSTRY CAREER GUIDES</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Retail &amp; E-Commerce Careers</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Short course · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Retail &amp; E-Commerce Careers</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Self-paced · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-legal-careers">
 <div style="height: 86px; background: #F6E3DF; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/botGb8Fh-Q8/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">INDUSTRY CAREER GUIDES</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Breaking Into Legal Careers</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Short course · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Breaking Into Legal Careers</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Self-paced · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-logistics-careers">
 <div style="height: 86px; background: #F6E3DF; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/T3FHVKpdXXE/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">INDUSTRY CAREER GUIDES</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Starting a Supply Chain Career</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Short course · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Starting a Supply Chain Career</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Self-paced · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-hospitality-careers">
 <div style="height: 86px; background: #F6E3DF; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/nwiUdkW2HGs/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">INDUSTRY CAREER GUIDES</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Launching a Hospitality Career</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Short course · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Launching a Hospitality Career</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Self-paced · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-manufacturing-careers">
 <div style="height: 86px; background: #F6E3DF; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/ccEbRL3HiUY/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">INDUSTRY CAREER GUIDES</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Manufacturing Careers 101</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Short course · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Manufacturing Careers 101</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Self-paced · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-construction-real-estate-careers">
 <div style="height: 86px; background: #F6E3DF; position: relative; overflow: hidden"><img style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover" loading="lazy" alt="" src="https://i.ytimg.com/vi/FknPHp4mMNQ/hqdefault.jpg"><span style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; background: #FFFFFF; border-radius: 999px; padding: 4px 9px">INDUSTRY CAREER GUIDES</span></div>
-<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Building a Construction Career</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Short course · Certificate</span></div>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1"><b style="font-size: 17px; line-height: 1.25">Building a Construction Career</b><span style="margin-top: auto; font-size: 13.5px; color: #5B6483">Self-paced · Certificate</span></div>
 </a>
 
 <a style="text-decoration: none; background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column" class="gx-lift" href="/course-nonprofit-careers">
@@ -4619,7 +4621,7 @@ input,select,textarea{font:inherit;color:#0B1640}
 </div>
 <div style="display: flex; flex-direction: column; gap: 10px">
 <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .1em; color: #9A5800">EXPLORE</span>
-<a style="text-decoration: none" href="/services">Services</a><a style="text-decoration: none" href="/locations">Locations</a><a style="text-decoration: none" href="/referral">Referral program</a><a style="text-decoration: none" href="/insights">Insights</a><a style="text-decoration: none" href="/about-us">About Us</a><a style="text-decoration: none" href="/contact">Contact</a>
+<a style="text-decoration: none" href="/services">Services</a><a style="text-decoration: none" href="/locations">Locations</a><a style="text-decoration: none" href="/referral">Referral program</a><a style="text-decoration: none" href="/insights">Insights</a><a style="text-decoration: none" href="/about-us">About Us</a><a style="text-decoration: none" href="/contact?need=hire#book">For employers</a><a style="text-decoration: none" href="/contact">Contact</a>
 </div>
 <div style="display: flex; flex-direction: column; gap: 10px">
 <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .1em; color: #9A5800">FREE TOOLS</span>
@@ -4635,7 +4637,7 @@ input,select,textarea{font:inherit;color:#0B1640}
 </div>
 </div>
 <div style="max-width: 1160px; margin: 0 auto; padding: 0 24px 24px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px" class="gx-3col">
-<div style="background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 16px; padding: 14px 16px; font-size: 14px; color: #3A4468"><b style="display: block; color: #0B1640; margin-bottom: 4px">USA</b>Growx Tech IT LLC, 30 N Gould St, Sheridan, Wyoming 82801</div>
+<div style="background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 16px; padding: 14px 16px; font-size: 14px; color: #3A4468"><b style="display: block; color: #0B1640; margin-bottom: 4px">USA, registered office</b>Growx Tech IT LLC, 30 N Gould St, Sheridan, Wyoming 82801</div>
 <div style="background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 16px; padding: 14px 16px; font-size: 14px; color: #3A4468"><b style="display: block; color: #0B1640; margin-bottom: 4px">Australia</b>Growx Tech IT LLC, Level 36, Gateway, 1 Macquarie Place, Sydney 2000</div>
 <div style="background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 16px; padding: 14px 16px; font-size: 14px; color: #3A4468"><b style="display: block; color: #0B1640; margin-bottom: 4px">India</b>Growx Tech IT LLC, C-706, Siddhi Vinayak Towers, Sarkhej Gandhinagar Hwy, Makarba, Ahmedabad, Gujarat 380051</div>
 </div>
@@ -4675,6 +4677,7 @@ input,select,textarea{font:inherit;color:#0B1640}
 <a href="/referral" style="text-decoration: none">Refer &amp; earn</a>
 <a href="/about-us" style="text-decoration: none">About Us</a>
 <a href="/insights" style="text-decoration: none">Insights</a>
+<a href="/contact?need=hire#book" style="text-decoration: none">For employers</a>
 </nav>
 <div style="display: flex; align-items: center; gap: 12px; margin-left: auto">
 <a href="tel:+16282023466" class="gx-hide-sm" style="font-size: 15px; font-weight: 600; text-decoration: none">+1 (628) 202-3466</a>
@@ -4694,6 +4697,7 @@ input,select,textarea{font:inherit;color:#0B1640}
 <a href="/referral" style="flex: 1 1 100%; text-align: center; padding: 12px; border: 1px solid #F3D58A; border-radius: 12px; background: #FFEDB8; font-weight: 700; text-decoration: none">Refer a friend &amp; earn</a>
 <a href="/about-us" style="flex: 1; min-width: 120px; text-align: center; padding: 12px; border: 1px solid #ECE4D6; border-radius: 12px; background: #FFFFFF; font-weight: 600; text-decoration: none">About Us</a>
 <a href="/insights" style="flex: 1; min-width: 120px; text-align: center; padding: 12px; border: 1px solid #ECE4D6; border-radius: 12px; background: #FFFFFF; font-weight: 600; text-decoration: none">Insights</a>
+<a href="/contact?need=hire#book" style="flex: 1; min-width: 120px; text-align: center; padding: 12px; border: 1px solid #ECE4D6; border-radius: 12px; background: #FFFFFF; font-weight: 600; text-decoration: none">For employers</a>
 </div>
 <a href="tel:+16282023466" style="margin-top: 10px; text-align: center; padding: 13px; border-radius: 12px; background: #F39F1B; color: #0B1640; font-weight: 700; text-decoration: none">Call +1 (628) 202-3466</a>
 </div>
@@ -4769,7 +4773,7 @@ input,select,textarea{font:inherit;color:#0B1640}
 </div>
 <div style="display: flex; flex-direction: column; gap: 10px">
 <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .1em; color: #9A5800">EXPLORE</span>
-<a href="/services" style="text-decoration: none">Services</a><a href="/locations" style="text-decoration: none">Locations</a><a href="/referral" style="text-decoration: none">Referral program</a><a href="/insights" style="text-decoration: none">Insights</a><a href="/about-us" style="text-decoration: none">About Us</a><a href="/contact" style="text-decoration: none">Contact</a>
+<a href="/services" style="text-decoration: none">Services</a><a href="/locations" style="text-decoration: none">Locations</a><a href="/referral" style="text-decoration: none">Referral program</a><a href="/insights" style="text-decoration: none">Insights</a><a href="/about-us" style="text-decoration: none">About Us</a><a href="/contact?need=hire#book" style="text-decoration: none">For employers</a><a href="/contact" style="text-decoration: none">Contact</a>
 </div>
 <div style="display: flex; flex-direction: column; gap: 10px">
 <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .1em; color: #9A5800">FREE TOOLS</span>
@@ -4785,7 +4789,7 @@ input,select,textarea{font:inherit;color:#0B1640}
 </div>
 </div>
 <div class="gx-3col" style="max-width: 1160px; margin: 0 auto; padding: 0 24px 24px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px">
-<div style="background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 16px; padding: 14px 16px; font-size: 14px; color: #3A4468"><b style="display: block; color: #0B1640; margin-bottom: 4px">USA</b>Growx Tech IT LLC, 30 N Gould St, Sheridan, Wyoming 82801</div>
+<div style="background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 16px; padding: 14px 16px; font-size: 14px; color: #3A4468"><b style="display: block; color: #0B1640; margin-bottom: 4px">USA, registered office</b>Growx Tech IT LLC, 30 N Gould St, Sheridan, Wyoming 82801</div>
 <div style="background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 16px; padding: 14px 16px; font-size: 14px; color: #3A4468"><b style="display: block; color: #0B1640; margin-bottom: 4px">Australia</b>Growx Tech IT LLC, Level 36, Gateway, 1 Macquarie Place, Sydney 2000</div>
 <div style="background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 16px; padding: 14px 16px; font-size: 14px; color: #3A4468"><b style="display: block; color: #0B1640; margin-bottom: 4px">India</b>Growx Tech IT LLC, C-706, Siddhi Vinayak Towers, Sarkhej Gandhinagar Hwy, Makarba, Ahmedabad, Gujarat 380051</div>
 </div>

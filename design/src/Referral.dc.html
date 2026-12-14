@@ -132,7 +132,7 @@ input,select,textarea{font:inherit;color:#0B1640}
 <div class="gx-rev" style="display: flex; flex-wrap: wrap; gap: 10px"><span style="background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 999px; padding: 12px 18px; font-weight: 600">A classmate on OPT</span><span style="background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 999px; padding: 12px 18px; font-weight: 600">A friend changing careers into IT</span><span style="background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 999px; padding: 12px 18px; font-weight: 600">A colleague after a layoff</span><span style="background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 999px; padding: 12px 18px; font-weight: 600">Family member moving to the US, Canada or Australia</span></div>
 </div>
 </section>
-<section style="background: transparent; padding-block: 88px">
+<section id="referral-terms" style="background: transparent; padding-block: 88px">
 <div style="max-width: 1180px; margin: 0 auto; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); display: flex; flex-direction: column; gap: 44px">
 <div class="gx-rev" style="display: flex; flex-direction: column; gap: 12px; max-width: 760px; ">
 <span style="display: flex; align-items: center; gap: 10px; font-family: 'JetBrains Mono', monospace; font-size: 12.5px; letter-spacing: .1em; color: #9A5800"><span style="width: 26px; height: 2px; background: #F39F1B"></span>FAQ</span>
@@ -176,8 +176,8 @@ input,select,textarea{font:inherit;color:#0B1640}
 <div aria-hidden="true" class="gx-float" style="position: absolute; right: -70px; top: -70px; width: 260px; height: 260px; border-radius: 50%; border: 40px solid rgba(243,159,27,.25)"></div>
 <div class="gx-2col" style="position: relative; display: grid; grid-template-columns: 0.9fr 1.1fr; gap: clamp(24px, 4vw, 56px); align-items: center">
 <div style="display: flex; flex-direction: column; gap: 18px">
-<h2 style="margin: 0; font-family: 'Fraunces', serif; font-weight: 800; font-size: clamp(30px, 4vw, 44px); line-height: 1.05; letter-spacing: -0.02em; text-wrap: balance">Refer a friend and earn up to $500 per successful referral!</h2>
-<p style="margin: 0; font-size: 18px; color: #3A4468; max-width: 34em">Fill in their details, we'll take it from there.</p>
+<h2 style="margin: 0; font-family: 'Fraunces', serif; font-weight: 800; font-size: clamp(30px, 4vw, 44px); line-height: 1.05; letter-spacing: -0.02em; text-wrap: balance">Send us your friend&#8217;s details</h2>
+<p style="margin: 0; font-size: 18px; color: #3A4468; max-width: 34em">Fill in their details, we'll take it from there. <a href="#referral-terms" style="color: #0B1640; font-weight: 700">How and when rewards are paid</a></p>
 </div>
 <div>
 <sc-if value="{{ sent }}" hint-placeholder-val="{{ false }}">
@@ -200,7 +200,8 @@ input,select,textarea{font:inherit;color:#0B1640}
 </div>
 <div style="display: flex; flex-direction: column; gap: 6px"><label for="r-frole" style="font-weight: 600">What are they looking for? <span style="font-weight: 400; color: #5B6483">(optional)</span></label><input id="r-frole" class="gx-field" autocomplete="off" placeholder="e.g. QA role, resume help"></div>
 <div style="display: flex; flex-direction: column; gap: 6px"><label for="r-more" style="font-weight: 600">Anything else? <span style="font-weight: 400; color: #5B6483">(optional)</span></label><textarea id="r-more" class="gx-field" rows="2" placeholder="Anything that helps us reach out"></textarea></div>
-<sc-if value="{{ error }}" hint-placeholder-val="{{ '' }}"><p style="margin: 0; color: #B4231A; font-weight: 600">{{ error }}</p></sc-if>
+<label for="r-consent" style="display: flex; gap: 10px; align-items: flex-start; font-size: 15px; color: #3A4468; cursor: pointer"><input id="r-consent" type="checkbox" style="width: 20px; height: 20px; margin-top: 2px; accent-color: #0B1640; flex-shrink: 0"><span>My friend agreed to be contacted by Growx Tech IT. See the <a href="#referral-terms">reward terms</a> and our <a href="/privacy-policy">privacy policy</a>.</span></label>
+<sc-if value="{{ error }}" hint-placeholder-val="{{ '' }}"><p role="alert" style="margin: 0; color: #B4231A; font-weight: 600">{{ error }}</p></sc-if>
 <button type="button" onClick="{{ send }}" class="gx-btn" style="cursor: pointer; align-self: flex-start; background: #F39F1B; color: #0B1640; border: 0; border-radius: 14px; padding: 15px 26px; font-weight: 800; font-size: 17px">{{ sendLabel }}</button>
 </div>
 </sc-if>

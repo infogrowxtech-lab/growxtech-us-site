@@ -219,8 +219,21 @@ function template(design) {
   return (cache[design] = { d, C });
 }
 
+function contentFixes(html, file) {
+  const b = path.basename(file);
+  const key = /^insights\//.test(file.replace(/\\/g, '/')) ? 'blog-' + b : b;
+  const list = require('./content_fixes')[key] || [];
+  for (const [from, to] of list) {
+    const n = html.split(from).length - 1;
+    if (n < 1) throw new Error(`${file}: content fix matched ${n} times: ${from.slice(0, 60)}`);
+    html = html.split(from).join(to);
+  }
+  return html;
+}
+
 function convert(html, file) {
   if (isNew(html)) return null;
+  html = contentFixes(html, file);
   const kind = kindOf(file);
   const K = KINDS[kind];
   if (!K) throw new Error(`${file}: no converter for this page`);

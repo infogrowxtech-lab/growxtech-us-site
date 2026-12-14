@@ -117,3 +117,11 @@
 # Reviews page renamed to About Us
 /reviews        /about-us   301!
 /reviews.html   /about-us   301!
+
+# Common wrong URLs
+/about          /about-us   301!
+/about.html     /about-us   301!
+/blogs          /insights   301!
+/blogs/*        /insights/:splat   301!
+/contact-us     /contact    301!
+/contact-us.html /contact   301!

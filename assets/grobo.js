@@ -237,7 +237,7 @@
 
   var hello = document.createElement('div');
   hello.className = 'grobo-hello';
-  hello.innerHTML = '<b>Hi, I\'m Charlie</b><span>Question about jobs, pricing or visas? Ask me.</span>';
+  hello.innerHTML = '<b>Hi, I\'m Charlie</b><span>Question about jobs, resumes or visas? Ask me.</span>';
 
   var panel = document.createElement('div');
   panel.className = 'grobo-panel';
@@ -323,7 +323,7 @@
     });
   }
 
-  var DEFAULT_CHIPS = ['Live jobs', 'Pricing', 'Resume help', 'Refer a friend', 'Talk to a human'];
+  var DEFAULT_CHIPS = ['Live jobs', 'Plans and process', 'Resume help', 'Refer a friend', 'Talk to a human'];
 
   /* ============================================================= flows */
   var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
@@ -668,7 +668,7 @@
       mem.missStreak++;
       if (mem.missStreak === 1) {
         var cl = KBD.CLARIFY[Math.floor(Math.random() * KBD.CLARIFY.length)];
-        botSay(cl, function () { setChips(['Find me a job', 'Pricing', 'How it works', 'Talk to a human']); });
+        botSay(cl, function () { setChips(['Find me a job', 'Plans and process', 'How it works', 'Talk to a human']); });
       } else if (mem.missStreak === 2) {
         var fi = Math.min(mem.missStreak - 2, KBD.FALLBACK.length - 1);
         var fb = expand(KBD.FALLBACK[fi], { tail: text });

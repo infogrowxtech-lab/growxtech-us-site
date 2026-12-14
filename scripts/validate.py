@@ -75,7 +75,7 @@ for k, v in descs.items():
 sitemap = open("sitemap.xml", encoding="utf-8").read()
 urls = re.findall(r"<loc>https://growxtech-it\.us/([^<]*)</loc>", sitemap)
 url_slugs = set(u for u in urls if u)
-fs_slugs = set(f[:-5] for f in files if f != "index.html")
+fs_slugs = set(f[:-5] for f in files if f not in ("index.html", "404.html"))
 if fs_slugs - url_slugs:
     problems.append(f"[sitemap-missing] files not in sitemap: {sorted(fs_slugs - url_slugs)}")
 if url_slugs - fs_slugs:

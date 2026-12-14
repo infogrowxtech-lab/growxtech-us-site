@@ -13,11 +13,11 @@ PAGE = '''<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{title_tag} | Growx Tech IT Blog</title>
+<title>{title_tag} | Growx Tech IT Insights</title>
 <meta name="description" content="{meta_desc}">
 <link rel="canonical" href="https://growxtech-it.us/{slug}">
 <meta property="og:type" content="article">
-<meta property="og:title" content="{title_tag} | Growx Tech IT Blog">
+<meta property="og:title" content="{title_tag} | Growx Tech IT Insights">
 <meta property="og:description" content="{og_desc}">
 <meta property="og:url" content="https://growxtech-it.us/{slug}">
 <meta property="og:site_name" content="Growx Tech IT">
@@ -118,7 +118,7 @@ PAGE = '''<!doctype html>
       </div>
       <div class="actions">
         <a class="btn btn-grobo btn-lg" href="{cta_href}">{cta_label}</a>
-        <a class="btn btn-ghost" href="/blog">More from the blog</a>
+        <a class="btn btn-ghost" href="/insights">More from Insights</a>
       </div>
     </div>
   </div>

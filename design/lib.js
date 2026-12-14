@@ -67,6 +67,8 @@ function insightsUrls(s) {
   s = s.replace(/(["'(=]|growxtech-it\.us)\/blog(?:\.html)?(?=["'#?)<\s])/g, (m, pre) => pre + '/insights');
   s = s.replace(/("name": ?")Blog(")/g, '$1Insights$2');
   s = s.replace(/>Blog<\/a>/g, '>Insights</a>');
+  s = s.replace(/\| Growx Tech IT Blog\b/g, '| Growx Tech IT Insights');
+  s = s.replace(/>More from the blog</g, '>More from Insights<');
   return s;
 }
 
@@ -96,6 +98,21 @@ function applyPatches(name, markup) {
 }
 
 // Site-wide fixes the handoff missed (applied to every design file).
+// "For employers" in the header, the mobile menu and the footer. There is no
+// employer page yet, so it opens the contact form with "I want to hire" picked.
+const EMPLOYERS = '/contact?need=hire#book';
+function employersNav(s) {
+  if (s.includes('>For employers</a>')) return s;
+  // Header: after Insights.
+  s = s.replace(/(<a href="Blog\.dc\.html" style="(?:text-decoration: none[^"]*|\{\{ p\.navBlog \}\})">Insights<\/a>)/, `$1\n<a href="${EMPLOYERS}" style="text-decoration: none">For employers</a>`);
+  // Mobile menu: after Insights.
+  s = s.replace(/(<a href="Blog\.dc\.html" style="(flex: 1; min-width: 120px;[^"]*)">Insights<\/a>)/, (m, a, st) =>
+    a + `\n<a href="${EMPLOYERS}" style="${st.replace(/color: #9A5800; ?/g, '').replace(/font-weight: 700/g, 'font-weight: 600')}">For employers</a>`);
+  // Footer: before Contact.
+  s = s.replace(/(>About Us<\/a>)(<a href="Contact\.dc\.html" style="([^"]*)">Contact<\/a>)/g, (m, a, b, st) => a + `<a href="${EMPLOYERS}" style="${st}">For employers</a>` + b);
+  return s;
+}
+
 function siteFixes(s, name) {
   // Menu icon letters/numbers are decoration: keep them out of link names
   // ("AATS resume check" -> "ATS resume check").
@@ -125,6 +142,7 @@ function siteFixes(s, name) {
   if (name === 'Main.dc.html') {
     // The home #book section is only a WhatsApp banner: send these to the contact form.
     s = s.replace(/href="#book"/g, 'href="/contact#book"');
+    s = s.replace('Charlie and Ellie answer questions about pricing, timelines, visas,', 'Charlie and Ellie answer questions about services, timelines, visas,');
     // Keep the Google rating, drop the review count.
     s = s.replace('>Google, 8 reviews</div>', '>on Google</div>');
     s = s.replace('<span style="font-weight: 700">4.9 on Google</span><span style="color: #5B6483">8 reviews</span>', '<span style="font-weight: 700">4.9 on Google</span>');
@@ -151,12 +169,19 @@ function siteFixes(s, name) {
   }
   s = s.replace(/(>Referral program<\/a>)(<a href="Blog\.dc\.html" style="([^"]*)">Blog<\/a>)/g, (m, a, b, st) => a + b + `<a href="AboutUs.dc.html" style="${st.replace(/color: #9A5800; ?|font-weight: 700; ?/g, '')}">About Us</a>`);
   s = s.replace(/>Blog<\/a>/g, '>Insights</a>');
+  s = employersNav(s);
+  // The Wyoming address is the registered office.
+  s = s.replace(/(<b style="display: block; color: #0B1640; margin-bottom: 4px">)USA(<\/b>Growx Tech IT LLC, 30 N Gould St)/g, '$1USA, registered office$2');
   return s.replace(/href="https:\/\/growxtech-it\.us\/privacy-policy"/g, 'href="/privacy-policy"');
 }
 
+const NAV_CSS = '.gx-nav a,.gx-nav summary{white-space:nowrap}@media (min-width:901px) and (max-width:1199px){header .gx-hide-sm[href^="tel:"]{display:none!important}}';
 function readDesign(name) {
   const raw = fs.readFileSync(path.join(SRC, name), 'utf8');
-  const helmet = (raw.match(/<helmet>([\s\S]*?)<\/helmet>/) || [, ''])[1];
+  let helmet = (raw.match(/<helmet>([\s\S]*?)<\/helmet>/) || [, ''])[1];
+  // Six header links: keep each on one line, and drop the phone number from
+  // the header between 901 and 1199px wide so they fit (it stays in the footer and menu).
+  helmet = helmet.replace('@media (prefers-reduced-motion:reduce)', NAV_CSS + '@media (prefers-reduced-motion:reduce)');
   const xdc = (raw.match(/<x-dc>([\s\S]*?)<\/x-dc>/) || [, ''])[1].replace(/<helmet>[\s\S]*?<\/helmet>/, '');
   const script = (raw.match(/<script type="text\/x-dc"[^>]*>([\s\S]*?)<\/script>/) || [, ''])[1];
   return { name, helmet: fixUrls(helmet), markup: fixUrls(siteFixes(applyPatches(name, xdc), name)), script: fixUrls(script) };
@@ -186,4 +211,4 @@ function prerender(markup, Component, props) {
   return out.innerHTML;
 }
 
-module.exports = { postPath, insightsUrls, COURSE_COUNT, ROOT, SRC, readDesign, loadComponent, prerender, fixUrls, BLOBS, PAGES };
+module.exports = { NAV_CSS, postPath, insightsUrls, COURSE_COUNT, ROOT, SRC, readDesign, loadComponent, prerender, fixUrls, BLOBS, PAGES };

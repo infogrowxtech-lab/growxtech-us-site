@@ -29,14 +29,15 @@ const STANDALONE = [
   { design: 'Courses.dc.html', out: 'courses.html', live: true },
   { design: 'Locations.dc.html', out: 'locations.html' },
   { design: 'Blog.dc.html', out: 'insights.html', live: true },
-  { design: 'AboutUs.dc.html', out: 'about-us.html', scripts: ['/assets/carousel.js'] }
+  { design: 'AboutUs.dc.html', out: 'about-us.html', scripts: ['/assets/carousel.js'] },
+  { design: 'NotFound.dc.html', out: '404.html' }
 ];
 
 // Netlify only learns a form's fields from static HTML at deploy time.
 const FORM_DEFS = {
   'newsletter': ['email'],
   'consultation-request': ['name', 'email', 'phone', 'whatsapp', 'target_country', 'service', 'preferred_time', 'time_zone', 'contact_consent', 'message', 'resume:file'],
-  'referral': ['referrer_name', 'referrer_contact', 'friend_name', 'friend_contact', 'friend_role', 'message']
+  'referral': ['referrer_name', 'referrer_contact', 'friend_name', 'friend_contact', 'friend_role', 'friend_consent', 'message']
 };
 
 function formDefs(names) {

@@ -23,12 +23,12 @@ window.GROBO_KB = (function () {
     k:['hi','hii','hiii','hello','hey','heyy','yo','hola','namaste','greetings','morning','afternoon','evening','sup','helo','hlo'],
     exact:true,
     a:[
-      'Hey there. 👋 I\'m <b>Charlie</b>, the growth buddy at Growx Tech IT. Ask me about openings, pricing, resumes, training, visas or referrals, whatever is on your mind.',
+      'Hey there. 👋 I\'m <b>Charlie</b>, the growth buddy at Growx Tech IT. Ask me about openings, resumes, training, visas or referrals, whatever is on your mind.',
       'Hello! Good to see you. I\'m <b>Charlie</b>. I can talk you through our services, prices, live openings or the referral program. Where do you want to start?',
       'Hi! 👋 Charlie here. Tell me where you are in your job search and I\'ll point you at the right thing.',
       'Hey. I\'m Charlie, the AI teammate here at Growx Tech IT. What brings you in today?'
     ],
-    chips:['Live jobs','Pricing','Resume help','I need a job','Talk to a human'] },
+    chips:['Live jobs','Plans and process','Resume help','I need a job','Talk to a human'] },
 
   { id:'howareyou', w:3,
     k:['how are you','how r u','hows it going','how you doing','whats up','kaise ho','how do you do'],
@@ -46,7 +46,7 @@ window.GROBO_KB = (function () {
       'Fair question. I\'m an AI, Growx Tech IT\'s assistant. I handle the quick answers so you don\'t wait, and a human advisor takes over whenever you want.',
       'Charlie, the AI teammate here. I\'m not human, so for anything about your specific file or a decision on your case, a real advisor should be the one to answer.'
     ],
-    chips:['Talk to a human','Pricing','How it works'] },
+    chips:['Talk to a human','Plans and process','How it works'] },
 
   { id:'about', w:2,
     k:['company','growx','who is growx','what do you do','what does growx do','about your company','about growx'],
@@ -55,7 +55,7 @@ window.GROBO_KB = (function () {
       'We are a career services firm. In short: we fix how you present yourself, close your skill gaps, and then actively push your profile in front of hiring teams instead of leaving you to apply alone.<br><br>Offices in Sheridan, Wyoming and Ahmedabad, India.',
       'Growx Tech IT takes people from "I keep applying and hearing nothing" to a signed offer. Resume, LinkedIn, training, interview prep, recruiter-led marketing and mentorship after you are placed, all under one team.'
     ],
-    chips:['Services','Pricing','Success stories'] },
+    chips:['Services','Plans and process','Success stories'] },
 
   /* ---------------------------------------------------------- services */
   { id:'services', w:2,
@@ -65,7 +65,7 @@ window.GROBO_KB = (function () {
       'We run the whole journey: consultation, resume and LinkedIn makeover, daily profile marketing by a dedicated recruiter, hands-on technical training, structured interview prep, and mentorship once you are hired.<br><br>Most people start with the free consultation. Want me to set that up?',
       'Think of it as four things: <b>presentation</b> (resume, LinkedIn), <b>skills</b> (training), <b>reach</b> (recruiters marketing you), and <b>conversion</b> (interview prep). We also do OPT clock hold, background guidance and STEM payroll support.<br><br>What do you need most right now?'
     ],
-    chips:['Resume','Training','Profile marketing','Pricing'] },
+    chips:['Resume','Training','Profile marketing','Plans and process'] },
 
   { id:'resume', w:2,
     k:['resume','cv','resumee','resum','ats','rewrite my resume','fix my resume','resume writing'],
@@ -101,7 +101,7 @@ window.GROBO_KB = (function () {
       'We run mock interviews, record them where useful, and go through what landed and what did not. Plus behavioural coaching and interview scheduling handled for you.',
       'Yes, interview support is a core part of what we do, right through to offer stage. Mocks, feedback, coaching, and our team coordinates the scheduling so you are not chasing anyone.'
     ],
-    chips:['Training','Pricing','Talk to a human'] },
+    chips:['Training','Plans and process','Talk to a human'] },
 
   { id:'marketing', w:2,
     k:['marketing','apply','applications','recruiter','job applications','profile marketing','job search','active marketing','placement','personal recruiter','dedicated recruiter'],
@@ -215,7 +215,7 @@ window.GROBO_KB = (function () {
       'We work with people at the start of their career, that is a big part of what we do, our mascot is literally a fresh graduate. Training plus a properly built resume is usually the right starting combination.<br><br>What did you study, and what kind of role are you aiming for?',
       'Freshers are welcome. The honest picture: with little experience, skills and presentation carry the weight, so training plus a strong resume is where we would start you.<br><br>Tell me your background and target role and I will suggest a track.'
     ],
-    chips:['Training','Resume','Pricing'] },
+    chips:['Training','Resume','Plans and process'] },
 
   { id:'experienced', w:2,
     k:['experienced','years of experience','senior','lead','manager','mid level','switch job','change job','career change'],
@@ -266,7 +266,7 @@ window.GROBO_KB = (function () {
       'We are not tech-only, that is a common assumption. Eleven industries: information technology, healthcare, banking and finance, engineering, education, retail and e-commerce, legal and compliance, logistics and supply chain, hospitality and travel, manufacturing, and construction and real estate.<br><br>Which one are you in?',
       'Across 11 industries, IT is just one of them. Healthcare, banking and finance, engineering, education, retail, legal, logistics, hospitality, manufacturing and construction are all covered too.<br><br>Tell me your field and I will tell you honestly how much depth we have there.'
     ],
-    chips:['My industry is...','Live jobs','Pricing'] },
+    chips:['My industry is...','Live jobs','Plans and process'] },
 
   { id:'countries', w:2,
     k:['country','countries','usa','us','united states','america','canada','australia','india','uk','europe','which country','where do you place','abroad','overseas'],
@@ -392,10 +392,10 @@ window.GROBO_KB = (function () {
   { id:'confused', w:2,
     k:['what','huh','i dont understand','dont get it','confusing','unclear','explain again','repeat'],
     a:[
-      'My fault, let me try that differently. Which part do you want me to unpack, the <b>process</b>, the <b>pricing</b>, or what happens <b>first</b>?',
+      'My fault, let me try that differently. Which part do you want me to unpack, the <b>process</b>, the <b>plans</b>, or what happens <b>first</b>?',
       'Let me back up. Tell me in your own words what you are trying to sort out, and I will aim at that instead.'
     ],
-    chips:['How it works','Pricing','Where do I start'] },
+    chips:['How it works','Plans and process','Where do I start'] },
 
   /* ------------------------------------------------ customer handling */
   { id:'complaint', w:4,
@@ -490,7 +490,7 @@ window.GROBO_KB = (function () {
       'On the recruiter packages, yes, a dedicated recruiter applies on your behalf and coordinates the interviews. You just show up prepared.<br><br>On the resume-only packages you apply yourself, with a much stronger profile.',
       'Depends on the package. Recruiter-led packages add a Personal Recruiter who runs applications for you. Use the contact form or call us to find the right level.'
     ],
-    chips:['Pricing','Get a recruiter'] },
+    chips:['Plans and process','Get a recruiter'] },
 
   { id:'past_client', w:4,
     k:['talk to past client','speak to someone placed','someone you placed','someone placed','placed candidate','past candidate','reference','testimonial from','proof of placement','can i verify'],
@@ -543,7 +543,7 @@ window.GROBO_KB = (function () {
 
   /* --------------------------------------------------- fallback ladder */
   var FALLBACK = [
-    'I want to get that right rather than guess. Ask me about <b>jobs</b>, <b>pricing</b>, <b>resumes</b>, <b>training</b>, <b>visas</b> or <b>referrals</b>, or let me hand you to a person.{{both:Hi Growx Tech IT, I have a question: }}',
+    'I want to get that right rather than guess. Ask me about <b>jobs</b>, <b>resumes</b>, <b>training</b>, <b>visas</b> or <b>referrals</b>, or let me hand you to a person.{{both:Hi Growx Tech IT, I have a question: }}',
     'That one is outside what I know well. Rather than make something up, let me get a human on it. {{both:Hi, I have a question Charlie could not answer: }}',
     'Still not something I can answer properly, and I would rather say so than fumble it. An advisor will sort it out quickly. {{both:Hi, I need help with something specific: }}'
   ];

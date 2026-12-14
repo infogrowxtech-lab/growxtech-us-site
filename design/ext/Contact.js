@@ -22,6 +22,8 @@
   Component.prototype.pageMount = function () {
     var z = guessZone(), sel = document.getElementById('c-tz');
     if (z && sel) sel.value = z;
+    // /contact?need=hire (the "For employers" link) preselects the hiring option.
+    if (/[?&]need=hire\b/.test(location.search)) this.setState({ need: 'I want to hire' });
   };
 
   Component.prototype.renderVals = function () {

@@ -118,7 +118,23 @@ class Component extends DCLogic {
   // Only IT and tech roles: the feeds also carry nursing, therapy, social work and so on.
   var IT = /\b(engineer|engineering|developer|development|software|programmer|coder|devops|devsecops|sre|site reliability|cloud|aws|azure|gcp|kubernetes|platform|infrastructure|data|database|dba|sql|etl|analytics|bi|tableau|power ?bi|machine learning|ml|ai|llm|nlp|computer vision|scientist|security|cyber|soc|penetration|network|sysadmin|system administrator|systems|it|tech|technical|help ?desk|desktop support|qa|quality assurance|test|tester|sdet|automation|frontend|front-end|backend|back-end|full[- ]?stack|web|mobile|ios|android|java|javascript|typescript|python|golang|go|rust|ruby|php|scala|kotlin|swift|react|angular|vue|node|\.net|c#|c\+\+|salesforce|sap|oracle|servicenow|workday|erp|crm|architect|product manager|product owner|scrum|agile|ux|ui|designer|blockchain|solidity|embedded|firmware|hardware|support engineer|solutions)\b/i;
   var NOT_IT = /\b(nurse|nursing|rn|lpn|therap(ist|y)|counsel(or|ing)|social work(er)?|psychologist|physician|doctor|dentist|dental|pharmac(ist|y)|caregiver|clinician|clinical|medical assistant|teacher|tutor|driver|warehouse|cashier|retail|barista|chef|cook|nanny|housekeep|janitor|sales associate|account executive|recruiter|accountant|bookkeep|paralegal|attorney|lawyer|copywriter|writer|editor|translator|customer service|call center)\b/i;
-  function isIT(j) { return IT.test(j.t) && !NOT_IT.test(j.t); }
+  // Roles our candidates are not placed into: senior leadership, internships,
+  // and defense / security-clearance jobs (those need US citizenship).
+  var SKIP = /\b(director|vp|svp|evp|vice president|head of|chief|ciso|cto|cio|cpo|intern|interns|internship|clearance|cleared|ts\/sci|top secret|secret clearance|polygraph|dod|defense|defence)\b/i;
+  function isIT(j) { return IT.test(j.t) && !NOT_IT.test(j.t) && !SKIP.test(j.t); }
+  var ENTRY = /\b(junior|jr\.?|entry|entry[- ]level|associate|graduate|new grad|trainee|apprentice|early career|level i|engineer i|developer i)\b/i;
+  var VISA = /\b(visa|sponsor|sponsorship|sponsors|h-?1b|opt|cpt|stem opt)\b/i;
+  // Feeds send titles HTML-encoded, sometimes twice ("&amp;#038;").
+  var ta = null;
+  function decode(v) {
+    v = String(v || '');
+    if (!ta) { try { ta = document.createElement('textarea'); } catch (e) {} }
+    for (var i = 0; i < 3 && /&(#\d+|#x[0-9a-f]+|[a-z]+);/i.test(v); i++) {
+      if (!ta) break;
+      ta.innerHTML = v; v = ta.value;
+    }
+    return v.replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim();
+  }
   function getJSON(url) { return fetch(url).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }); }
 
   Component.prototype.pageMount = function () {
@@ -148,7 +164,9 @@ class Component extends DCLogic {
     Promise.allSettled(sources).then(function (res) {
       var all = [];
       res.forEach(function (r) { if (r.status === 'fulfilled') all = all.concat(r.value); });
+      all.forEach(function (j) { j.t = decode(j.t); j.c = decode(j.c); j.l = decode(j.l); j.g = (j.g || []).map(decode); });
       all = all.filter(function (j) { return j.t && j.u && isIT(j); });
+      all.forEach(function (j) { var hay = j.t + ' ' + j.g.join(' '); j.entry = ENTRY.test(j.t); j.visa = VISA.test(hay); });
       var seen = {};
       all = all.filter(function (j) { if (seen[j.u]) return false; seen[j.u] = 1; return true; });
       all.forEach(function (j) { j.m = market(j.l); });
@@ -174,11 +192,19 @@ class Component extends DCLogic {
       var hay = (j.t + ' ' + (j.c || '') + ' ' + (j.g || []).join(' ')).toLowerCase();
       return q.split(/\s+/).every(function (w) { return hay.indexOf(w) !== -1; });
     };
-    var pool = jobs.filter(match);
+    var pool = jobs.filter(function (j) { return match(j) && (!st.entry || j.entry) && (!st.visa || j.visa); });
     out.markets = out.markets.map(function (m) {
       var key = m.label;
-      m.count = key === 'All' ? pool.length : pool.filter(function (j) { return j.m === key; }).length;
+      // Until the feeds answer, show no count: "All 0" read as "no jobs".
+      m.count = !st.loaded ? '…' : key === 'All' ? pool.length : pool.filter(function (j) { return j.m === key; }).length;
       return m;
+    });
+    ['entry', 'visa'].forEach(function (k) {
+      var on = !!st[k];
+      out[k + 'On'] = on ? 'true' : 'false';
+      out[k + 'Bg'] = on ? '#FFEDB8' : '#FFFFFF';
+      out[k + 'Border'] = on ? '#F39F1B' : '#E3D9C6';
+      out[k + 'Toggle'] = function () { var o = {}; o[k] = !st[k]; self.setState(o); };
     });
     var list = pool.filter(function (j) { return st.market === 'All' || j.m === st.market; });
     out.rows = list.map(function (j) {
@@ -193,10 +219,10 @@ class Component extends DCLogic {
       clearTimeout(self.deb);
       self.deb = setTimeout(function () { self.setState({ q: v.trim() }); }, 200);
     };
-    if (!st.loaded) out.jobsNote = 'Loading live openings…';
+    if (!st.loaded) { out.jobsNote = 'Loading live openings…'; out.rows = []; }
     else if (!jobs.length) out.jobsNote = 'Job feeds are busy right now. Refresh in a minute, or ask Charlie and our team will send you matching openings.';
     else if (!list.length) out.jobsNote = 'No matches for this filter right now. Try another keyword, or ask Charlie for hand-picked openings.';
-    else out.jobsNote = list.length + (list.length === 1 ? ' live IT opening' : ' live IT openings') + (st.market && st.market !== 'All' ? ' in ' + st.market : '') + (q ? ' matching "' + st.q + '"' : '') + ', from public job boards. "View job" opens the original posting.';
+    else out.jobsNote = list.length + (list.length === 1 ? ' live IT opening' : ' live IT openings') + (st.market && st.market !== 'All' ? ' in ' + st.market : '') + (st.entry ? ', entry level' : '') + (st.visa ? ', mentioning visa or sponsorship' : '') + (q ? ' matching "' + st.q + '"' : '') + ', from public job boards. "View job" opens the original posting.';
     return out;
   };
 })();
