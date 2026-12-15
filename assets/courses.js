@@ -384,10 +384,36 @@ GX.Courses = (function () {
 
     var lastT = null, lastAt = 0;
 
+    // "Start the lesson" (and a tap on the video box before the player has
+    // loaded) scrolls to the video and starts it. If the YouTube player is
+    // still loading, it starts as soon as it is ready.
+    var wantPlay = false;
+    function startLesson(e) {
+      if (e) e.preventDefault();
+      var box = document.getElementById('lesson');
+      if (box) box.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      if (player && typeof player.playVideo === 'function') {
+        try { player.playVideo(); } catch (err) {}
+      } else {
+        wantPlay = true;
+      }
+    }
+    Array.prototype.forEach.call(document.querySelectorAll('a[href="#lesson"]'), function (a) {
+      a.addEventListener('click', startLesson);
+    });
+    var lessonBox = document.getElementById('lesson');
+    if (lessonBox) {
+      lessonBox.style.cursor = 'pointer';
+      lessonBox.addEventListener('click', function (e) {
+        if (e.target.tagName !== 'IFRAME') startLesson(e);
+      });
+    }
+
     function onReady() {
       // Resume where the learner's watched part ends, not at the end of a skip.
       var f = frontier(progress);
       if (f > 5 && !isComplete(progress)) { try { player.seekTo(Math.max(0, f - 2), true); } catch (e) {} }
+      if (wantPlay) { wantPlay = false; try { player.playVideo(); } catch (e) {} }
     }
 
     function tick() {
