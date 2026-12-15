@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Regenerates the "## Blog" section of llms.txt from scripts/posts_registry.json.
+Regenerates the "## Insights" section of llms.txt from scripts/posts_registry.json.
 The section is replaced in place between its heading and the next "## " heading,
 so this is safe to re-run any time the registry changes.
 Run from repo root: python3 scripts/update_llms.py
@@ -23,7 +23,7 @@ post_lines = "\n".join(
     for p in posts
 )
 
-new_section = f"""## Blog
+new_section = f"""## Insights
 
 Growx publishes research-backed articles on the US job market at [/insights](https://growxtech-it.us/insights), aimed at job seekers rather than at search engines. Every factual claim is sourced. New posts are added weekly. Current posts:
 
@@ -31,13 +31,13 @@ Growx publishes research-backed articles on the US job market at [/insights](htt
 
 """
 
-pattern = re.compile(r"## Blog\n.*?\n\n(?=## )", re.S)
+pattern = re.compile(r"## (?:Blog|Insights)\n.*?\n\n(?=## )", re.S)
 if pattern.search(content):
     content = pattern.sub(new_section, content)
 else:
-    # no existing Blog section (shouldn't happen after first run) - insert before "## Pages"
+    # no existing Insights section (shouldn't happen after first run) - insert before "## Pages"
     content = content.replace("## Pages", new_section + "## Pages")
 
 with open(LLMS, "w", encoding="utf-8") as f:
     f.write(content)
-print(f"updated llms.txt Blog section ({len(posts)} posts listed)")
+print(f"updated llms.txt Insights section ({len(posts)} posts listed)")

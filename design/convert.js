@@ -244,7 +244,35 @@ function convert(html, file) {
   const body = L.prerender(d.markup, Page);
   let head = B.transformHead(need(headOf(html), '<head>', file), d.helmet);
   if (kind === 'location') head = stripPrices(head);
+  if (kind === 'blog') head = blogShareMeta(head, file);
   return B.page({ head, body, scripts: K.scripts, inline: data.inline, forms: ['newsletter'] });
+}
+
+// Insights posts: share image (og/twitter) from the post's cover, and the
+// same image on the BlogPosting JSON-LD (Google's Article rich result wants one).
+function blogShareMeta(head, file) {
+  let slug = path.basename(file, '.html');
+  if (!/^blog-/.test(slug)) slug = 'blog-' + slug;
+  const reg = JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts/posts_registry.json'), 'utf8'));
+  const me = reg.find((x) => x.slug === slug);
+  if (!me || !me.cover) return head;
+  const jpg = '/assets/insights/og/' + path.basename(me.cover.src).replace(/\.webp$/, '.jpg');
+  if (!fs.existsSync(path.join(ROOT, jpg))) throw new Error(file + ': missing ' + jpg + ' (run scripts/make_og.py)');
+  const abs = 'https://growxtech-it.us' + jpg;
+  const esc = (t) => String(t).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
+  head = head.replace(/\s*<meta (property="og:image[^"]*"|name="twitter:(card|image|title|description)")[^>]*>/g, '');
+  const tags = [
+    `<meta property="og:image" content="${abs}">`,
+    '<meta property="og:image:width" content="1200">',
+    '<meta property="og:image:height" content="630">',
+    `<meta property="og:image:alt" content="${esc(me.cover.alt)}">`,
+    '<meta name="twitter:card" content="summary_large_image">',
+    `<meta name="twitter:image" content="${abs}">`
+  ].join('\n');
+  head = head.replace(/(<meta property="og:site_name"[^>]*>|<meta property="og:url"[^>]*>)/, '$1\n' + tags);
+  if (!head.includes('og:image')) head = head.replace(/<\/title>/, '</title>\n' + tags);
+  head = head.replace(/("@type":\s*"BlogPosting",)/, '$1\n  "image": "' + abs + '",');
+  return head;
 }
 
 // Blog posts are served from /insights/<slug without "blog-">.

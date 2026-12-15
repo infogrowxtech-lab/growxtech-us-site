@@ -58,6 +58,10 @@ needs to add 3 posts and redeploy without losing anything.
      If a post has no `cover`, the `/insights` card falls back to a topic
      photo chosen by keyword in `design/ext/Blog.js` (`TOPICS`), so a card is
      never blank, but a post's own photo is better.
+     Then run `python3 scripts/make_og.py`: it writes the 1200x630 JPG share
+     image (`assets/insights/og/<slug>.jpg`) that `design/convert.js` puts in
+     the post's og:image, twitter:image and BlogPosting `image`. convert.js
+     stops with an error if that JPG is missing.
 7. **Regenerate the hub page:** `python3 scripts/gen_hub.py` (writes `insights.html` and refreshes the `/blog` → `/insights` redirects in `_redirects`)
 8. **Update sitemap.xml:** `python3 scripts/update_sitemap.py`
 9. **Update llms.txt:** `python3 scripts/update_llms.py`
@@ -93,3 +97,12 @@ needs to add 3 posts and redeploy without losing anything.
 - `update_llms.py` — regenerates the `## Blog` section of `llms.txt`.
 - `update_feed.py` — regenerates `feed.xml` (RSS 2.0, newest 25 posts) for LinkedIn auto-posting.
 - `validate.py` — the pre-deploy validation suite.
+
+## Service page FAQs
+
+`python3 scripts/service_faq.py` adds the FAQ block and the Service and
+FAQPage JSON-LD to the five hand-made `service-*.html` pages, and the FAQ
+block to `design/src/Services.dc.html` (its JSON-LD goes in
+`design/heads/services.html`). Answers use only facts already on the site;
+re-running replaces the old blocks. Run `node design/build.js` afterwards
+for the Services hub.

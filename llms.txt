@@ -6,7 +6,8 @@
 
 - Legal name: Growx Tech IT LLC
 - Website: https://growxtech-it.us/
-- Phone / WhatsApp: +1 (628) 202-3466
+- Phone: +1 (628) 202-3466
+- WhatsApp: +1 (302) 683-1622
 - Email: hi@growxtech-it.us
 - US office: 30 N Gould St, Sheridan, Wyoming 82801
 - Australia office: Level 36, Gateway, 1 Macquarie Place, Sydney, 2000
@@ -67,7 +68,7 @@ Growx works with candidates nationwide across the US, Canada, and Australia, ent
 
 These pages describe the local tech job market (major employers, industry character); they do not claim a specific number of Growx placements per city.
 
-## Blog
+## Insights
 
 Growx publishes research-backed articles on the US job market at [/insights](https://growxtech-it.us/insights), aimed at job seekers rather than at search engines. Every factual claim is sourced. New posts are added weekly. Current posts:
 
@@ -136,7 +137,7 @@ Growx publishes research-backed articles on the US job market at [/insights](htt
 - [Resume & LinkedIn Score](https://growxtech-it.us/resume-linkedin-score): free tool scoring a resume or LinkedIn PDF out of 100 against recruiter/ATS best practices, analyzed entirely in the browser
 - [Locations](https://growxtech-it.us/locations): metro-specific pages on the local IT/tech job market across the US, Canada, and Australia
 - [Insights](https://growxtech-it.us/insights): research-backed articles on the US job market and job search, updated weekly
-- [About Us](https://growxtech-it.us/about-us): about Growx Tech IT (part of Arya Groups), with Google and client reviews
+- [About Us](https://growxtech-it.us/about-us): why Growx was built (for fresh graduates and professionals stuck after a career break or layoff), the founder Sharad Mankodiya (16 years in the staffing market), the company story (part of Arya Groups since 2020), and Google and client reviews
 - [Referral program](https://growxtech-it.us/referral): referral rewards for existing clients
 - [Contact](https://growxtech-it.us/contact): consultation booking, phone, WhatsApp, email, all office addresses
 
