@@ -147,7 +147,12 @@ var GX_POSTS = [{"slug":"blog-november-2026-jobs-report-layoffs-explained","titl
     return {
       kicker: k, sub: String(sb).toUpperCase(), icon: ICONS[icon], mascot: '/assets/gx/' + mascot + '.webp',
       // Long kickers step down so they stay in two lines beside the mascot.
-      ksize: k.length > 13 ? '7cqw' : k.length > 9 ? '8.6cqw' : '10.5cqw'
+      // Size by the longest single word too, so one long word never has to break.
+      ksize: (function () {
+        var word = Math.max.apply(null, k.split(/\s+/).map(function (w) { return w.length; }));
+        var size = k.length > 13 ? 7 : k.length > 9 ? 8.6 : 10.5;
+        return Math.min(size, Math.floor(820 / Math.max(word, 1)) / 10) + 'cqw';
+      })()
     };
   }
 
