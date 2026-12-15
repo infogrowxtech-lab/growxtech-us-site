@@ -22,6 +22,88 @@ problems = []
 for f in glob.glob("blog*.html"):
     problems.append(f"[old-blog-path] {f}: posts go in insights/<slug without blog->.html, the hub is insights.html")
 
+# 0b. The header menu and the mobile menu hold exactly the items approved on
+# 14 Dec 2026 (Services, Free tools, Refer & earn, About Us, Insights). Adding
+# one needs an explicit request: update NAV_* below only then.
+from html.parser import HTMLParser
+
+NAV_ITEMS = ["Services", "Free tools", "Refer & earn", "About Us", "Insights"]
+NAV_MOBILE_SECTIONS = ["SERVICES", "FREE TOOLS"]
+NAV_MOBILE_ROW = ["Refer a friend & earn", "About Us", "Insights"]
+VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "source", "track", "wbr", "path", "circle", "rect", "line", "polyline", "polygon"}
+
+
+class MenuParser(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.stack = []          # (tag, role) for open elements
+        self.navs = []           # list of item lists, one per desktop nav
+        self.mobiles = []        # (sections, row) per mobile panel
+        self.text = None         # text being collected: [list, role]
+
+    def role_of(self, tag, attrs):
+        cls = dict(attrs).get("class") or ""
+        if tag == "nav" and "gx-nav" in cls.split():
+            self.navs.append([])
+            return "nav"
+        if tag == "div" and "gx-mpanel" in cls.split():
+            self.mobiles.append(([], []))
+            return "mpanel"
+        parent = self.stack[-1][1] if self.stack else None
+        if parent == "nav" and tag in ("a", "details"):
+            return "nav-a" if tag == "a" else "nav-details"
+        if parent == "nav-details" and tag == "summary":
+            return "nav-item"
+        if parent == "mpanel" and tag == "p":
+            return "m-section"
+        if parent == "mpanel" and tag == "div":
+            return "m-row"
+        if parent == "m-row" and tag == "a":
+            return "m-row-a"
+        return None
+
+    def handle_starttag(self, tag, attrs):
+        role = self.role_of(tag, attrs)
+        if role in ("nav-a", "nav-item", "m-section", "m-row-a"):
+            self.text = [[], role]
+        if tag not in VOID:
+            self.stack.append((tag, role))
+
+    def handle_startendtag(self, tag, attrs):
+        pass
+
+    def handle_data(self, data):
+        if self.text is not None:
+            self.text[0].append(data)
+
+    def handle_endtag(self, tag):
+        if tag in VOID:
+            return
+        while self.stack:
+            t, role = self.stack.pop()
+            if self.text is not None and role == self.text[1]:
+                val = " ".join("".join(self.text[0]).split())
+                if role in ("nav-a", "nav-item"):
+                    self.navs[-1].append(val)
+                elif role == "m-section":
+                    self.mobiles[-1][0].append(val)
+                elif role == "m-row-a":
+                    self.mobiles[-1][1].append(val)
+                self.text = None
+            if t == tag:
+                break
+
+
+for f in files:
+    mp = MenuParser()
+    mp.feed(open(f, encoding="utf-8").read())
+    for items in mp.navs:
+        if items != NAV_ITEMS:
+            problems.append(f"[menu] {f}: header menu is {items}, expected {NAV_ITEMS}")
+    for sections, row in mp.mobiles:
+        if sections != NAV_MOBILE_SECTIONS or row != NAV_MOBILE_ROW:
+            problems.append(f"[menu] {f}: mobile menu is {sections} + {row}, expected {NAV_MOBILE_SECTIONS} + {NAV_MOBILE_ROW}")
+
 # 1. JSON-LD validity
 for f in files:
     content = open(f, encoding="utf-8").read()

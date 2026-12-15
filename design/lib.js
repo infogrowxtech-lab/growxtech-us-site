@@ -98,16 +98,12 @@ function applyPatches(name, markup) {
 }
 
 // Site-wide fixes the handoff missed (applied to every design file).
-// "For employers" in the header, the mobile menu and the footer. There is no
+// "For employers" in the footer only (the header and mobile menu stay at the
+// five items approved on 14 Dec: Services, Free tools, Refer & earn, About Us, Insights). There is no
 // employer page yet, so it opens the contact form with "I want to hire" picked.
 const EMPLOYERS = '/contact?need=hire#book';
 function employersNav(s) {
   if (s.includes('>For employers</a>')) return s;
-  // Header: after Insights.
-  s = s.replace(/(<a href="Blog\.dc\.html" style="(?:text-decoration: none[^"]*|\{\{ p\.navBlog \}\})">Insights<\/a>)/, `$1\n<a href="${EMPLOYERS}" style="text-decoration: none">For employers</a>`);
-  // Mobile menu: after Insights.
-  s = s.replace(/(<a href="Blog\.dc\.html" style="(flex: 1; min-width: 120px;[^"]*)">Insights<\/a>)/, (m, a, st) =>
-    a + `\n<a href="${EMPLOYERS}" style="${st.replace(/color: #9A5800; ?/g, '').replace(/font-weight: 700/g, 'font-weight: 600')}">For employers</a>`);
   // Footer: before Contact.
   s = s.replace(/(>About Us<\/a>)(<a href="Contact\.dc\.html" style="([^"]*)">Contact<\/a>)/g, (m, a, b, st) => a + `<a href="${EMPLOYERS}" style="${st}">For employers</a>` + b);
   return s;
