@@ -18,6 +18,7 @@ GX.Courses = (function () {
   // Every second must be played. END_SLACK forgives the last couple of
   // seconds, which the player often ends on without reporting.
   var END_SLACK = 2;
+  var ISSUE_URL = '/.netlify/functions/cert';
   var STORE_V = 2; // v1 stored only the furthest point reached, which a seek could fake
 
   // Certificate background art — preloaded as soon as this script runs so
@@ -84,12 +85,6 @@ GX.Courses = (function () {
 
   function fmtPct(p) { return Math.round(p * 100) + '%'; }
 
-  function certId(course, name) {
-    var s = course + '|' + name + '|' + Date.now();
-    var h = 0;
-    for (var i = 0; i < s.length; i++) { h = ((h << 5) - h + s.charCodeAt(i)) | 0; }
-    return 'GX-' + Math.abs(h).toString(36).toUpperCase().slice(0, 8);
-  }
 
   // Shrinks a font size (in 1px steps) until `text` fits within maxWidth at
   // the given weight/family, down to minSize. Leaves ctx.font set to the
@@ -221,7 +216,35 @@ GX.Courses = (function () {
     ctx.fillText('VERIFY', colRight, H - 56);
     ctx.fillStyle = '#4FD8FF';
     ctx.font = '600 14px "JetBrains Mono", monospace';
-    ctx.fillText('growxtech-it.us/courses', colRight, H - 36);
+    ctx.fillText('growxtech-it.us/verify', colRight, H - 36);
+
+    if (opts.verifyUrl) drawQr(ctx, opts.verifyUrl, 44, H - 208, 132);
+  }
+
+  // QR code (assets/qrcode.js, MIT) on a white tile, bottom-left, pointing to
+  // the /verify page for this certificate's ID.
+  function drawQr(ctx, text, x, y, size) {
+    if (typeof qrcode !== 'function') return;
+    var qr = qrcode(0, 'M');
+    qr.addData(text);
+    qr.make();
+    var n = qr.getModuleCount();
+    var pad = 10;
+    var cell = Math.floor((size - pad * 2) / n);
+    var inner = cell * n;
+    var box = inner + pad * 2;
+    ctx.fillStyle = '#FFFFFF';
+    if (ctx.roundRect) { ctx.beginPath(); ctx.roundRect(x, y, box, box, 10); ctx.fill(); } else ctx.fillRect(x, y, box, box);
+    ctx.fillStyle = '#0B1640';
+    for (var r = 0; r < n; r++) {
+      for (var c = 0; c < n; c++) {
+        if (qr.isDark(r, c)) ctx.fillRect(x + pad + c * cell, y + pad + r * cell, cell, cell);
+      }
+    }
+    ctx.textAlign = 'center';
+    ctx.fillStyle = '#EAF0FA';
+    ctx.font = '600 11px "JetBrains Mono", monospace';
+    ctx.fillText('SCAN TO VERIFY', x + box / 2, y + box + 18);
   }
 
   function wrapText(ctx, text, x, y, maxWidth, lineHeight) {
@@ -369,11 +392,48 @@ GX.Courses = (function () {
           return;
         }
 
-        var id = certId(course.title, name);
-        var date = new Date().toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
+        var submitBtn = certForm.querySelector('button[type=submit]');
+        var issueErr = document.getElementById('gxCertErr');
+        if (!issueErr) {
+          issueErr = document.createElement('p');
+          issueErr.id = 'gxCertErr'; issueErr.setAttribute('role', 'alert');
+          issueErr.style.cssText = 'margin: 0; color: #B42318; font-weight: 600';
+          certForm.appendChild(issueErr);
+        }
+        issueErr.textContent = '';
+        if (submitBtn) { submitBtn.disabled = true; submitBtn.textContent = 'Issuing…'; }
+
+        var issued = null;
+        // The certificate ID is issued and recorded by the server, so anyone
+        // can check it later at /verify.
+        fetch(ISSUE_URL, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ name: name, courseId: course.id, company: hp })
+        }).then(function (r) { return r.json(); }).then(function (res) {
+          if (!res || !res.ok || !res.id) throw new Error('issue');
+          var parts = String(res.date || '').split('-');
+          var date = parts.length === 3
+            ? new Date(+parts[0], +parts[1] - 1, +parts[2]).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })
+            : new Date().toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
+          issued = { id: res.id, name: res.name || name, date: date };
+          if (bgImageLoaded || bgImageFailed) finishCertificate();
+          else {
+            var settled = false;
+            var proceed = function () { if (settled) return; settled = true; finishCertificate(); };
+            bgImage.addEventListener('load', proceed);
+            bgImage.addEventListener('error', proceed);
+            setTimeout(proceed, 1500);
+          }
+        }).catch(function () {
+          if (submitBtn) { submitBtn.disabled = false; submitBtn.textContent = 'Generate certificate'; }
+          issueErr.textContent = 'We could not issue your certificate just now. Please check your connection and try again.';
+        });
 
         function finishCertificate() {
-          drawCertificate(certCanvas, { name: name, course: course.title, date: date, id: id });
+          var id = issued.id;
+          drawCertificate(certCanvas, { name: issued.name, course: course.title, date: issued.date, id: id,
+            verifyUrl: 'https://growxtech-it.us/verify?id=' + encodeURIComponent(id) });
 
           if (window.GX && GX.submitLead) {
             GX.submitLead({
@@ -404,22 +464,6 @@ GX.Courses = (function () {
           if (certStatus) certStatus.hidden = false;
         }
 
-        // Give the background art a brief moment to finish loading (it starts
-        // loading as soon as this script runs, so this rarely waits at all)
-        // rather than falling back to the plain gradient unnecessarily.
-        if (bgImageLoaded || bgImageFailed) {
-          finishCertificate();
-        } else {
-          var settled = false;
-          var proceed = function () {
-            if (settled) return;
-            settled = true;
-            finishCertificate();
-          };
-          bgImage.addEventListener('load', proceed);
-          bgImage.addEventListener('error', proceed);
-          setTimeout(proceed, 1500); // safety timeout — never block generation for long
-        }
       });
     }
   }

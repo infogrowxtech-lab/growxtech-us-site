@@ -106,3 +106,15 @@ block to `design/src/Services.dc.html` (its JSON-LD goes in
 `design/heads/services.html`). Answers use only facts already on the site;
 re-running replaces the old blocks. Run `node design/build.js` afterwards
 for the Services hub.
+
+## Course certificates and /verify
+
+A certificate is issued only after the whole lesson video is watched
+(`assets/courses.js`). The learner's name and the course ID are POSTed to
+`netlify/functions/cert.js`, which makes the ID (GX- plus 8 characters),
+takes the course title from `scripts/courses_registry.json` and saves the
+record in the Netlify Blobs store `certificates`. The certificate canvas
+(1200x848 PNG, background `assets/cert-bg.jpg`) prints that ID and a QR
+code (`assets/qrcode.js`, MIT) for `https://growxtech-it.us/verify?id=<ID>`.
+`/verify` (`design/src/Verify.dc.html` + `assets/verify.js`) looks the ID
+up with a GET to the same function.

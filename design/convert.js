@@ -196,7 +196,7 @@ function docData(html, file) {
 }
 
 const KINDS = {
-  course: { design: 'CourseResumeWriting.dc.html', data: courseData, scripts: ['/assets/courses.js'] },
+  course: { design: 'CourseResumeWriting.dc.html', data: courseData, scripts: ['/assets/qrcode.js', '/assets/courses.js'] },
   blog: { design: 'BlogPost.dc.html', data: blogData },
   location: { design: 'LocationSeattle.dc.html', data: locationData },
   doc: { design: 'BlogPost.dc.html', data: docData }
