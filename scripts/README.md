@@ -42,6 +42,17 @@ needs to add 3 posts and redeploy without losing anything.
    (the registry is newest-first) with slug, title, category, date_iso
    (today), date_display, read_time (~200 words/min), excerpt (1-2 sentence
    card blurb, hand-written, not copy-pasted from the lede).
+   - **Card posters are automatic.** Every `/insights` card gets a topic
+     poster built in `design/ext/Blog.js` from the post's title, slug and
+     category (kicker = the key term from the title, such as a city, "H-1B",
+     "PERM" or "Jobs Report"; otherwise the category and month). No image
+     file is needed. If the automatic kicker reads wrong, add an optional
+     override to the post's registry entry:
+     `"poster": {"kicker": "OPT Fee", "sub": "FEE PROPOSAL", "icon": "passport", "mascot": "ellie-idea"}`
+     (any field can be left out; icons are the keys of `ICONS` in Blog.js,
+     mascots are file names in `assets/gx` without `.webp`). Keep the
+     kicker to a term from the title: no figures or claims that the post
+     doesn't make.
 7. **Regenerate the hub page:** `python3 scripts/gen_hub.py` (writes `insights.html` and refreshes the `/blog` → `/insights` redirects in `_redirects`)
 8. **Update sitemap.xml:** `python3 scripts/update_sitemap.py`
 9. **Update llms.txt:** `python3 scripts/update_llms.py`
