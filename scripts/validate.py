@@ -105,15 +105,22 @@ for f in files:
             problems.append(f"[menu] {f}: mobile menu is {sections} + {row}, expected {NAV_MOBILE_SECTIONS} + {NAV_MOBILE_ROW}")
 
 # 0c. No employer path on the site: removed at the owner's request on 15 Dec 2026.
-BANNED = ["For employers", "need=hire", "I want to hire"]
+# Same day: no public price list (only "plans start at $399" may be said) and
+# no job warranty claim, so the old plan table must not come back.
+BANNED = ["For employers", "need=hire", "I want to hire",
+          "Job Warranty", "of first-year salary", "Sprout", "GrowX Max"]
 assets = [a for a in glob.glob("assets/**/*", recursive=True) if a.endswith((".js", ".css", ".html", ".json"))]
-for f in files + assets + ["_redirects"]:
+for f in files + assets + ["_redirects", "llms.txt"]:
     if not os.path.isfile(f):
         continue
     text = open(f, encoding="utf-8", errors="ignore").read()
     for w in BANNED:
         if w in text:
             problems.append(f"[banned-text] {f}: contains {w!r}")
+if os.path.exists("pricing.html"):
+    problems.append("[banned-text] pricing.html exists: /pricing must redirect to /contact")
+if "/pricing        /contact   301!" not in open("_redirects", encoding="utf-8").read():
+    problems.append("[banned-text] _redirects: /pricing -> /contact redirect is missing")
 
 # 1. JSON-LD validity
 for f in files:

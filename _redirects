@@ -1,3 +1,7 @@
+# --- no public price list (owner's request, 15 Dec 2026) ---
+/pricing        /contact   301!
+/pricing.html   /contact   301!
+# --- end no public price list ---
 # --- blog -> insights (scripts/update_redirects.py) ---
 # the hub is insights.html next to the insights/ folder of posts: serve it for /insights
 /insights        /insights.html   200!

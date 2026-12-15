@@ -33,7 +33,7 @@ needs to add 3 posts and redeploy without losing anything.
 4. **Write each post** as 1000-1400 words of real prose, following the
    structure of the 3 existing posts (h2 sections, one `.pullout` callout
    with a caveat or myth-buster, a closing paragraph that links to
-   `/services` or `/pricing` naturally, a numbered sources list of every
+   `/services` or `/contact` naturally, a numbered sources list of every
    citation used).
 5. **Render the HTML** using `scripts/blog_template.py`'s `render_post()` —
    do not hand-write the HTML shell, only supply the per-post fields. Write

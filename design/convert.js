@@ -233,6 +233,9 @@ function contentFixes(html, file) {
 
 function convert(html, file) {
   if (isNew(html)) return null;
+  // The owner asked for no price table on the site (15 Dec 2026): /pricing
+  // redirects to /contact (see _redirects), so the old page is not rebuilt.
+  if (path.basename(file) === 'pricing.html') return null;
   html = contentFixes(html, file);
   const kind = kindOf(file);
   const K = KINDS[kind];

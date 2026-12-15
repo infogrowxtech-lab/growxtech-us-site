@@ -149,8 +149,8 @@ window.GROBO_KB = (function () {
   { id:'pricing', w:2,
     k:['price','pricing','cost','fee','fees','charge','charges','how much','rate','rates','payment','expensive','cheap','budget','kitna','paisa','package','packages','which package','package fits','plan','plans','tiers'],
     a:[
-      'Pricing depends on your profile and the support you need, so I do not quote prices in chat. Send us your details through the contact form and a career advisor will give you the exact numbers, or reach us on WhatsApp or by phone. The first consultation is free. {{contact:Hi, I would like to know the pricing for my profile.}}',
-      'I leave prices to our advisors, because the right package depends on your role, experience and timeline. Use the contact form or message us, and you will get a clear quote. {{contact:Hi, please share pricing for my situation.}}'
+      'Plans start at $399. The exact price depends on your profile and the support you need, so a career advisor shares it on a free consultation. Send us your details through the contact form and a career advisor will give you the exact numbers, or reach us on WhatsApp or by phone. The first consultation is free. {{contact:Hi, I would like to know the pricing for my profile.}}',
+      'Plans start at $399. Beyond that I leave prices to our advisors, because the right package depends on your role, experience and timeline. Use the contact form or message us, and you will get a clear quote. {{contact:Hi, please share pricing for my situation.}}'
     ]
   },
 
