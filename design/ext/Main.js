@@ -1,14 +1,15 @@
-/* Home page: intro once per browser session, Charlie buddy opens the chat,
+/* Home page: intro once per browser (again after 30 days), Charlie buddy opens the chat,
    pasted resume goes to the scorer. */
 (function () {
   var base = Component.prototype.renderVals;
   var mount = Component.prototype.componentDidMount;
   var seen = false;
-  try { seen = typeof sessionStorage !== 'undefined' && sessionStorage.getItem('gx_intro_seen') === '1'; } catch (e) {}
+  var KEY = 'gx_intro_seen', MAX_AGE = 30 * 864e5;
+  try { var at = Number(localStorage.getItem(KEY)); seen = at > 0 && Date.now() - at < MAX_AGE; } catch (e) {}
 
   Component.prototype.componentDidMount = function () {
     if (seen) this.setState({ introDone: true, introTick: 80 });
-    try { sessionStorage.setItem('gx_intro_seen', '1'); } catch (e) {}
+    try { if (!seen) localStorage.setItem(KEY, String(Date.now())); } catch (e) {}
     mount.call(this);
     if (seen) { clearInterval(this.sc); clearTimeout(this.t); }
   };

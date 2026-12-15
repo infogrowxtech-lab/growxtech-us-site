@@ -1,0 +1,6 @@
+# Browser caching for /assets. File names are not versioned, so files are
+# kept fresh for an hour; after that the cached copy is shown at once and
+# refreshed in the background (for up to a week). Pages themselves are not
+# cached, so a deploy shows up right away.
+/assets/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=604800

@@ -72,6 +72,21 @@ function insightsUrls(s) {
   return s;
 }
 
+// Images load only when they come near the screen, except the logo and the
+// first hero picture of a page, which the visitor sees straight away.
+const EAGER_IMG = /class="[^"]*gx-logo|charlie-wave\.webp|fetchpriority=/;
+function lazyImgs(s) {
+  return s.replace(/<img\b(?![^>]*\sloading=)[^>]*>/g, (tag) =>
+    EAGER_IMG.test(tag) ? tag : tag.replace(/^<img\b/, '<img loading="lazy" decoding="async"'));
+}
+
+// The Google Fonts stylesheet must not hold up the first paint: load it
+// without blocking and let text show in the fallback font for a moment.
+function asyncFonts(s) {
+  return s.replace(/<link rel="stylesheet" href="(https:\/\/fonts\.googleapis\.com\/css2\?[^"]*)">/g, (m, href) =>
+    `<link rel="preload" as="style" href="${href}" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="${href}"></noscript>`);
+}
+
 const COURSE_COUNT = JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts/courses_registry.json'), 'utf8')).length;
 
 function fixUrls(s) {
@@ -195,4 +210,4 @@ function prerender(markup, Component, props) {
   return out.innerHTML;
 }
 
-module.exports = { NAV_CSS, postPath, insightsUrls, COURSE_COUNT, ROOT, SRC, readDesign, loadComponent, prerender, fixUrls, BLOBS, PAGES };
+module.exports = { lazyImgs, asyncFonts, NAV_CSS, postPath, insightsUrls, COURSE_COUNT, ROOT, SRC, readDesign, loadComponent, prerender, fixUrls, BLOBS, PAGES };

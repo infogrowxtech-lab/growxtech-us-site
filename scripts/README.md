@@ -118,3 +118,11 @@ record in the Netlify Blobs store `certificates`. The certificate canvas
 code (`assets/qrcode.js`, MIT) for `https://growxtech-it.us/verify?id=<ID>`.
 `/verify` (`design/src/Verify.dc.html` + `assets/verify.js`) looks the ID
 up with a GET to the same function.
+
+## Page speed
+
+- The design build (`design/lib.js`: `lazyImgs`, `asyncFonts`) adds `loading="lazy" decoding="async"` to every image except the logo and the home hero picture, and loads the Google Fonts stylesheet without blocking the first paint.
+- The hand-made `service-*.html` pages get the same treatment from `python3 scripts/lazy_imgs.py`. Run it after editing them.
+- The home intro animation plays once per browser, then again after 30 days (`gx_intro_seen` in localStorage).
+- `_headers` caches `/assets/*` for an hour and then serves the cached copy while it refreshes in the background.
+- Mascot images in `assets/gx/*.webp` are saved at WebP quality 70.

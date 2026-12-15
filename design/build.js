@@ -64,7 +64,7 @@ function transformHead(h, helmet) {
 
 const HEAD_EXTRA = `<link rel="stylesheet" href="/assets/grobo.css">
 <link rel="stylesheet" href="/assets/gx-extra.css">
-<script>try{if(sessionStorage.getItem('gx_intro_seen')==='1')document.documentElement.className+=' gx-seen'}catch(e){}</script>
+<script>try{var a=Number(localStorage.getItem('gx_intro_seen'));if(a>0&&Date.now()-a<2592e6)document.documentElement.className+=' gx-seen'}catch(e){}</script>
 <style>.gx-seen .gx-intro{display:none!important}.gx-seen .gx-hidden{opacity:1}.gx-buddy-on .grobo-launch,.gx-buddy-on .grobo-hello{display:none!important}</style>
 <noscript><style>.gx-hidden{opacity:1!important}.gx-intro{display:none!important}</style></noscript>
 `;
@@ -84,7 +84,7 @@ function page({ head, body, template, pageScript, scripts, forms, inline }) {
   if (inline) tags.push(`<script>document.addEventListener('DOMContentLoaded', function () { ${inline} });</script>`);
   tags.push('<script src="/assets/grobo-kb.js" defer></script>');
   tags.push('<script src="/assets/grobo.js" defer></script>');
-  return L.insightsUrls(`<!doctype html>
+  return L.asyncFonts(L.lazyImgs(L.insightsUrls(`<!doctype html>
 <html lang="en">
 <head>
 ${head}</head>
@@ -94,7 +94,7 @@ ${template ? `<template id="dc-tpl">${template}</template>\n` : ''}${formDefs(fo
 ${tags.join('\n')}
 </body>
 </html>
-`);
+`)));
 }
 
 function extData(name) {
