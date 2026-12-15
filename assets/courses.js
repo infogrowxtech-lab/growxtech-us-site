@@ -3,7 +3,9 @@
    Curates real, existing YouTube lessons (we do not host or claim to
    have produced the video content) and wraps them with:
      - a watch-progress bar, tracked via the YouTube IFrame Player API
-     - a free certificate, unlocked once the watch threshold is hit
+     - a free certificate, unlocked only once every second of the video
+       has actually been played (seeking ahead is blocked, playback is
+       capped at 1x, progress is saved per course in localStorage)
    Certificates are generated entirely client-side on a <canvas> and
    downloaded as a PNG. No account, no payment, no upload of anything
    except a name, email and phone number (all three required), which
@@ -13,10 +15,13 @@
 window.GX = window.GX || {};
 
 GX.Courses = (function () {
-  var THRESHOLD = 0.75; // 75% watched unlocks the certificate
+  // Every second must be played. END_SLACK forgives the last couple of
+  // seconds, which the player often ends on without reporting.
+  var END_SLACK = 2;
+  var STORE_V = 2; // v1 stored only the furthest point reached, which a seek could fake
 
   // Certificate background art — preloaded as soon as this script runs so
-  // it's almost certainly ready by the time someone finishes 75% of a video.
+  // it's almost certainly ready by the time someone finishes the video.
   var bgImage = new Image();
   var bgImageLoaded = false;
   var bgImageFailed = false;
@@ -26,20 +31,55 @@ GX.Courses = (function () {
 
   function storeKey(courseId) { return 'gx_course_' + courseId; }
 
+  // Progress = the 1-second slots of the video that were really played,
+  // kept as merged [start, end) ranges so it stays small in localStorage.
   function loadProgress(courseId) {
     try {
-      var raw = localStorage.getItem(storeKey(courseId));
-      return raw ? JSON.parse(raw) : { maxTime: 0, duration: 0 };
-    } catch (e) { return { maxTime: 0, duration: 0 }; }
+      var raw = JSON.parse(localStorage.getItem(storeKey(courseId)) || 'null');
+      if (raw && raw.v === STORE_V && Array.isArray(raw.ranges)) return raw;
+    } catch (e) {}
+    return { v: STORE_V, duration: 0, ranges: [] };
   }
 
   function saveProgress(courseId, data) {
     try { localStorage.setItem(storeKey(courseId), JSON.stringify(data)); } catch (e) {}
   }
 
+  function addRange(progress, a, b) {
+    if (!(b > a)) return;
+    var r = progress.ranges.concat([[a, b]]).sort(function (x, y) { return x[0] - y[0]; });
+    var out = [];
+    for (var i = 0; i < r.length; i++) {
+      var last = out[out.length - 1];
+      if (last && r[i][0] <= last[1]) last[1] = Math.max(last[1], r[i][1]);
+      else out.push([r[i][0], r[i][1]]);
+    }
+    progress.ranges = out;
+  }
+
+  function watchedSeconds(progress) {
+    var n = 0;
+    for (var i = 0; i < progress.ranges.length; i++) n += progress.ranges[i][1] - progress.ranges[i][0];
+    return n;
+  }
+
+  // First second that has not been watched yet: the furthest point the
+  // learner may jump to.
+  function frontier(progress) {
+    var f = 0;
+    for (var i = 0; i < progress.ranges.length; i++) {
+      if (progress.ranges[i][0] <= f + 1) f = Math.max(f, progress.ranges[i][1]); else break;
+    }
+    return f;
+  }
+
   function pct(progress) {
     if (!progress.duration) return 0;
-    return Math.min(1, progress.maxTime / progress.duration);
+    return Math.min(1, watchedSeconds(progress) / Math.max(1, Math.floor(progress.duration) - END_SLACK));
+  }
+
+  function isComplete(progress) {
+    return !!progress.duration && watchedSeconds(progress) >= Math.floor(progress.duration) - END_SLACK;
   }
 
   function fmtPct(p) { return Math.round(p * 100) + '%'; }
@@ -219,12 +259,14 @@ GX.Courses = (function () {
       var p = pct(progress);
       if (bar) bar.style.width = fmtPct(p);
       if (pctLabel) pctLabel.textContent = fmtPct(p);
-      var unlocked = p >= THRESHOLD;
+      var unlocked = isComplete(progress);
+      if (bar) bar.style.width = unlocked ? '100%' : fmtPct(Math.min(p, 0.99));
+      if (pctLabel) pctLabel.textContent = unlocked ? '100%' : fmtPct(Math.min(p, 0.99));
       if (certBtn) certBtn.disabled = !unlocked;
       if (unlockNote) {
         unlockNote.textContent = unlocked
-          ? 'Unlocked: you can generate your certificate below.'
-          : 'Watch at least ' + Math.round(THRESHOLD * 100) + '% of the video to unlock your free certificate.';
+          ? 'Unlocked: you watched the full video. Generate your certificate below.'
+          : 'Watch the full video to unlock your certificate. Every second counts, and skipping ahead is turned off until you have watched it.';
       }
     }
     render();
@@ -235,20 +277,39 @@ GX.Courses = (function () {
     var firstScript = document.getElementsByTagName('script')[0];
     firstScript.parentNode.insertBefore(tag, firstScript);
 
+    var lastT = null, lastAt = 0;
+
     function onReady() {
-      if (progress.duration && progress.maxTime && progress.maxTime < progress.duration - 1) {
-        try { player.seekTo(0); } catch (e) {}
-      }
+      // Resume where the learner's watched part ends, not at the end of a skip.
+      var f = frontier(progress);
+      if (f > 5 && !isComplete(progress)) { try { player.seekTo(Math.max(0, f - 2), true); } catch (e) {} }
     }
 
-    function poll() {
+    function tick() {
       if (!player || typeof player.getCurrentTime !== 'function') return;
-      var t, d;
-      try { t = player.getCurrentTime(); d = player.getDuration(); } catch (e) { return; }
+      var t, d, state, rate;
+      try { t = player.getCurrentTime(); d = player.getDuration(); state = player.getPlayerState(); rate = player.getPlaybackRate(); } catch (e) { return; }
       if (!d) return;
       progress.duration = d;
-      if (t > progress.maxTime) progress.maxTime = t;
-      saveProgress(course.id, progress);
+      var now = Date.now();
+      var f = frontier(progress);
+      if (!isComplete(progress) && t > f + 2) {
+        // Jumped past the unwatched part: send them back to where it starts.
+        try { player.seekTo(f, true); } catch (e) {}
+        lastT = f; lastAt = now;
+        return;
+      }
+      if (state === YT.PlayerState.PLAYING && lastT !== null) {
+        var wall = (now - lastAt) / 1000;
+        var moved = t - lastT;
+        // Count only real playback: forward, and no faster than the clock
+        // (rate is capped at 1x below), with a little slack for timer jitter.
+        if (moved > 0 && moved <= wall * Math.min(rate || 1, 1) + 0.75) {
+          addRange(progress, Math.floor(lastT), Math.ceil(t));
+          saveProgress(course.id, progress);
+        }
+      }
+      lastT = t; lastAt = now;
       render();
     }
 
@@ -258,10 +319,15 @@ GX.Courses = (function () {
         playerVars: { rel: 0, modestbranding: 1 },
         events: {
           onReady: onReady,
+          onPlaybackRateChange: function (e) {
+            if (e.data > 1 && !isComplete(progress)) { try { player.setPlaybackRate(1); } catch (err) {} }
+          },
           onStateChange: function (e) {
             if (e.data === YT.PlayerState.PLAYING) {
-              window.gxPollTimer = window.gxPollTimer || setInterval(poll, 2000);
+              lastT = null;
+              window.gxPollTimer = window.gxPollTimer || setInterval(tick, 500);
             }
+            if (e.data === YT.PlayerState.ENDED) tick();
           }
         }
       });
@@ -269,6 +335,7 @@ GX.Courses = (function () {
 
     if (certBtn) {
       certBtn.addEventListener('click', function () {
+        if (!isComplete(progress)) { render(); return; }
         certBtn.hidden = true;
         if (certForm) certForm.hidden = false;
       });
@@ -288,6 +355,7 @@ GX.Courses = (function () {
     if (certForm) {
       certForm.addEventListener('submit', function (ev) {
         ev.preventDefault();
+        if (!isComplete(progress)) { certForm.hidden = true; if (certBtn) certBtn.hidden = false; render(); return; }
         var name = document.getElementById('gxCertName').value.trim();
         var email = document.getElementById('gxCertEmail').value.trim();
         var phoneEl = document.getElementById('gxCertPhone');
@@ -356,5 +424,5 @@ GX.Courses = (function () {
     }
   }
 
-  return { init: init };
+  return { init: init, _test: { addRange: addRange, frontier: frontier, watchedSeconds: watchedSeconds, isComplete: isComplete, pct: pct } };
 })();

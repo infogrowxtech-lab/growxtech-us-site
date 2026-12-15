@@ -152,7 +152,7 @@ PAGE = '''<!doctype html>
 
     <div class="cert-box">
       <h3>Free certificate</h3>
-      <p class="unlock-note" id="gxUnlockNote">Watch at least 75% of the video to unlock your free certificate.</p>
+      <p class="unlock-note" id="gxUnlockNote">Watch the full video to unlock your free certificate.</p>
       <button class="cert-btn" id="gxCertBtn" disabled>Get your free certificate</button>
       <form class="cert-form" id="gxCertForm" hidden>
         <input type="text" id="gxCertName" placeholder="Your full name" required>
