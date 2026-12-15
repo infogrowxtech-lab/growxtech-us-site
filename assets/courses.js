@@ -31,13 +31,13 @@ GX.Courses = (function () {
   bgImage.src = '/assets/cert-bg.jpg';
 
   // "Classic" design from Canva (Dec 2026). Used as soon as
-  // /assets/cert-bg-classic.png exists (1200x848; labels, logo, medal and
+  // /assets/cert-bg-classic.jpg exists (1200x848; labels, logo, medal and
   // footer are printed on it). Until then, the dark design above is used.
   var classicImage = new Image();
   var classicLoaded = false, classicSettled = false;
   classicImage.onload = function () { classicLoaded = true; classicSettled = true; };
   classicImage.onerror = function () { classicSettled = true; };
-  classicImage.src = '/assets/cert-bg-classic.png';
+  classicImage.src = '/assets/cert-bg-classic.jpg';
   var scriptFontReady = null;
   function loadScriptFont() {
     if (scriptFontReady) return scriptFontReady;
@@ -66,11 +66,11 @@ GX.Courses = (function () {
     ctx.fillText(opts.name, 600, 336 + 54);
 
     // course title: one line at 54px, or two lines at ~32px between y492 and y566
-    var size = fitFontSize(ctx, opts.course, '700', 'Fraunces, Georgia, serif', 832, 54, 40);
+    fitFontSize(ctx, opts.course, '700', 'Fraunces, Georgia, serif', 832, 54, 40);
     if (ctx.measureText(opts.course).width <= 832) {
       ctx.fillText(opts.course, 600, 497 + 27);
     } else {
-      fitFontSize(ctx, opts.course, '700', 'Fraunces, Georgia, serif', 832 * 2, 32, 22);
+      var two = fitFontSize(ctx, opts.course, '700', 'Fraunces, Georgia, serif', 832 * 2, 32, 22);
       var words = opts.course.split(' '), l1 = '', i = 0;
       for (; i < words.length; i++) {
         var t = (l1 ? l1 + ' ' : '') + words[i];
@@ -78,7 +78,7 @@ GX.Courses = (function () {
         l1 = t;
       }
       var l2 = words.slice(i).join(' ');
-      var lh = Math.round(parseInt(ctx.font, 10) * 1.1);
+      var lh = Math.round(two * 1.1);
       var mid = (492 + 566) / 2;
       ctx.fillText(l1, 600, mid - lh / 2);
       ctx.fillText(l2, 600, mid + lh / 2);
