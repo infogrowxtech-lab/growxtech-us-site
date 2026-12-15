@@ -30,6 +30,88 @@ GX.Courses = (function () {
   bgImage.onerror = function () { bgImageFailed = true; };
   bgImage.src = '/assets/cert-bg.jpg';
 
+  // "Classic" design from Canva (Dec 2026). Used as soon as
+  // /assets/cert-bg-classic.png exists (1200x848; labels, logo, medal and
+  // footer are printed on it). Until then, the dark design above is used.
+  var classicImage = new Image();
+  var classicLoaded = false, classicSettled = false;
+  classicImage.onload = function () { classicLoaded = true; classicSettled = true; };
+  classicImage.onerror = function () { classicSettled = true; };
+  classicImage.src = '/assets/cert-bg-classic.png';
+  var scriptFontReady = null;
+  function loadScriptFont() {
+    if (scriptFontReady) return scriptFontReady;
+    try {
+      var ff = new FontFace('Great Vibes', 'url(/assets/fonts/GreatVibes-Regular.woff2)');
+      document.fonts.add(ff);
+      scriptFontReady = Promise.all([ff.load(),
+        document.fonts.load('700 54px Fraunces'), document.fonts.load('400 21px Fraunces'),
+        document.fonts.load('700 20px "JetBrains Mono"')]).catch(function () {});
+    } catch (e) { scriptFontReady = Promise.resolve(); }
+    return scriptFontReady;
+  }
+
+  function drawClassic(canvas, opts) {
+    var ctx = canvas.getContext('2d');
+    var W = canvas.width, H = canvas.height;
+    ctx.clearRect(0, 0, W, H);
+    ctx.drawImage(classicImage, 0, 0, W, H);
+    var NAVY = '#0D1F4B';
+    ctx.fillStyle = NAVY;
+    ctx.textBaseline = 'middle';
+
+    // learner name: script, one line, centred in the 832px box at y336
+    ctx.textAlign = 'center';
+    fitFontSize(ctx, opts.name, '400', '"Great Vibes", cursive', 832, 108, 48);
+    ctx.fillText(opts.name, 600, 336 + 54);
+
+    // course title: one line at 54px, or two lines at ~32px between y492 and y566
+    var size = fitFontSize(ctx, opts.course, '700', 'Fraunces, Georgia, serif', 832, 54, 40);
+    if (ctx.measureText(opts.course).width <= 832) {
+      ctx.fillText(opts.course, 600, 497 + 27);
+    } else {
+      fitFontSize(ctx, opts.course, '700', 'Fraunces, Georgia, serif', 832 * 2, 32, 22);
+      var words = opts.course.split(' '), l1 = '', i = 0;
+      for (; i < words.length; i++) {
+        var t = (l1 ? l1 + ' ' : '') + words[i];
+        if (ctx.measureText(t).width > 832 && l1) break;
+        l1 = t;
+      }
+      var l2 = words.slice(i).join(' ');
+      var lh = Math.round(parseInt(ctx.font, 10) * 1.1);
+      var mid = (492 + 566) / 2;
+      ctx.fillText(l1, 600, mid - lh / 2);
+      ctx.fillText(l2, 600, mid + lh / 2);
+    }
+
+    // issue date and certificate ID
+    ctx.textAlign = 'left';
+    fitFontSize(ctx, opts.date, '400', 'Fraunces, Georgia, serif', 260, 21, 14);
+    ctx.fillText(opts.date, 196, 656);
+    fitFontSize(ctx, opts.id, '700', '"JetBrains Mono", monospace', 150, 20, 13);
+    ctx.fillText(opts.id, 922, 656);
+    ctx.textBaseline = 'alphabetic';
+
+    if (opts.verifyUrl) drawQrCells(ctx, opts.verifyUrl, 792, 612, 104, NAVY, '#FFFFFF');
+  }
+
+  function drawQrCells(ctx, text, x, y, size, dark, light) {
+    if (typeof qrcode !== 'function') return;
+    var qr = qrcode(0, 'M');
+    qr.addData(text);
+    qr.make();
+    var n = qr.getModuleCount();
+    var cell = size / n;
+    ctx.fillStyle = light;
+    ctx.fillRect(x, y, size, size);
+    ctx.fillStyle = dark;
+    for (var r = 0; r < n; r++) {
+      for (var c = 0; c < n; c++) {
+        if (qr.isDark(r, c)) ctx.fillRect(Math.floor(x + c * cell), Math.floor(y + r * cell), Math.ceil(cell), Math.ceil(cell));
+      }
+    }
+  }
+
   function storeKey(courseId) { return 'gx_course_' + courseId; }
 
   // Progress = the 1-second slots of the video that were really played,
@@ -417,7 +499,8 @@ GX.Courses = (function () {
             ? new Date(+parts[0], +parts[1] - 1, +parts[2]).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })
             : new Date().toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
           issued = { id: res.id, name: res.name || name, date: date };
-          if (bgImageLoaded || bgImageFailed) finishCertificate();
+          if (classicLoaded) { loadScriptFont().then(finishCertificate, finishCertificate); }
+          else if (bgImageLoaded || bgImageFailed) finishCertificate();
           else {
             var settled = false;
             var proceed = function () { if (settled) return; settled = true; finishCertificate(); };
@@ -432,8 +515,9 @@ GX.Courses = (function () {
 
         function finishCertificate() {
           var id = issued.id;
-          drawCertificate(certCanvas, { name: issued.name, course: course.title, date: issued.date, id: id,
-            verifyUrl: 'https://growxtech-it.us/verify?id=' + encodeURIComponent(id) });
+          var certOpts = { name: issued.name, course: course.title, date: issued.date, id: id,
+            verifyUrl: 'https://growxtech-it.us/verify?id=' + encodeURIComponent(id) };
+          if (classicLoaded) drawClassic(certCanvas, certOpts); else drawCertificate(certCanvas, certOpts);
 
           if (window.GX && GX.submitLead) {
             GX.submitLead({
