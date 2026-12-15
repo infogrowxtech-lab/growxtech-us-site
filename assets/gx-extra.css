@@ -43,3 +43,4 @@
 .gx-nav>details>summary svg{stroke:currentColor}
 .gx-nav>a:hover,.gx-nav>details:hover>summary,.gx-nav>details[open]>summary,.gx-nav>details>summary:focus-visible{color:#9A5800!important;border-bottom-color:#9A5800!important;font-weight:500!important}
 .gx-nav>a[aria-current="page"],.gx-nav>a[style*="#9A5800"]{color:#9A5800!important;border-bottom-color:#9A5800!important}
+@media (max-width:600px){#lesson .gx-pulse{top:auto!important;left:auto!important;right:16px!important;bottom:16px!important;transform:none!important;width:56px!important;height:56px!important}}
