@@ -55,7 +55,7 @@ class Component extends DCLogic {
     });
     var out = this.common();
     var countries = chip('country', ['United States', 'Canada', 'Australia', 'India', 'Other / not sure yet']);
-    var needs = chip('need', ['Resume & LinkedIn', 'Technical training', 'Interview preparation', 'Full placement', 'I want to hire', 'Not sure, just exploring']);
+    var needs = chip('need', ['Resume & LinkedIn', 'Technical training', 'Interview preparation', 'Full placement', 'Not sure, just exploring']);
     out.countries = countries.map((c) => Object.assign(c, { bg: c.pressed === 'true' ? '#FFEDB8' : '#FFFFFF', border: c.pressed === 'true' ? '#F39F1B' : '#E3D9C6' }));
     out.needs = needs.map((c) => Object.assign(c, { bg: c.pressed === 'true' ? '#FFEDB8' : '#FFFFFF', border: c.pressed === 'true' ? '#F39F1B' : '#E3D9C6' }));
     out.sent = this.state.sent;
@@ -90,8 +90,6 @@ class Component extends DCLogic {
   Component.prototype.pageMount = function () {
     var z = guessZone(), sel = document.getElementById('c-tz');
     if (z && sel) sel.value = z;
-    // /contact?need=hire (the "For employers" link) preselects the hiring option.
-    if (/[?&]need=hire\b/.test(location.search)) this.setState({ need: 'I want to hire' });
   };
 
   Component.prototype.renderVals = function () {

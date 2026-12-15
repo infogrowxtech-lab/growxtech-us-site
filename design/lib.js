@@ -98,17 +98,6 @@ function applyPatches(name, markup) {
 }
 
 // Site-wide fixes the handoff missed (applied to every design file).
-// "For employers" in the footer only (the header and mobile menu stay at the
-// five items approved on 14 Dec: Services, Free tools, Refer & earn, About Us, Insights). There is no
-// employer page yet, so it opens the contact form with "I want to hire" picked.
-const EMPLOYERS = '/contact?need=hire#book';
-function employersNav(s) {
-  if (s.includes('>For employers</a>')) return s;
-  // Footer: before Contact.
-  s = s.replace(/(>About Us<\/a>)(<a href="Contact\.dc\.html" style="([^"]*)">Contact<\/a>)/g, (m, a, b, st) => a + `<a href="${EMPLOYERS}" style="${st}">For employers</a>` + b);
-  return s;
-}
-
 function siteFixes(s, name) {
   // Menu icon letters/numbers are decoration: keep them out of link names
   // ("AATS resume check" -> "ATS resume check").
@@ -165,7 +154,6 @@ function siteFixes(s, name) {
   }
   s = s.replace(/(>Referral program<\/a>)(<a href="Blog\.dc\.html" style="([^"]*)">Blog<\/a>)/g, (m, a, b, st) => a + b + `<a href="AboutUs.dc.html" style="${st.replace(/color: #9A5800; ?|font-weight: 700; ?/g, '')}">About Us</a>`);
   s = s.replace(/>Blog<\/a>/g, '>Insights</a>');
-  s = employersNav(s);
   // The Wyoming address is the registered office.
   s = s.replace(/(<b style="display: block; color: #0B1640; margin-bottom: 4px">)USA(<\/b>Growx Tech IT LLC, 30 N Gould St)/g, '$1USA, registered office$2');
   return s.replace(/href="https:\/\/growxtech-it\.us\/privacy-policy"/g, 'href="/privacy-policy"');

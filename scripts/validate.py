@@ -104,6 +104,17 @@ for f in files:
         if sections != NAV_MOBILE_SECTIONS or row != NAV_MOBILE_ROW:
             problems.append(f"[menu] {f}: mobile menu is {sections} + {row}, expected {NAV_MOBILE_SECTIONS} + {NAV_MOBILE_ROW}")
 
+# 0c. No employer path on the site: removed at the owner's request on 15 Dec 2026.
+BANNED = ["For employers", "need=hire", "I want to hire"]
+assets = [a for a in glob.glob("assets/**/*", recursive=True) if a.endswith((".js", ".css", ".html", ".json"))]
+for f in files + assets + ["_redirects"]:
+    if not os.path.isfile(f):
+        continue
+    text = open(f, encoding="utf-8", errors="ignore").read()
+    for w in BANNED:
+        if w in text:
+            problems.append(f"[banned-text] {f}: contains {w!r}")
+
 # 1. JSON-LD validity
 for f in files:
     content = open(f, encoding="utf-8").read()
