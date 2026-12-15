@@ -42,17 +42,22 @@ needs to add 3 posts and redeploy without losing anything.
    (the registry is newest-first) with slug, title, category, date_iso
    (today), date_display, read_time (~200 words/min), excerpt (1-2 sentence
    card blurb, hand-written, not copy-pasted from the lede).
-   - **Card posters are automatic.** Every `/insights` card gets a topic
-     poster built in `design/ext/Blog.js` from the post's title, slug and
-     category (kicker = the key term from the title, such as a city, "H-1B",
-     "PERM" or "Jobs Report"; otherwise the category and month). No image
-     file is needed. If the automatic kicker reads wrong, add an optional
-     override to the post's registry entry:
-     `"poster": {"kicker": "OPT Fee", "sub": "FEE PROPOSAL", "icon": "passport", "mascot": "ellie-idea"}`
-     (any field can be left out; icons are the keys of `ICONS` in Blog.js,
-     mascots are file names in `assets/gx` without `.webp`). Keep the
-     kicker to a term from the title: no figures or claims that the post
-     doesn't make.
+   - **Pick a cover photo for each new post.** Use only an Unsplash
+     License image (images.unsplash.com) or a Pexels License image
+     (images.pexels.com), never one copied from another site. It must match
+     the topic: market news = charts or trading screens, a court ruling or
+     decision = courthouse or gavel, visas = passports or travel, OPT/CPT =
+     students, a city guide = that city's skyline, layoffs = an empty
+     office, ATS/resume = laptop and resume, AI = code. No text in the photo.
+     Make it match the others with
+     `python3 scripts/make_cover.py photo.jpg assets/insights/covers/<slug without "blog-">.webp`
+     (16:9, 1200px wide, Growx navy duotone, WebP under 150KB). Add an entry to
+     `assets/insights/covers/credits.json` (file, post, alt, source,
+     image_url, photographer if known, license). Then give the registry
+     entry `"cover": {"src": "/assets/insights/covers/<file>.webp", "alt": "short description"}`.
+     If a post has no `cover`, the `/insights` card falls back to a topic
+     photo chosen by keyword in `design/ext/Blog.js` (`TOPICS`), so a card is
+     never blank, but a post's own photo is better.
 7. **Regenerate the hub page:** `python3 scripts/gen_hub.py` (writes `insights.html` and refreshes the `/blog` → `/insights` redirects in `_redirects`)
 8. **Update sitemap.xml:** `python3 scripts/update_sitemap.py`
 9. **Update llms.txt:** `python3 scripts/update_llms.py`

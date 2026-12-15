@@ -6,7 +6,11 @@
     "date_iso": "2026-12-07",
     "date_display": "December 7, 2026",
     "read_time": "7 min",
-    "excerpt": "Unemployment eased to 4.0% in November, but Challenger counted 75,321 layoff announcements, up 71% from October and the most for a November since 2022. Tech-specific cuts actually fell from a year ago. What both numbers mean for an IT job search."
+    "excerpt": "Unemployment eased to 4.0% in November, but Challenger counted 75,321 layoff announcements, up 71% from October and the most for a November since 2022. Tech-specific cuts actually fell from a year ago. What both numbers mean for an IT job search.",
+    "cover": {
+      "src": "/assets/insights/covers/november-2026-jobs-report-layoffs-explained.webp",
+      "alt": "Stock chart on a monitor"
+    }
   },
   {
     "slug": "blog-premium-processing-timeframe-proposal-december-2026",
@@ -15,7 +19,11 @@
     "date_iso": "2026-12-07",
     "date_display": "December 7, 2026",
     "read_time": "7 min",
-    "excerpt": "A DHS proposal to lengthen USCIS premium processing timeframes cleared White House review on December 2. What's confirmed, what's still unknown, and what it could mean for H-1B, L-1, OPT, and green card filers."
+    "excerpt": "A DHS proposal to lengthen USCIS premium processing timeframes cleared White House review on December 2. What's confirmed, what's still unknown, and what it could mean for H-1B, L-1, OPT, and green card filers.",
+    "cover": {
+      "src": "/assets/insights/covers/premium-processing-timeframe-proposal-december-2026.webp",
+      "alt": "Close-up of a stopwatch dial"
+    }
   },
   {
     "slug": "blog-ats-resume-optimization-seattle-it-jobs",
@@ -24,7 +32,11 @@
     "date_iso": "2026-12-07",
     "date_display": "December 7, 2026",
     "read_time": "6 min",
-    "excerpt": "Seattle tech postings are down 44% from their 2022 peak, and applicants in computer occupations have more than quadrupled. What that means for how you format and target your resume right now."
+    "excerpt": "Seattle tech postings are down 44% from their 2022 peak, and applicants in computer occupations have more than quadrupled. What that means for how you format and target your resume right now.",
+    "cover": {
+      "src": "/assets/insights/covers/ats-resume-optimization-seattle-it-jobs.webp",
+      "alt": "Laptop and printed papers on a desk"
+    }
   },
   {
     "slug": "blog-cpt-restrictions-blocked-november-2026",
@@ -33,7 +45,11 @@
     "date_iso": "2026-11-30",
     "date_display": "November 30, 2026",
     "read_time": "7 min",
-    "excerpt": "A federal judge blocked two SEVP guidance memos that had narrowed CPT internship eligibility since August, after schools began denying placements students had already started. What the ruling restores, and what's still being litigated."
+    "excerpt": "A federal judge blocked two SEVP guidance memos that had narrowed CPT internship eligibility since August, after schools began denying placements students had already started. What the ruling restores, and what's still being litigated.",
+    "cover": {
+      "src": "/assets/insights/covers/cpt-restrictions-blocked-november-2026.webp",
+      "alt": "Columns of a courthouse"
+    }
   },
   {
     "slug": "blog-canada-stem-express-entry-draw-november-2026",
@@ -42,7 +58,11 @@
     "date_iso": "2026-11-30",
     "date_display": "November 30, 2026",
     "read_time": "6 min",
-    "excerpt": "IRCC's first STEM Express Entry draw since April 2024 invited 600 candidates at CRS 547 — but software developers aren't on the eligible occupation list anymore. Who actually qualifies, and why the cutoff jumped."
+    "excerpt": "IRCC's first STEM Express Entry draw since April 2024 invited 600 candidates at CRS 547 — but software developers aren't on the eligible occupation list anymore. Who actually qualifies, and why the cutoff jumped.",
+    "cover": {
+      "src": "/assets/insights/covers/canada-stem-express-entry-draw-november-2026.webp",
+      "alt": "Moraine Lake and mountains in Canada"
+    }
   },
   {
     "slug": "blog-it-job-vancouver-canada-2026",
@@ -51,7 +71,11 @@
     "date_iso": "2026-11-30",
     "date_display": "November 30, 2026",
     "read_time": "6 min",
-    "excerpt": "Vancouver climbed to No. 9 in CBRE's 2026 tech talent rankings, with real funding behind it in gaming, biotech, and fintech — even as BC lost tech jobs on net. What the data shows, and how to position your search."
+    "excerpt": "Vancouver climbed to No. 9 in CBRE's 2026 tech talent rankings, with real funding behind it in gaming, biotech, and fintech — even as BC lost tech jobs on net. What the data shows, and how to position your search.",
+    "cover": {
+      "src": "/assets/insights/covers/it-job-vancouver-canada-2026.webp",
+      "alt": "Vancouver skyline across the water"
+    }
   },
   {
     "slug": "blog-duration-of-status-rule-vacated-november-2026",
@@ -60,7 +84,11 @@
     "date_iso": "2026-11-23",
     "date_display": "November 23, 2026",
     "read_time": "7 min",
-    "excerpt": "A federal judge vacated the DHS rule that would have replaced “duration of status” with fixed admission periods for F-1 and J-1 students on November 16. What the rule would have changed, why the court struck it down, and what it means right now."
+    "excerpt": "A federal judge vacated the DHS rule that would have replaced “duration of status” with fixed admission periods for F-1 and J-1 students on November 16. What the rule would have changed, why the court struck it down, and what it means right now.",
+    "cover": {
+      "src": "/assets/insights/covers/duration-of-status-rule-vacated-november-2026.webp",
+      "alt": "Courthouse columns seen from below"
+    }
   },
   {
     "slug": "blog-it-job-toronto-recent-graduate-2026",
@@ -69,7 +97,11 @@
     "date_iso": "2026-11-23",
     "date_display": "November 23, 2026",
     "read_time": "7 min",
-    "excerpt": "Toronto ranks No. 3 in North America for tech talent per CBRE, adding 75,000 tech jobs since 2022. But entry-level postings are down 25% from five years ago. What the data shows, and how recent grads can position for Toronto's market."
+    "excerpt": "Toronto ranks No. 3 in North America for tech talent per CBRE, adding 75,000 tech jobs since 2022. But entry-level postings are down 25% from five years ago. What the data shows, and how recent grads can position for Toronto's market.",
+    "cover": {
+      "src": "/assets/insights/covers/it-job-toronto-recent-graduate-2026.webp",
+      "alt": "Toronto skyline with the CN Tower"
+    }
   },
   {
     "slug": "blog-october-2026-jobs-report-layoffs-explained",
@@ -78,7 +110,11 @@
     "date_iso": "2026-11-23",
     "date_display": "November 23, 2026",
     "read_time": "6 min",
-    "excerpt": "October's jobs report beat expectations and layoffs hit a 3-year low — but Challenger data shows tech layoffs are up 21% year-to-date even as every other sector improves. What the real numbers mean for a tech job search."
+    "excerpt": "October's jobs report beat expectations and layoffs hit a 3-year low — but Challenger data shows tech layoffs are up 21% year-to-date even as every other sector improves. What the real numbers mean for a tech job search.",
+    "cover": {
+      "src": "/assets/insights/covers/october-2026-jobs-report-layoffs-explained.webp",
+      "alt": "Candlestick chart on a dark screen"
+    }
   },
   {
     "slug": "blog-h1b-perm-suspension-explained-november-2026",
@@ -87,7 +123,11 @@
     "date_iso": "2026-11-16",
     "date_display": "November 16, 2026",
     "read_time": "7 min",
-    "excerpt": "The Labor Department suspended Microsoft, Adobe, and six IT outsourcing firms from the PERM green card program on October 8. Its inspector general now says more companies could follow. What changed, and what it means if you're on H-1B."
+    "excerpt": "The Labor Department suspended Microsoft, Adobe, and six IT outsourcing firms from the PERM green card program on October 8. Its inspector general now says more companies could follow. What changed, and what it means if you're on H-1B.",
+    "cover": {
+      "src": "/assets/insights/covers/h1b-perm-suspension-explained-november-2026.webp",
+      "alt": "Judge’s gavel"
+    }
   },
   {
     "slug": "blog-canada-low-wage-lmia-two-year-permits-november-2026",
@@ -96,7 +136,11 @@
     "date_iso": "2026-11-16",
     "date_display": "November 16, 2026",
     "read_time": "6 min",
-    "excerpt": "Canada doubled the maximum duration of low-wage LMIA work permits from 1 year to 2, effective November 6. What changed, who it actually affects, and why it's a different rule than October's high-wage Express Entry exemption."
+    "excerpt": "Canada doubled the maximum duration of low-wage LMIA work permits from 1 year to 2, effective November 6. What changed, who it actually affects, and why it's a different rule than October's high-wage Express Entry exemption.",
+    "cover": {
+      "src": "/assets/insights/covers/canada-low-wage-lmia-two-year-permits-november-2026.webp",
+      "alt": "Toronto waterfront towers at dusk"
+    }
   },
   {
     "slug": "blog-it-job-melbourne-australia-2026",
@@ -105,7 +149,11 @@
     "date_iso": "2026-11-16",
     "date_display": "November 16, 2026",
     "read_time": "7 min",
-    "excerpt": "Victoria's digital tech sector employs over 306,000 people and contributes more than $36 billion to the state economy, with 19,300 more tech jobs expected by 2028. What the data shows, and how to position yourself for Melbourne's IT market."
+    "excerpt": "Victoria's digital tech sector employs over 306,000 people and contributes more than $36 billion to the state economy, with 19,300 more tech jobs expected by 2028. What the data shows, and how to position yourself for Melbourne's IT market.",
+    "cover": {
+      "src": "/assets/insights/covers/it-job-melbourne-australia-2026.webp",
+      "alt": "Melbourne skyline and river bridge"
+    }
   },
   {
     "slug": "blog-h1b-deference-proposal-explained-november-2026",
@@ -114,7 +162,11 @@
     "date_iso": "2026-11-02",
     "date_display": "November 2, 2026",
     "read_time": "7 min",
-    "excerpt": "DHS published a proposal October 14 to delete the rule telling USCIS to defer to its own prior approvals on H-1B extensions. Comments close November 13. What would change, and what hasn't, in plain facts."
+    "excerpt": "DHS published a proposal October 14 to delete the rule telling USCIS to defer to its own prior approvals on H-1B extensions. Comments close November 13. What would change, and what hasn't, in plain facts.",
+    "cover": {
+      "src": "/assets/insights/covers/h1b-deference-proposal-explained-november-2026.webp",
+      "alt": "Hand signing a document"
+    }
   },
   {
     "slug": "blog-canada-low-wage-lmia-freeze-30-cities-october-2026",
@@ -123,7 +175,11 @@
     "date_iso": "2026-11-02",
     "date_display": "November 2, 2026",
     "read_time": "6 min",
-    "excerpt": "Canada added 6 more cities to its low-wage LMIA processing freeze on October 9, bringing the total to 30 of 41 metros. What the rule actually covers, and why most skilled tech roles clear it entirely."
+    "excerpt": "Canada added 6 more cities to its low-wage LMIA processing freeze on October 9, bringing the total to 30 of 41 metros. What the rule actually covers, and why most skilled tech roles clear it entirely.",
+    "cover": {
+      "src": "/assets/insights/covers/canada-low-wage-lmia-freeze-30-cities-october-2026.webp",
+      "alt": "Aerial view of Vancouver"
+    }
   },
   {
     "slug": "blog-it-job-sydney-australia-2026",
@@ -132,7 +188,11 @@
     "date_iso": "2026-11-02",
     "date_display": "November 2, 2026",
     "read_time": "7 min",
-    "excerpt": "Australia's tech workforce is nearing 1 million and software engineering roles are up 7% year over year, even as monthly ICT job ads cooled in September. What that mixed picture means for a Sydney job search."
+    "excerpt": "Australia's tech workforce is nearing 1 million and software engineering roles are up 7% year over year, even as monthly ICT job ads cooled in September. What that mixed picture means for a Sydney job search.",
+    "cover": {
+      "src": "/assets/insights/covers/it-job-sydney-australia-2026.webp",
+      "alt": "Sydney Opera House at dusk"
+    }
   },
   {
     "slug": "blog-canada-express-entry-lmia-high-wage-tech-jobs",
@@ -141,7 +201,11 @@
     "date_iso": "2026-10-26",
     "date_display": "October 26, 2026",
     "read_time": "7 min",
-    "excerpt": "Starting November 3, 2026, high-wage job offers — including software engineer and developer roles — earn Express Entry bonus points without an LMIA. What changed, and what it means for tech job seekers in Toronto and Vancouver."
+    "excerpt": "Starting November 3, 2026, high-wage job offers — including software engineer and developer roles — earn Express Entry bonus points without an LMIA. What changed, and what it means for tech job seekers in Toronto and Vancouver.",
+    "cover": {
+      "src": "/assets/insights/covers/canada-express-entry-lmia-high-wage-tech-jobs.webp",
+      "alt": "Toronto skyline from a park"
+    }
   },
   {
     "slug": "blog-dhs-opt-fee-proposal-70000-explained",
@@ -150,7 +214,11 @@
     "date_iso": "2026-10-26",
     "date_display": "October 26, 2026",
     "read_time": "7 min",
-    "excerpt": "DHS's October 8, 2026 proposal would charge schools $70,000 for a student's first OPT period and $30,000 for each one after, including STEM OPT. What's proposed, what's unchanged, and what it means for your job search."
+    "excerpt": "DHS's October 8, 2026 proposal would charge schools $70,000 for a student's first OPT period and $30,000 for each one after, including STEM OPT. What's proposed, what's unchanged, and what it means for your job search.",
+    "cover": {
+      "src": "/assets/insights/covers/dhs-opt-fee-proposal-70000-explained.webp",
+      "alt": "Students in a lecture hall"
+    }
   },
   {
     "slug": "blog-it-job-silicon-valley-2026",
@@ -159,7 +227,11 @@
     "date_iso": "2026-10-26",
     "date_display": "October 26, 2026",
     "read_time": "7 min",
-    "excerpt": "Indeed's October 2026 data shows software development postings at their weakest point nationally, with San Francisco among the softest metros, while data center hiring surges. How to target where Silicon Valley hiring actually is."
+    "excerpt": "Indeed's October 2026 data shows software development postings at their weakest point nationally, with San Francisco among the softest metros, while data center hiring surges. How to target where Silicon Valley hiring actually is.",
+    "cover": {
+      "src": "/assets/insights/covers/it-job-silicon-valley-2026.webp",
+      "alt": "Golden Gate Bridge in the San Francisco Bay Area"
+    }
   },
   {
     "slug": "blog-ai-resume-skills-visibility-honesty-2026",
@@ -168,7 +240,11 @@
     "date_iso": "2026-10-19",
     "date_display": "October 19, 2026",
     "read_time": "7 min",
-    "excerpt": "New ZipRecruiter data finds 43% of job seekers list AI skills on their resume, but only 10% place them prominently. A separate study ties AI-written resumes to a sharp rise in resume inaccuracies. What the two findings mean together."
+    "excerpt": "New ZipRecruiter data finds 43% of job seekers list AI skills on their resume, but only 10% place them prominently. A separate study ties AI-written resumes to a sharp rise in resume inaccuracies. What the two findings mean together.",
+    "cover": {
+      "src": "/assets/insights/covers/ai-resume-skills-visibility-honesty-2026.webp",
+      "alt": "Code on a screen"
+    }
   },
   {
     "slug": "blog-enterprise-ai-cybersecurity-skills-investment-2026",
@@ -177,7 +253,11 @@
     "date_iso": "2026-10-19",
     "date_display": "October 19, 2026",
     "read_time": "7 min",
-    "excerpt": "New CompTIA research finds nearly half of companies are putting new AI budget into cybersecurity and employee AI training, tied for the top spending priority. What that means for which certification to study next."
+    "excerpt": "New CompTIA research finds nearly half of companies are putting new AI budget into cybersecurity and employee AI training, tied for the top spending priority. What that means for which certification to study next.",
+    "cover": {
+      "src": "/assets/insights/covers/enterprise-ai-cybersecurity-skills-investment-2026.webp",
+      "alt": "Padlock on a keyboard"
+    }
   },
   {
     "slug": "blog-it-job-new-york-city-recent-graduate-2026",
@@ -186,7 +266,11 @@
     "date_iso": "2026-10-19",
     "date_display": "October 19, 2026",
     "read_time": "7 min",
-    "excerpt": "NYC entry-level tech postings are down 50% since 2022 even as CUNY computer science enrollment grew 146%. What the data shows, and how recent grads can actually stand out in New York's tech market in 2026."
+    "excerpt": "NYC entry-level tech postings are down 50% since 2022 even as CUNY computer science enrollment grew 146%. What the data shows, and how recent grads can actually stand out in New York's tech market in 2026.",
+    "cover": {
+      "src": "/assets/insights/covers/it-job-new-york-city-recent-graduate-2026.webp",
+      "alt": "New York City skyline"
+    }
   },
   {
     "slug": "blog-h1b-fee-second-court-block-october-2026",
@@ -195,7 +279,11 @@
     "date_iso": "2026-10-12",
     "date_display": "October 12, 2026",
     "read_time": "7 min",
-    "excerpt": "A second federal judge blocked the $100,000 H-1B fee on September 30, 2026. What the ruling actually says, how it differs from June's ruling, and what's currently enforceable, in plain facts."
+    "excerpt": "A second federal judge blocked the $100,000 H-1B fee on September 30, 2026. What the ruling actually says, how it differs from June's ruling, and what's currently enforceable, in plain facts.",
+    "cover": {
+      "src": "/assets/insights/covers/h1b-fee-second-court-block-october-2026.webp",
+      "alt": "Statue of Lady Justice"
+    }
   },
   {
     "slug": "blog-it-job-boston-massachusetts-2026",
@@ -204,7 +292,11 @@
     "date_iso": "2026-10-12",
     "date_display": "October 12, 2026",
     "read_time": "7 min",
-    "excerpt": "Boston just climbed to No. 7 in CBRE's 2026 tech talent rankings even as Cambridge-based HubSpot cut 660 jobs. What the real data shows, and how to position yourself in Boston's research-driven IT market."
+    "excerpt": "Boston just climbed to No. 7 in CBRE's 2026 tech talent rankings even as Cambridge-based HubSpot cut 660 jobs. What the real data shows, and how to position yourself in Boston's research-driven IT market.",
+    "cover": {
+      "src": "/assets/insights/covers/it-job-boston-massachusetts-2026.webp",
+      "alt": "University campus building"
+    }
   },
   {
     "slug": "blog-workday-ai-skills-resume-shift-october-2026",
@@ -213,7 +305,11 @@
     "date_iso": "2026-10-12",
     "date_display": "October 12, 2026",
     "read_time": "7 min",
-    "excerpt": "Workday's October 2026 report found employer demand for basic AI skills fell 25% since January, while demand for hands-on, build-level AI skills rose 51%. What the real data means for your resume."
+    "excerpt": "Workday's October 2026 report found employer demand for basic AI skills fell 25% since January, while demand for hands-on, build-level AI skills rose 51%. What the real data means for your resume.",
+    "cover": {
+      "src": "/assets/insights/covers/workday-ai-skills-resume-shift-october-2026.webp",
+      "alt": "Python code on a screen"
+    }
   },
   {
     "slug": "blog-it-job-atlanta-georgia-2026",
@@ -222,7 +318,11 @@
     "date_iso": "2026-10-05",
     "date_display": "October 5, 2026",
     "read_time": "5 min",
-    "excerpt": "Atlanta tech employment was flat year over year through July 2026, but AI-adjacent hiring is up 45%+ and tech job concentration beats the national average. What the data shows, and how to position yourself."
+    "excerpt": "Atlanta tech employment was flat year over year through July 2026, but AI-adjacent hiring is up 45%+ and tech job concentration beats the national average. What the data shows, and how to position yourself.",
+    "cover": {
+      "src": "/assets/insights/covers/it-job-atlanta-georgia-2026.webp",
+      "alt": "Atlanta skyline at sunset"
+    }
   },
   {
     "slug": "blog-september-2026-jobs-report-tech-job-seekers",
@@ -231,7 +331,11 @@
     "date_iso": "2026-10-05",
     "date_display": "October 5, 2026",
     "read_time": "6 min",
-    "excerpt": "BLS's September 2026 jobs report shows a market that's stuck, not shrinking: +29,000 payrolls, layoffs down 20% YoY, but hiring intentions at a 15-year September low. What it means for your search."
+    "excerpt": "BLS's September 2026 jobs report shows a market that's stuck, not shrinking: +29,000 payrolls, layoffs down 20% YoY, but hiring intentions at a 15-year September low. What it means for your search.",
+    "cover": {
+      "src": "/assets/insights/covers/september-2026-jobs-report-tech-job-seekers.webp",
+      "alt": "Laptop and phone showing market charts"
+    }
   },
   {
     "slug": "blog-vance-h1b-eliminate-2026-explained",
@@ -240,7 +344,11 @@
     "date_iso": "2026-10-05",
     "date_display": "October 5, 2026",
     "read_time": "6 min",
-    "excerpt": "VP JD Vance said October 2 he'd support eliminating the H-1B program, calling it “completely broken.” What he actually said, why it isn't a policy change, and what's actually enforceable on H-1B right now."
+    "excerpt": "VP JD Vance said October 2 he'd support eliminating the H-1B program, calling it “completely broken.” What he actually said, why it isn't a policy change, and what's actually enforceable on H-1B right now.",
+    "cover": {
+      "src": "/assets/insights/covers/vance-h1b-eliminate-2026-explained.webp",
+      "alt": "Passport on a world map"
+    }
   },
   {
     "slug": "blog-opt-placement-agency-red-flags-dhs-warning-2026",
@@ -249,7 +357,11 @@
     "date_iso": "2026-10-03",
     "date_display": "October 3, 2026",
     "read_time": "6 min",
-    "excerpt": "DHS names IT recruitment firms, consulting companies, and staffing agencies as the three business types most tied to STEM OPT fraud. The exact red flags it lists, and what you legally cannot be charged for, in plain facts."
+    "excerpt": "DHS names IT recruitment firms, consulting companies, and staffing agencies as the three business types most tied to STEM OPT fraud. The exact red flags it lists, and what you legally cannot be charged for, in plain facts.",
+    "cover": {
+      "src": "/assets/insights/covers/opt-placement-agency-red-flags-dhs-warning-2026.webp",
+      "alt": "Paperwork and a calculator on a desk"
+    }
   },
   {
     "slug": "blog-sponsorship-question-opt-candidates-resume",
@@ -258,7 +370,11 @@
     "date_iso": "2026-10-03",
     "date_display": "October 3, 2026",
     "read_time": "6 min",
-    "excerpt": "The sponsorship question is legal, common, and often automated, and most OPT candidates answer it in a way that filters themselves out before a human ever sees the resume. Here's a more accurate way to answer it."
+    "excerpt": "The sponsorship question is legal, common, and often automated, and most OPT candidates answer it in a way that filters themselves out before a human ever sees the resume. Here's a more accurate way to answer it.",
+    "cover": {
+      "src": "/assets/insights/covers/sponsorship-question-opt-candidates-resume.webp",
+      "alt": "Two people shaking hands"
+    }
   },
   {
     "slug": "blog-choosing-it-job-placement-agency-opt-h1b",
@@ -267,7 +383,11 @@
     "date_iso": "2026-10-03",
     "date_display": "October 3, 2026",
     "read_time": "7 min",
-    "excerpt": "OPT participation grew 21% in a single year, and the number of agencies competing for that search grew with it. A sourced checklist for telling a real placement service apart from a resume-marketing shop."
+    "excerpt": "OPT participation grew 21% in a single year, and the number of agencies competing for that search grew with it. A sourced checklist for telling a real placement service apart from a resume-marketing shop.",
+    "cover": {
+      "src": "/assets/insights/covers/choosing-it-job-placement-agency-opt-h1b.webp",
+      "alt": "Team meeting around a table"
+    }
   },
   {
     "slug": "blog-tech-salary-ai-skills-2027",
@@ -276,7 +396,11 @@
     "date_iso": "2026-09-24",
     "date_display": "September 24, 2026",
     "read_time": "7 min",
-    "excerpt": "Robert Half finds 92% of tech leaders paying above budget for AI skills specifically, even as overall salary growth stays flat. Here is how to make sure your resume captures the premium."
+    "excerpt": "Robert Half finds 92% of tech leaders paying above budget for AI skills specifically, even as overall salary growth stays flat. Here is how to make sure your resume captures the premium.",
+    "cover": {
+      "src": "/assets/insights/covers/tech-salary-ai-skills-2027.webp",
+      "alt": "Code on a monitor"
+    }
   },
   {
     "slug": "blog-tech-job-chicago-recent-graduate-2026",
@@ -285,7 +409,11 @@
     "date_iso": "2026-09-24",
     "date_display": "September 24, 2026",
     "read_time": "7 min",
-    "excerpt": "New-grad unemployment hit 5.6% nationally in 2026. Here is what the data shows, and why Chicago's fintech, healthtech, and enterprise tech employers are a strong target for new grads."
+    "excerpt": "New-grad unemployment hit 5.6% nationally in 2026. Here is what the data shows, and why Chicago's fintech, healthtech, and enterprise tech employers are a strong target for new grads.",
+    "cover": {
+      "src": "/assets/insights/covers/tech-job-chicago-recent-graduate-2026.webp",
+      "alt": "Chicago skyline at night"
+    }
   },
   {
     "slug": "blog-september-2026-hiring-surge-real",
@@ -294,7 +422,11 @@
     "date_iso": "2026-09-24",
     "date_display": "September 24, 2026",
     "read_time": "6 min",
-    "excerpt": "BLS and LinkedIn Economic Graph data confirm a real seasonal hiring uptick, but Indeed Hiring Lab says not to expect a dramatic bump. What the numbers mean for your search right now."
+    "excerpt": "BLS and LinkedIn Economic Graph data confirm a real seasonal hiring uptick, but Indeed Hiring Lab says not to expect a dramatic bump. What the numbers mean for your search right now.",
+    "cover": {
+      "src": "/assets/insights/covers/september-2026-hiring-surge-real.webp",
+      "alt": "Hand-drawn line chart on a desk"
+    }
   },
   {
     "slug": "blog-australia-485-visa-explained",
@@ -303,7 +435,11 @@
     "date_iso": "2026-09-24",
     "date_display": "September 24, 2026",
     "read_time": "5 min",
-    "excerpt": "The three streams of Australia's subclass 485 visa, how long each one lasts, the age limit, and the 6-month application window after your course ends."
+    "excerpt": "The three streams of Australia's subclass 485 visa, how long each one lasts, the age limit, and the 6-month application window after your course ends.",
+    "cover": {
+      "src": "/assets/insights/covers/australia-485-visa-explained.webp",
+      "alt": "Sydney Opera House at sunset"
+    }
   },
   {
     "slug": "blog-canada-pgwp-explained",
@@ -312,7 +448,11 @@
     "date_iso": "2026-09-24",
     "date_display": "September 24, 2026",
     "read_time": "5 min",
-    "excerpt": "Who qualifies for Canada's PGWP, how permit length is tied to your program, the 180-day application window, and the field-of-study rule that started November 2024."
+    "excerpt": "Who qualifies for Canada's PGWP, how permit length is tied to your program, the 180-day application window, and the field-of-study rule that started November 2024.",
+    "cover": {
+      "src": "/assets/insights/covers/canada-pgwp-explained.webp",
+      "alt": "Graduate holding a mortarboard"
+    }
   },
   {
     "slug": "blog-day1-cpt-vs-opt",
@@ -321,7 +461,11 @@
     "date_iso": "2026-09-24",
     "date_display": "September 24, 2026",
     "read_time": "6 min",
-    "excerpt": "Day-1 CPT lets you work from the start of your program, but full-time CPT for a year quietly kills your OPT eligibility. What CPT and OPT actually require, and where Day-1 CPT programs get risky."
+    "excerpt": "Day-1 CPT lets you work from the start of your program, but full-time CPT for a year quietly kills your OPT eligibility. What CPT and OPT actually require, and where Day-1 CPT programs get risky.",
+    "cover": {
+      "src": "/assets/insights/covers/day1-cpt-vs-opt.webp",
+      "alt": "Students studying together"
+    }
   },
   {
     "slug": "blog-opt-90-day-unemployment-rule-explained",
@@ -330,7 +474,11 @@
     "date_iso": "2026-09-24",
     "date_display": "September 24, 2026",
     "read_time": "6 min",
-    "excerpt": "How many unemployment days you're allowed on F-1 OPT and STEM OPT, when the clock starts, what counts against it, and what to do if you're close to the limit."
+    "excerpt": "How many unemployment days you're allowed on F-1 OPT and STEM OPT, when the clock starts, what counts against it, and what to do if you're close to the limit.",
+    "cover": {
+      "src": "/assets/insights/covers/opt-90-day-unemployment-rule-explained.webp",
+      "alt": "Students working on laptops"
+    }
   },
   {
     "slug": "blog-opt-running-out-of-days",
@@ -339,7 +487,11 @@
     "date_iso": "2026-09-24",
     "date_display": "September 24, 2026",
     "read_time": "5 min",
-    "excerpt": "If you're close to your 90 or 150-day OPT unemployment limit, here are your actual options: continuing education, changing status, or departing, and why there's no grace period once you cross it."
+    "excerpt": "If you're close to your 90 or 150-day OPT unemployment limit, here are your actual options: continuing education, changing status, or departing, and why there's no grace period once you cross it.",
+    "cover": {
+      "src": "/assets/insights/covers/opt-running-out-of-days.webp",
+      "alt": "Hourglass on pebbles"
+    }
   },
   {
     "slug": "blog-stem-opt-extension-cap-gap-explained",
@@ -348,7 +500,11 @@
     "date_iso": "2026-09-24",
     "date_display": "September 24, 2026",
     "read_time": "6 min",
-    "excerpt": "Who qualifies for the 24-month STEM OPT extension, what E-Verify and the I-983 training plan actually require, and how the H-1B cap-gap extension bridges you to your H-1B start date."
+    "excerpt": "Who qualifies for the 24-month STEM OPT extension, what E-Verify and the I-983 training plan actually require, and how the H-1B cap-gap extension bridges you to your H-1B start date.",
+    "cover": {
+      "src": "/assets/insights/covers/stem-opt-extension-cap-gap-explained.webp",
+      "alt": "Students around a laptop"
+    }
   },
   {
     "slug": "blog-h1b-fee-blocked-september-2026-update",
@@ -357,7 +513,11 @@
     "date_iso": "2026-09-22",
     "date_display": "September 22, 2026",
     "read_time": "7 min",
-    "excerpt": "The H-1B fee proclamation was just extended through September 2027, but a federal court still has the $100,000 fee itself blocked. What's actually enforceable right now, in plain facts."
+    "excerpt": "The H-1B fee proclamation was just extended through September 2027, but a federal court still has the $100,000 fee itself blocked. What's actually enforceable right now, in plain facts.",
+    "cover": {
+      "src": "/assets/insights/covers/h1b-fee-blocked-september-2026-update.webp",
+      "alt": "Wooden gavel"
+    }
   },
   {
     "slug": "blog-linkedin-ai-skills-time-travel-2026",
@@ -366,7 +526,11 @@
     "date_iso": "2026-09-22",
     "date_display": "September 22, 2026",
     "read_time": "6 min",
-    "excerpt": "A new Stanford/NBER study found nearly 1 in 5 LinkedIn users retroactively edit old jobs to add AI keywords. What the research found, and a more credible way to show real AI skills."
+    "excerpt": "A new Stanford/NBER study found nearly 1 in 5 LinkedIn users retroactively edit old jobs to add AI keywords. What the research found, and a more credible way to show real AI skills.",
+    "cover": {
+      "src": "/assets/insights/covers/linkedin-ai-skills-time-travel-2026.webp",
+      "alt": "Hands typing on a laptop"
+    }
   },
   {
     "slug": "blog-it-job-austin-texas-2026",
@@ -375,7 +539,11 @@
     "date_iso": "2026-09-22",
     "date_display": "September 22, 2026",
     "read_time": "7 min",
-    "excerpt": "Austin ranked No. 5 among North American tech talent markets in 2026, with the highest software-engineer concentration of any major metro. What the data shows, and how to position yourself."
+    "excerpt": "Austin ranked No. 5 among North American tech talent markets in 2026, with the highest software-engineer concentration of any major metro. What the data shows, and how to position yourself.",
+    "cover": {
+      "src": "/assets/insights/covers/it-job-austin-texas-2026.webp",
+      "alt": "Austin skyline at dusk"
+    }
   },
   {
     "slug": "blog-september-2026-tech-layoffs-uber-paypal-apple",
@@ -384,7 +552,11 @@
     "date_iso": "2026-09-14",
     "date_display": "September 14, 2026",
     "read_time": "8 min",
-    "excerpt": "Uber, PayPal, and Apple all announced job cuts in early September 2026. What was actually said, why it's not all AI-driven, and what it means if you're job hunting."
+    "excerpt": "Uber, PayPal, and Apple all announced job cuts in early September 2026. What was actually said, why it's not all AI-driven, and what it means if you're job hunting.",
+    "cover": {
+      "src": "/assets/insights/covers/september-2026-tech-layoffs-uber-paypal-apple.webp",
+      "alt": "Empty open-plan office"
+    }
   },
   {
     "slug": "blog-it-job-dallas-fort-worth-2026",
@@ -393,7 +565,11 @@
     "date_iso": "2026-09-14",
     "date_display": "September 14, 2026",
     "read_time": "7 min",
-    "excerpt": "Dallas-Fort Worth just cracked the top 10 North American tech talent markets. What the data shows, and how to position yourself to land a role there."
+    "excerpt": "Dallas-Fort Worth just cracked the top 10 North American tech talent markets. What the data shows, and how to position yourself to land a role there.",
+    "cover": {
+      "src": "/assets/insights/covers/it-job-dallas-fort-worth-2026.webp",
+      "alt": "Dallas skyline"
+    }
   },
   {
     "slug": "blog-tech-job-seattle-recent-graduate-2026",
@@ -402,7 +578,11 @@
     "date_iso": "2026-09-14",
     "date_display": "September 14, 2026",
     "read_time": "8 min",
-    "excerpt": "Recent grad unemployment hit 5.6% nationally in Q2 2026. What the data shows, and how new grads in Seattle can stand out."
+    "excerpt": "Recent grad unemployment hit 5.6% nationally in Q2 2026. What the data shows, and how new grads in Seattle can stand out.",
+    "cover": {
+      "src": "/assets/insights/covers/tech-job-seattle-recent-graduate-2026.webp",
+      "alt": "Seattle skyline with the Space Needle"
+    }
   },
   {
     "slug": "blog-ai-layoffs-cooled-august-restructuring",
@@ -411,7 +591,11 @@
     "date_iso": "2026-09-07",
     "date_display": "September 7, 2026",
     "read_time": "8 min",
-    "excerpt": "Challenger's August 2026 report shows AI-cited layoffs falling to a 9-month low while restructuring took the top spot. What the shift means, and why the market still feels shaky."
+    "excerpt": "Challenger's August 2026 report shows AI-cited layoffs falling to a 9-month low while restructuring took the top spot. What the shift means, and why the market still feels shaky.",
+    "cover": {
+      "src": "/assets/insights/covers/ai-layoffs-cooled-august-restructuring.webp",
+      "alt": "Empty conference room"
+    }
   },
   {
     "slug": "blog-h1b-100k-fee-proposal-explained",
@@ -420,7 +604,11 @@
     "date_iso": "2026-09-07",
     "date_display": "September 7, 2026",
     "read_time": "7 min",
-    "excerpt": "DHS has proposed a $103,265 fee on new H-1B petitions. A plain-facts breakdown of what's confirmed, what stage the rule is at, and what isn't decided yet."
+    "excerpt": "DHS has proposed a $103,265 fee on new H-1B petitions. A plain-facts breakdown of what's confirmed, what stage the rule is at, and what isn't decided yet.",
+    "cover": {
+      "src": "/assets/insights/covers/h1b-100k-fee-proposal-explained.webp",
+      "alt": "Lady Justice statue holding scales"
+    }
   },
   {
     "slug": "blog-it-job-raleigh-durham-after-layoff",
@@ -429,7 +617,11 @@
     "date_iso": "2026-09-07",
     "date_display": "September 7, 2026",
     "read_time": "8 min",
-    "excerpt": "Laid off in the Research Triangle? What the local IT job market actually looks like right now, and a practical 30-day plan for landing your next role."
+    "excerpt": "Laid off in the Research Triangle? What the local IT job market actually looks like right now, and a practical 30-day plan for landing your next role.",
+    "cover": {
+      "src": "/assets/insights/covers/it-job-raleigh-durham-after-layoff.webp",
+      "alt": "Empty office corridor"
+    }
   },
   {
     "slug": "blog-ai-layoffs-challenger-report",
@@ -438,7 +630,11 @@
     "date_iso": "2026-08-31",
     "date_display": "August 31, 2026",
     "read_time": "8 min",
-    "excerpt": "Challenger's July 2026 report found AI cited in a third of all layoffs, a fifth straight month atop the list. What the data actually shows, and where it is concentrated."
+    "excerpt": "Challenger's July 2026 report found AI cited in a third of all layoffs, a fifth straight month atop the list. What the data actually shows, and where it is concentrated.",
+    "cover": {
+      "src": "/assets/insights/covers/ai-layoffs-challenger-report.webp",
+      "alt": "Empty desk by office windows"
+    }
   },
   {
     "slug": "blog-return-to-office-2026-job-search",
@@ -447,7 +643,11 @@
     "date_iso": "2026-08-31",
     "date_display": "August 31, 2026",
     "read_time": "8 min",
-    "excerpt": "From Instagram to California state government, 2026 has brought a steady escalation of office mandates. What to ask before signing an offer."
+    "excerpt": "From Instagram to California state government, 2026 has brought a steady escalation of office mandates. What to ask before signing an offer.",
+    "cover": {
+      "src": "/assets/insights/covers/return-to-office-2026-job-search.webp",
+      "alt": "Busy open-plan office"
+    }
   },
   {
     "slug": "blog-tech-layoffs-2026-next-move",
@@ -456,7 +656,11 @@
     "date_iso": "2026-08-31",
     "date_display": "August 31, 2026",
     "read_time": "8 min",
-    "excerpt": "2026 tech layoffs are nearing all of 2025's total. A practical first-30-days playbook if your team was just cut."
+    "excerpt": "2026 tech layoffs are nearing all of 2025's total. A practical first-30-days playbook if your team was just cut.",
+    "cover": {
+      "src": "/assets/insights/covers/tech-layoffs-2026-next-move.webp",
+      "alt": "Empty glass-walled office"
+    }
   },
   {
     "slug": "blog-ats-resume-screening",
@@ -465,7 +669,11 @@
     "date_iso": "2026-08-29",
     "date_display": "August 29, 2026",
     "read_time": "7 min",
-    "excerpt": "Most of what job seekers believe about Applicant Tracking Systems is outdated or wrong. What the research actually shows, and what to fix."
+    "excerpt": "Most of what job seekers believe about Applicant Tracking Systems is outdated or wrong. What the research actually shows, and what to fix.",
+    "cover": {
+      "src": "/assets/insights/covers/ats-resume-screening.webp",
+      "alt": "Hand pointing at a laptop screen"
+    }
   },
   {
     "slug": "blog-tech-job-search-timeline",
@@ -474,7 +682,11 @@
     "date_iso": "2026-08-29",
     "date_display": "August 29, 2026",
     "read_time": "8 min",
-    "excerpt": "Real labor-market data on how long US tech job searches are taking right now, why it feels slower even with low tech unemployment, and what shortens a search."
+    "excerpt": "Real labor-market data on how long US tech job searches are taking right now, why it feels slower even with low tech unemployment, and what shortens a search.",
+    "cover": {
+      "src": "/assets/insights/covers/tech-job-search-timeline.webp",
+      "alt": "Alarm clock held in a hand"
+    }
   },
   {
     "slug": "blog-linkedin-headline-mistakes",
@@ -483,6 +695,10 @@
     "date_iso": "2026-08-29",
     "date_display": "August 29, 2026",
     "read_time": "6 min",
-    "excerpt": "Your LinkedIn headline is the most-searched field on your profile. The mistakes that bury good candidates, and what a strong headline does instead."
+    "excerpt": "Your LinkedIn headline is the most-searched field on your profile. The mistakes that bury good candidates, and what a strong headline does instead.",
+    "cover": {
+      "src": "/assets/insights/covers/linkedin-headline-mistakes.webp",
+      "alt": "Professional headshot"
+    }
   }
 ]
