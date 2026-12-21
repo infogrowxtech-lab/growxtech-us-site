@@ -704,6 +704,39 @@
    "photographer": null,
    "license": "Unsplash License (https://unsplash.com/license): free to use, attribution not required",
    "edits": "cropped to 16:9, 1200px wide, Growx navy duotone, WebP"
+  },
+  {
+   "file": "/assets/insights/covers/dol-h1b-prevailing-wage-final-rule-december-2026.webp",
+   "post": "blog-dol-h1b-prevailing-wage-final-rule-december-2026",
+   "alt": "Paperwork and a calculator on a desk",
+   "source": "Unsplash",
+   "image_url": "https://images.unsplash.com/photo-1554224154-26032ffc0d07",
+   "photographer": null,
+   "topic": null,
+   "license": "Unsplash License (https://unsplash.com/license): free to use, attribution not required",
+   "edits": "cropped to 16:9, 1200px wide, Growx navy duotone, WebP"
+  },
+  {
+   "file": "/assets/insights/covers/ai-entry-level-hiring-new-research-december-2026.webp",
+   "post": "blog-ai-entry-level-hiring-new-research-december-2026",
+   "alt": "Laptop showing code",
+   "source": "Unsplash",
+   "image_url": "https://images.unsplash.com/photo-1498050108023-c5249f4df085",
+   "photographer": null,
+   "topic": null,
+   "license": "Unsplash License (https://unsplash.com/license): free to use, attribution not required",
+   "edits": "cropped to 16:9, 1200px wide, Growx navy duotone, WebP"
+  },
+  {
+   "file": "/assets/insights/covers/it-job-phoenix-arizona-2026.webp",
+   "post": "blog-it-job-phoenix-arizona-2026",
+   "alt": "Aerial view of a city skyline",
+   "source": "Unsplash",
+   "image_url": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df",
+   "photographer": null,
+   "topic": null,
+   "license": "Unsplash License (https://unsplash.com/license): free to use, attribution not required",
+   "edits": "cropped to 16:9, 1200px wide, Growx navy duotone, WebP"
   }
  ]
 }

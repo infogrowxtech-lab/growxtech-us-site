@@ -350,7 +350,7 @@
 </url>
 <url>
 <loc>https://growxtech-it.us/insights</loc>
-<lastmod>2026-12-07</lastmod>
+<lastmod>2026-12-21</lastmod>
 <changefreq>weekly</changefreq>
 <priority>0.8</priority>
 </url>
@@ -2139,5 +2139,24 @@
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://growxtech-it.us/insights/dol-h1b-prevailing-wage-final-rule-december-2026</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://growxtech-it.us/insights/ai-entry-level-hiring-new-research-december-2026</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://growxtech-it.us/insights/it-job-phoenix-arizona-2026</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
 </urlset>

@@ -1,5 +1,44 @@
 [
   {
+    "slug": "blog-dol-h1b-prevailing-wage-final-rule-december-2026",
+    "title": "The Labor Department's New H-1B Wage Rule, Explained: What Higher Prevailing Wages From February 9 Mean If You're on OPT",
+    "category": "Visa & Work Authorization",
+    "date_iso": "2026-12-21",
+    "date_display": "December 21, 2026",
+    "read_time": "6 min",
+    "excerpt": "A final Labor Department rule lifts H-1B and PERM prevailing wages at every level from February 9, 2027, with entry level moving from the 17th to the 34th percentile. What it changes for OPT candidates hoping to be sponsored.",
+    "cover": {
+      "src": "/assets/insights/covers/dol-h1b-prevailing-wage-final-rule-december-2026.webp",
+      "alt": "Paperwork and a calculator on a desk"
+    }
+  },
+  {
+    "slug": "blog-ai-entry-level-hiring-new-research-december-2026",
+    "title": "Is AI Shrinking Entry-Level Tech Jobs? What New Employer Surveys and an MIT Study Actually Found",
+    "category": "Job Market",
+    "date_iso": "2026-12-21",
+    "date_display": "December 21, 2026",
+    "read_time": "5 min",
+    "excerpt": "Strada's December survey of 3,510 employers and ZipRecruiter's 2027 outlook say AI is adding entry-level roles more often than cutting them. An MIT paper explains the catch: AI-written applications make resumes harder to trust.",
+    "cover": {
+      "src": "/assets/insights/covers/ai-entry-level-hiring-new-research-december-2026.webp",
+      "alt": "Laptop showing code"
+    }
+  },
+  {
+    "slug": "blog-it-job-phoenix-arizona-2026",
+    "title": "How to Get an IT Job in Phoenix, Arizona in 2026",
+    "category": "Job Market",
+    "date_iso": "2026-12-21",
+    "date_display": "December 21, 2026",
+    "read_time": "6 min",
+    "excerpt": "Phoenix ranks No. 20 for tech talent in CBRE's 2026 report, with steady growth, an average tech wage of $121,166 and a chipmaking build-out under way. What that means for an IT job search there.",
+    "cover": {
+      "src": "/assets/insights/covers/it-job-phoenix-arizona-2026.webp",
+      "alt": "Aerial view of a city skyline"
+    }
+  },
+  {
     "slug": "blog-november-2026-jobs-report-layoffs-explained",
     "title": "The November 2026 Jobs Report, Explained: Unemployment Dipped to 4.0% as Layoff Announcements Hit a 4-Year November High",
     "category": "Job Market",

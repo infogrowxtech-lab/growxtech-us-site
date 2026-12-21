@@ -6,7 +6,31 @@
     <atom:link href="https://growxtech-it.us/feed.xml" rel="self" type="application/rss+xml" />
     <description>Career, resume, interview and IT job-market insights from Growx Tech IT.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <item>
+      <title>The Labor Department's New H-1B Wage Rule, Explained: What Higher Prevailing Wages From February 9 Mean If You're on OPT</title>
+      <link>https://growxtech-it.us/insights/dol-h1b-prevailing-wage-final-rule-december-2026</link>
+      <guid isPermaLink="true">https://growxtech-it.us/blog-dol-h1b-prevailing-wage-final-rule-december-2026</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Visa &amp; Work Authorization</category>
+      <description>A final Labor Department rule lifts H-1B and PERM prevailing wages at every level from February 9, 2027, with entry level moving from the 17th to the 34th percentile. What it changes for OPT candidates hoping to be sponsored.</description>
+    </item>
+    <item>
+      <title>Is AI Shrinking Entry-Level Tech Jobs? What New Employer Surveys and an MIT Study Actually Found</title>
+      <link>https://growxtech-it.us/insights/ai-entry-level-hiring-new-research-december-2026</link>
+      <guid isPermaLink="true">https://growxtech-it.us/blog-ai-entry-level-hiring-new-research-december-2026</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Job Market</category>
+      <description>Strada's December survey of 3,510 employers and ZipRecruiter's 2027 outlook say AI is adding entry-level roles more often than cutting them. An MIT paper explains the catch: AI-written applications make resumes harder to trust.</description>
+    </item>
+    <item>
+      <title>How to Get an IT Job in Phoenix, Arizona in 2026</title>
+      <link>https://growxtech-it.us/insights/it-job-phoenix-arizona-2026</link>
+      <guid isPermaLink="true">https://growxtech-it.us/blog-it-job-phoenix-arizona-2026</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Job Market</category>
+      <description>Phoenix ranks No. 20 for tech talent in CBRE's 2026 report, with steady growth, an average tech wage of $121,166 and a chipmaking build-out under way. What that means for an IT job search there.</description>
+    </item>
     <item>
       <title>The November 2026 Jobs Report, Explained: Unemployment Dipped to 4.0% as Layoff Announcements Hit a 4-Year November High</title>
       <link>https://growxtech-it.us/insights/november-2026-jobs-report-layoffs-explained</link>
@@ -182,30 +206,6 @@
       <pubDate>Mon, 12 Oct 2026 12:00:00 +0000</pubDate>
       <category>Visa &amp; Work Authorization</category>
       <description>A second federal judge blocked the $100,000 H-1B fee on September 30, 2026. What the ruling actually says, how it differs from June's ruling, and what's currently enforceable, in plain facts.</description>
-    </item>
-    <item>
-      <title>How to Get an IT Job in Boston in 2026</title>
-      <link>https://growxtech-it.us/insights/it-job-boston-massachusetts-2026</link>
-      <guid isPermaLink="true">https://growxtech-it.us/blog-it-job-boston-massachusetts-2026</guid>
-      <pubDate>Mon, 12 Oct 2026 12:00:00 +0000</pubDate>
-      <category>Job Market</category>
-      <description>Boston just climbed to No. 7 in CBRE's 2026 tech talent rankings even as Cambridge-based HubSpot cut 660 jobs. What the real data shows, and how to position yourself in Boston's research-driven IT market.</description>
-    </item>
-    <item>
-      <title>Why Demand for “Basic” AI Skills on Your Resume Just Fell 25%</title>
-      <link>https://growxtech-it.us/insights/workday-ai-skills-resume-shift-october-2026</link>
-      <guid isPermaLink="true">https://growxtech-it.us/blog-workday-ai-skills-resume-shift-october-2026</guid>
-      <pubDate>Mon, 12 Oct 2026 12:00:00 +0000</pubDate>
-      <category>Resume &amp; ATS</category>
-      <description>Workday's October 2026 report found employer demand for basic AI skills fell 25% since January, while demand for hands-on, build-level AI skills rose 51%. What the real data means for your resume.</description>
-    </item>
-    <item>
-      <title>How to Get an IT Job in Atlanta, Georgia in 2026</title>
-      <link>https://growxtech-it.us/insights/it-job-atlanta-georgia-2026</link>
-      <guid isPermaLink="true">https://growxtech-it.us/blog-it-job-atlanta-georgia-2026</guid>
-      <pubDate>Mon, 05 Oct 2026 12:00:00 +0000</pubDate>
-      <category>Job Market</category>
-      <description>Atlanta tech employment was flat year over year through July 2026, but AI-adjacent hiring is up 45%+ and tech job concentration beats the national average. What the data shows, and how to position yourself.</description>
     </item>
   </channel>
 </rss>
