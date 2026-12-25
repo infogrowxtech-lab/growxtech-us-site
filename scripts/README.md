@@ -73,6 +73,9 @@ needs to add 3 posts and redeploy without losing anything.
     the query-matched titles/descriptions in `scripts/seo_overrides.json`).
     Both are safe to re-run. Add a new city guide's location page to
     `CITY_POSTS` in `internal_links.py`.
+    Then `python3 scripts/add_faqs.py` (visible FAQ + FAQPage JSON-LD for the
+    posts in `post_faqs.json` and the course guides in `course_guides.json`;
+    answers only from facts already in the page or its cited official source).
 10. **Validate everything:** `python3 scripts/validate.py` — must print
     `ALL CHECKS PASSED` before continuing. Fix anything it flags.
 11. **Zip the deploy set** — every file at the repo root and in `assets/`
@@ -105,6 +108,7 @@ needs to add 3 posts and redeploy without losing anything.
 - `update_feed.py` — regenerates `feed.xml` (RSS 2.0, newest 25 posts) for LinkedIn auto-posting.
 - `validate.py` — the pre-deploy validation suite.
 - `internal_links.py` — related-post cards, city guide links, free-tool lines (step 9b).
+- `add_faqs.py` + `post_faqs.json` + `course_guides.json` — post FAQs and course guide sections (step 9b).
 - `seo_titles.py` + `seo_overrides.json` — search-result titles and descriptions (step 9b).
 
 ## SEO / AI-search upkeep (run with any change, and in the weekly check)

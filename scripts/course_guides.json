@@ -1,0 +1,63 @@
+{
+  "_note": "Extra 'course guide' section + FAQPage JSON-LD for course pages that rank in search (scripts/add_faqs.py). Facts checked against the official pages listed in sources on Dec 25, 2026. Re-check exam details when updating.",
+  "course-terraform-associate-overview.html": {
+    "heading": "The Terraform Associate exam at a glance",
+    "paras": [
+      "The HashiCorp Certified: Terraform Associate (004) exam tests Terraform 1.12. It is a 1-hour, online-proctored, multiple-choice exam in English, and the credential is valid for 2 years. HashiCorp lists the fee as $70.50 USD plus local taxes, with no free retake.",
+      "HashiCorp groups the exam into eight objectives: infrastructure as code with Terraform, Terraform fundamentals, the core Terraform workflow, Terraform configuration, modules, state management, maintaining infrastructure with Terraform, and HCP Terraform. It recommends basic terminal skills and an understanding of on-premises and cloud architecture; you can practise the objectives in a personal demo setup if you don't have professional experience yet.",
+      "This free Growx lesson is an overview to help you decide whether the certification fits your DevOps or cloud path. The certificate you get here is a Growx certificate of completion, not the HashiCorp credential."
+    ],
+    "faqs": [
+      ["How long is the Terraform Associate exam?", "One hour. The Terraform Associate (004) exam is multiple choice and taken online with a proctor, according to HashiCorp."],
+      ["How much does the Terraform Associate exam cost?", "HashiCorp lists $70.50 USD plus locally applicable taxes and fees, and a free retake is not included."],
+      ["How long is the Terraform Associate certification valid?", "Two years. After that the credential expires and you would need to certify again."],
+      ["Is this free course the official HashiCorp certification?", "No. This course is a free overview with a Growx certificate of completion. The Terraform Associate credential itself comes only from passing HashiCorp's exam."]
+    ],
+    "sources": [["HashiCorp: Terraform Associate certification", "https://developer.hashicorp.com/certifications/terraform-associate"]]
+  },
+  "course-scrum-master-certification.html": {
+    "heading": "How the Certified ScrumMaster (CSM) works",
+    "paras": [
+      "The Certified ScrumMaster (CSM) is a Scrum Alliance credential. To take the CSM test you first complete a 16-hour course with a Certified Scrum Trainer; without an approved course you can't access the test.",
+      "The test has 50 multiple-choice questions with a 60-minute limit, and you need at least 74% to pass. Scrum Alliance includes two attempts within 90 days of your account activation email; after that, or after two failed attempts, each attempt costs $25 USD until you pass.",
+      "This free Growx lesson explains what the CSM covers and how it fits a Scrum Master or agile career, so you can decide before paying for a course. The certificate you get here is a Growx certificate of completion, not the Scrum Alliance credential."
+    ],
+    "faqs": [
+      ["Can I get the Certified ScrumMaster (CSM) certification for free?", "No. Scrum Alliance requires a 16-hour course with a Certified Scrum Trainer before the CSM test. This free Growx course is an overview with a Growx certificate of completion, which can help you decide whether the paid course is worth it."],
+      ["How many questions are on the CSM test?", "50 multiple-choice questions, with a 60-minute time limit. You can bookmark questions and come back to them, but you can't pause the test."],
+      ["What is the passing score for the CSM test?", "At least 74%, which means 37 of the 50 questions."],
+      ["How many attempts do I get at the CSM test?", "Two attempts are included if you take the test within 90 days of your account activation email. After that, each attempt costs $25 USD until you pass."]
+    ],
+    "sources": [["Scrum Alliance: What to expect from the CSM test", "https://support.scrumalliance.org/hc/en-us/articles/208753776-What-to-expect-from-the-Certified-ScrumMaster-CSM-test"]]
+  },
+  "course-ansible-basics.html": {
+    "heading": "Ansible in a nutshell, and where certification fits",
+    "paras": [
+      "Ansible is open-source automation software. It is agentless, so nothing extra has to be installed on the machines you manage: it connects over SSH with existing credentials, and you describe the state you want in playbooks written in YAML.",
+      "If you want a credential later, the main one is Red Hat's EX294 exam (Red Hat Certified Engineer track). It is fully hands-on: you write Ansible playbooks, and Red Hat grades them by running them against freshly installed systems. It covers inventories, modules, variables, facts, loops, conditionals, roles, Ansible Content Collections, Jinja2 templates and Ansible Vault, and Red Hat expects RHEL system administrator skills first.",
+      "This free Growx lesson covers the basics: playbooks, inventories and automating routine IT tasks. The certificate you get here is a Growx certificate of completion, not a Red Hat certification."
+    ],
+    "faqs": [
+      ["Is there a free Ansible course with a certificate?", "Yes. This Growx course is free and gives you a Growx certificate of completion after you watch the full lesson. It is not an official Red Hat certification."],
+      ["Does Ansible need an agent on each server?", "No. Ansible is agentless: it connects to machines over SSH using existing credentials, so you don't install extra software on them."],
+      ["What language are Ansible playbooks written in?", "YAML. Playbooks describe the state you want a local or remote system to be in."],
+      ["What is the official Ansible certification exam?", "Red Hat's EX294 exam. It is performance-based: you write playbooks that are graded by running them on freshly installed systems, and Red Hat recommends RHEL system administrator experience first."]
+    ],
+    "sources": [["Ansible documentation: Introduction", "https://docs.ansible.com/ansible/latest/getting_started/introduction.html"], ["Red Hat: EX294 exam", "https://www.redhat.com/en/services/training/ex294-red-hat-certified-engineer-rhce-exam-red-hat-enterprise-linux-9"]]
+  },
+  "course-jenkins-cicd-basics.html": {
+    "heading": "Jenkins pipelines, explained",
+    "paras": [
+      "Jenkins Pipeline is a set of plugins for building continuous delivery pipelines in Jenkins, from source control through testing and deployment. The pipeline is written in a text file called a Jenkinsfile, which you commit to your project's repository so the delivery process is versioned and reviewed like any other code.",
+      "A Jenkinsfile can use Declarative syntax, where a pipeline block defines all the work and is designed to be easier to read and write, or Scripted syntax, built from node blocks. Both use stages and steps. With a Jenkinsfile in the repository, Jenkins can set up builds for every branch and pull request automatically.",
+      "This free Growx lesson walks through Jenkins and CI/CD basics with a real setup. The certificate you get here is a Growx certificate of completion. CloudBees has offered Jenkins certification exams in the past; check CloudBees directly for what is available now."
+    ],
+    "faqs": [
+      ["Is there a free Jenkins course with a certificate?", "Yes. This Growx course is free and gives you a Growx certificate of completion when you finish the lesson."],
+      ["What is a Jenkinsfile?", "A text file that holds a Jenkins Pipeline definition. You commit it to source control, which is the basis of pipeline as code."],
+      ["What is the difference between Declarative and Scripted pipelines?", "Declarative pipelines put all the work inside a pipeline block and are designed to be easier to read and write. Scripted pipelines organize the work inside one or more node blocks. Both use stages and steps."],
+      ["Why keep the pipeline in code?", "Changes can be reviewed with the rest of the code, the history gives an audit trail, and Jenkins can create builds for every branch and pull request from the same Jenkinsfile."]
+    ],
+    "sources": [["Jenkins documentation: Pipeline", "https://www.jenkins.io/doc/book/pipeline/"]]
+  }
+}

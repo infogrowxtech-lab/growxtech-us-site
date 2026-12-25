@@ -92,6 +92,9 @@ section[id]{scroll-margin-top:90px}@media (max-width:600px){label[for=r-consent]
 <script>try{var a=Number(localStorage.getItem('gx_intro_seen'));if(a>0&&Date.now()-a<2592e6)document.documentElement.className+=' gx-seen'}catch(e){}</script>
 <style>.gx-seen .gx-intro{display:none!important}.gx-seen .gx-hidden{opacity:1}.gx-buddy-on .grobo-launch,.gx-buddy-on .grobo-hello{display:none!important}</style>
 <noscript><style>.gx-hidden{opacity:1!important}.gx-intro{display:none!important}</style></noscript>
+<!-- gx-faq-ld --><script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is there a free Ansible course with a certificate?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. This Growx course is free and gives you a Growx certificate of completion after you watch the full lesson. It is not an official Red Hat certification."}}, {"@type": "Question", "name": "Does Ansible need an agent on each server?", "acceptedAnswer": {"@type": "Answer", "text": "No. Ansible is agentless: it connects to machines over SSH using existing credentials, so you don't install extra software on them."}}, {"@type": "Question", "name": "What language are Ansible playbooks written in?", "acceptedAnswer": {"@type": "Answer", "text": "YAML. Playbooks describe the state you want a local or remote system to be in."}}, {"@type": "Question", "name": "What is the official Ansible certification exam?", "acceptedAnswer": {"@type": "Answer", "text": "Red Hat's EX294 exam. It is performance-based: you write playbooks that are graded by running them on freshly installed systems, and Red Hat recommends RHEL system administrator experience first."}}]}
+</script><!-- /gx-faq-ld -->
 </head>
 <body>
 <div id="dc-root">
@@ -226,6 +229,31 @@ section[id]{scroll-margin-top:90px}@media (max-width:600px){label[for=r-consent]
 </div>
 </div>
 </section>
+<!-- gx-course-guide -->
+<section style="background: #F3ECDF; padding-block: 88px">
+<div style="max-width: 1180px; margin: 0 auto; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 760px">
+<span style="display: flex; align-items: center; gap: 10px; font-family: 'JetBrains Mono', monospace; font-size: 12.5px; letter-spacing: .1em; color: #9A5800"><span style="width: 26px; height: 2px; background: #F39F1B"></span>COURSE GUIDE</span>
+<h2 style="margin: 0; font-family: 'Fraunces', serif; font-weight: 800; font-size: clamp(30px, 3.6vw, 46px); line-height: 1.06; letter-spacing: -0.02em; text-wrap: balance">Ansible in a nutshell, and where certification fits</h2>
+</div>
+<div style="display: flex; flex-direction: column; gap: 16px; max-width: 820px"><p style="margin: 0; font-size: 17.5px; line-height: 1.7; color: #24304F">Ansible is open-source automation software. It is agentless, so nothing extra has to be installed on the machines you manage: it connects over SSH with existing credentials, and you describe the state you want in playbooks written in YAML.</p><p style="margin: 0; font-size: 17.5px; line-height: 1.7; color: #24304F">If you want a credential later, the main one is Red Hat's EX294 exam (Red Hat Certified Engineer track). It is fully hands-on: you write Ansible playbooks, and Red Hat grades them by running them against freshly installed systems. It covers inventories, modules, variables, facts, loops, conditionals, roles, Ansible Content Collections, Jinja2 templates and Ansible Vault, and Red Hat expects RHEL system administrator skills first.</p><p style="margin: 0; font-size: 17.5px; line-height: 1.7; color: #24304F">This free Growx lesson covers the basics: playbooks, inventories and automating routine IT tasks. The certificate you get here is a Growx certificate of completion, not a Red Hat certification.</p></div>
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 860px"><details style="background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 18px; padding: 20px 22px">
+<summary style="display: flex; justify-content: space-between; gap: 16px; font-weight: 700; font-size: 18px"><span>Is there a free Ansible course with a certificate?</span><span style="color: #F39F1B; font-size: 26px; line-height: 1; transition: transform .2s ease" aria-hidden="true" class="gx-plus">+</span></summary>
+<p style="margin: 12px 0 0; color: #3A4468">Yes. This Growx course is free and gives you a Growx certificate of completion after you watch the full lesson. It is not an official Red Hat certification.</p>
+</details><details style="background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 18px; padding: 20px 22px">
+<summary style="display: flex; justify-content: space-between; gap: 16px; font-weight: 700; font-size: 18px"><span>Does Ansible need an agent on each server?</span><span style="color: #F39F1B; font-size: 26px; line-height: 1; transition: transform .2s ease" aria-hidden="true" class="gx-plus">+</span></summary>
+<p style="margin: 12px 0 0; color: #3A4468">No. Ansible is agentless: it connects to machines over SSH using existing credentials, so you don't install extra software on them.</p>
+</details><details style="background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 18px; padding: 20px 22px">
+<summary style="display: flex; justify-content: space-between; gap: 16px; font-weight: 700; font-size: 18px"><span>What language are Ansible playbooks written in?</span><span style="color: #F39F1B; font-size: 26px; line-height: 1; transition: transform .2s ease" aria-hidden="true" class="gx-plus">+</span></summary>
+<p style="margin: 12px 0 0; color: #3A4468">YAML. Playbooks describe the state you want a local or remote system to be in.</p>
+</details><details style="background: #FFFFFF; border: 1px solid #ECE4D6; border-radius: 18px; padding: 20px 22px">
+<summary style="display: flex; justify-content: space-between; gap: 16px; font-weight: 700; font-size: 18px"><span>What is the official Ansible certification exam?</span><span style="color: #F39F1B; font-size: 26px; line-height: 1; transition: transform .2s ease" aria-hidden="true" class="gx-plus">+</span></summary>
+<p style="margin: 12px 0 0; color: #3A4468">Red Hat's EX294 exam. It is performance-based: you write playbooks that are graded by running them on freshly installed systems, and Red Hat recommends RHEL system administrator experience first.</p>
+</details></div>
+<p style="margin: 0; font-size: 14px; color: #5B6483">Sources, checked December 2026: <a href="https://docs.ansible.com/ansible/latest/getting_started/introduction.html" target="_blank" rel="noopener">Ansible documentation: Introduction</a> · <a href="https://www.redhat.com/en/services/training/ex294-red-hat-certified-engineer-rhce-exam-red-hat-enterprise-linux-9" target="_blank" rel="noopener">Red Hat: EX294 exam</a></p>
+</div>
+</section>
+<!-- /gx-course-guide -->
 <section style="background: #F3ECDF; padding-block: 88px">
 <div style="max-width: 1180px; margin: 0 auto; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); display: flex; flex-direction: column; gap: 44px">
 <div style="display: flex; flex-direction: column; gap: 12px; max-width: 760px; " class="gx-rev">

@@ -1,0 +1,63 @@
+{
+  "_note": "Visible FAQ + FAQPage JSON-LD for posts (scripts/add_faqs.py). Answers use only facts already stated in each post.",
+  "insights/h1b-perm-suspension-explained-november-2026.html": [
+    ["Which companies did the Labor Department suspend from PERM?", "Eight employers: Microsoft and Adobe, plus six IT outsourcing and consulting firms, Cognizant, Infosys, Tata Consultancy Services, Wipro, HCL Technologies and Capgemini. The Department of Labor announced the suspension on October 8, 2026, citing active federal investigations."],
+    ["Does a PERM suspension cancel my H-1B?", "No. H-1B work authorization is not affected, so employees of the eight companies can keep working under their current H-1B status. The risk is narrower: many H-1B workers later need an approved I-140, which comes after PERM, to extend beyond the normal six-year limit."],
+    ["What happens to pending PERM cases at a suspended employer?", "They are put on hold rather than processed, and the employer cannot file new PERM applications. Because PERM generally has to be filed within 180 days of finishing recruitment, a long freeze can mean the recruitment has to be redone."],
+    ["I already have an approved I-140. Am I affected?", "You are in a stronger position. An I-140 approved for at least 180 days generally keeps its priority date and allows H-1B extensions in three-year increments, whatever happens to the company's PERM program afterward. Check your own case with your employer's immigration counsel."]
+  ],
+  "insights/october-2026-jobs-report-layoffs-explained.html": [
+    ["How many jobs were added in the October 2026 jobs report?", "Nonfarm payrolls rose by 165,000 in October 2026, about 100,000 above the consensus forecast. The unemployment rate fell to 4.1%, and September's figure was revised up from 29,000 to 60,000."],
+    ["Were layoffs up or down in October 2026?", "Down. Challenger, Gray & Christmas counted 43,994 announced job cuts in October, the lowest October total since 2023 and 71% below October 2025. Year-to-date cuts of 617,189 were down 44%."],
+    ["Are tech layoffs still rising?", "Yes. Technology leads all industries with 171,501 announced cuts so far in 2026, up 21% from the same point last year, even though cuts across all industries combined are down 44%."],
+    ["Does \"layoffs are down\" mean hiring is back in tech?", "Not by itself. Challenger noted that much of the hiring employers are announcing is short-term, seasonal work, so a lower layoff count does not show whether permanent, career-track tech roles are being added."]
+  ],
+  "insights/ai-layoffs-challenger-report.html": [
+    ["How many layoffs were blamed on AI in July 2026?", "AI was cited in 10,970 of the 33,429 job cuts Challenger, Gray & Christmas recorded in July 2026, exactly a third of the month's total and a fifth straight month at the top of the list."],
+    ["Is AI causing layoffs across the whole economy?", "No. Challenger's report says AI-related cutting has been limited outside the tech sector, which accounts for the overwhelming majority of AI-attributed cuts."],
+    ["Were total layoffs rising in July 2026?", "No. Total cuts fell 27% from June and 46% from July 2025 to the lowest monthly total in two years, while hiring plans rose 47% from June to 16,095."],
+    ["How many 2026 layoffs have been attributed to AI so far?", "Through July, AI had been cited in 112,713 cuts in 2026, about 24% of all layoffs Challenger tracked this year, and 184,538 since it began tracking AI as a reason in 2023."]
+  ],
+  "insights/ai-layoffs-cooled-august-restructuring.html": [
+    ["Did AI layoffs drop in August 2026?", "Yes. AI fell to fourth place among layoff reasons in Challenger's August 2026 report, with 3,462 cuts, its lowest monthly total since December 2025."],
+    ["What was the top layoff reason in August 2026?", "Restructuring, with 16,173 cuts or 31% of the 52,881 total, which ended AI's five-month run at the top. Market and economic conditions came second with 15,260."],
+    ["Is AI still the leading layoff reason for 2026?", "Yes, year to date. AI was responsible for an estimated 116,175 cuts through August, about 22% of all layoffs announced in 2026, so one month's ranking is not a trend reversal."],
+    ["What did the August 2026 jobs report show for tech?", "Payrolls grew by 162,000 and unemployment held at 4.1%, but the information sector lost 23,000 positions, with declines concentrated in computing infrastructure, publishing and broadcasting."]
+  ],
+  "insights/it-job-sydney-australia-2026.html": [
+    ["What is the IT job market like in Australia in 2026?", "It is growing over the long run but softer month to month. The Tech Council of Australia counts a tech workforce of about 977,000, with software engineering roles up 7% year over year, while SEEK reported ICT job ads down 3.7% nationally in September 2026."],
+    ["Which IT roles are employers hiring for in Sydney?", "Robert Half's 2026 Australia Technology & IT Salary Guide lists cyber-security specialists, data engineers, BI and data analysts, business analysts, systems engineers, cloud engineers, IT support and AI/ML engineers."],
+    ["Which skills should I put on my resume for Sydney IT jobs?", "Name specific, current tools: Azure and AWS, DevOps practices such as infrastructure-as-code and CI/CD, Power BI and the Power Platform, and AI-adjacent tools such as Azure OpenAI, Semantic Kernel and LangChain."],
+    ["Does a drop in ICT job ads mean the tech workforce is shrinking?", "No. Monthly job-ad counts measure how fast employers post roles, not how many people they employ, so a soft month can sit alongside a workforce that grew over the year."]
+  ],
+  "insights/tech-job-seattle-recent-graduate-2026.html": [
+    ["Why is it harder for recent grads to get a tech job in 2026?", "New York Fed data shows recent college graduates at about 5.6% unemployment as of Q2 2026 and 42% underemployment, while employers increasingly expect applied AI skills even for junior roles."],
+    ["Is tech employment still growing in 2026?", "Yes, slowly. CompTIA projects net tech employment growth of 1.9% in 2026, roughly 185,000 jobs, after a 0.3% decline in 2025, and found more than 275,000 postings in January 2026 asking for some AI proficiency."],
+    ["How can a recent grad stand out for Seattle tech jobs?", "Name the specific tools and platforms you used, quantify project outcomes, and build a portfolio piece such as a deployed project or a GitHub repo with real commit history. Make your LinkedIn profile just as specific."],
+    ["How long will my job search take as a new grad?", "Plan for a longer search than earlier graduating classes had. A deliberate, well-targeted search tends to beat a fast, high-volume one with generic materials."]
+  ],
+  "insights/sponsorship-question-opt-candidates-resume.html": [
+    ["Should I answer yes to \"Will you require sponsorship?\" if I'm on OPT?", "Answer precisely rather than reflexively. OPT is independent work authorization, so if there is a free-text field, state that you are authorized to work under OPT through your end date and would need H-1B sponsorship to continue after that."],
+    ["Is it legal for employers to ask the sponsorship question?", "Yes. The Department of Justice's Office of Special Counsel treats it as permissible pre-hire screening when it is asked of every candidate the same way. Detailed questions about citizenship or immigration status beyond it can cross into discrimination."],
+    ["Do I need sponsorship to work on OPT?", "No. OPT is an EAD that lets you work for any employer without the employer filing anything, for up to 12 months, or up to 36 months in total with the STEM OPT extension. H-1B sponsorship is a separate, later question."],
+    ["Should I put my work authorization on my resume?", "Yes. A short line near your contact details, such as \"Authorized to work in the U.S. under F-1 OPT / STEM OPT through [date]\", answers the question before it is asked."]
+  ],
+  "insights/september-2026-jobs-report-tech-job-seekers.html": [
+    ["How many jobs were added in the September 2026 jobs report?", "Nonfarm payrolls rose by just 29,000 in September 2026 and unemployment held at 4.2%, with 7.1 million people unemployed. The BLS described both as little changed."],
+    ["Were tech job postings up in September 2026?", "Yes. CompTIA found active IT job postings at a three-year high, with more than 272,000 open technology roles added in September, but tech-sector employment fell by more than 10,000 jobs from August."],
+    ["What was the IT unemployment rate in September 2026?", "IT-specific unemployment rose to 3.3% in September from 3.1% in August, still below the national 4.2% rate."],
+    ["Why do economists call the job market \"stuck\"?", "Layoffs are down, with Challenger counting 43,281 announced cuts in September, nearly 20% fewer than a year earlier, but hiring plans of 90,787 were the weakest for any September since 2011. Companies have mostly stopped cutting without starting to add."]
+  ],
+  "insights/it-job-melbourne-australia-2026.html": [
+    ["How big is Melbourne's tech job market?", "Victoria's digital technology sector employs over 306,000 people, roughly 30% of Australia's tech workforce, and contributes more than $36 billion a year to the state economy."],
+    ["Are tech jobs in Victoria expected to grow?", "Yes. The Victorian Skills Plan projects 19,300 additional workers in digital technology occupations between 2025 and 2028, rising to 87,700 by 2035."],
+    ["Which IT roles are in demand in Melbourne?", "Robert Half's 2026 Australia Technology & IT Salary Guide lists cyber security specialists, data engineers, BI and data analysts, business analysts, systems engineers, cloud engineers, IT support staff and AI/ML engineers."],
+    ["Do Australian IT job ads ask for AI skills?", "Increasingly. SEEK found AI-related skill mentions in job ads up 70.2% year over year in September 2026, and the ICT sector had the highest share, at 14.9% of its job ads."]
+  ],
+  "insights/canada-low-wage-lmia-two-year-permits-november-2026.html": [
+    ["How long can a low-wage LMIA work permit last now?", "Up to two years. For applications submitted on or after November 6, 2026, Canada raised the maximum duration of a low-wage stream LMIA from one year to two."],
+    ["Does the two-year rule apply to LMIAs approved before November 6?", "No. The change applies going forward only, so LMIAs already approved under the one-year limit are not extended."],
+    ["Has Canada lifted the low-wage LMIA freeze?", "No. The freeze on processing new low-wage LMIAs still covers 30 census metropolitan areas with unemployment of 6% or higher, including Toronto, Vancouver, Montreal, Calgary, Edmonton and Halifax, apart from a short list of exempt occupations."],
+    ["Does this change affect software developers and other tech roles?", "Usually not. Software, data, cloud and DevOps offers are more likely to be high-wage and fall under the late-October Express Entry change that removed the LMIA requirement for certain high-wage job offers."]
+  ]
+}
