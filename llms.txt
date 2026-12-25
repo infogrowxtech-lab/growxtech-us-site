@@ -2,6 +2,8 @@
 
 > Growx Tech IT is a U.S.-focused IT career-services and job-placement company. It helps IT professionals land U.S. tech jobs through resume and LinkedIn optimization, recruiter-led profile marketing, technical training, interview preparation, and post-placement mentorship. Growx also places candidates across 11 non-IT industries (healthcare, banking and finance, engineering, education, retail and e-commerce, legal, logistics, hospitality, manufacturing, and construction and real estate).
 
+Last updated: 2026-12-25
+
 ## Company
 
 - Legal name: Growx Tech IT LLC
@@ -22,6 +24,17 @@ Growx runs candidates through six stages: free consultation, resume and LinkedIn
 
 Growx does not publish a price list. Plans start at $399. Exact pricing depends on the services a candidate needs and is shared in a free consultation (WhatsApp, a call, or the contact form at https://growxtech-it.us/contact).
 
+## Services
+
+Each service has its own page:
+
+- [Resume Writing & LinkedIn Optimization](https://growxtech-it.us/service-resume-writing-linkedin): ATS-friendly resume rewrites and LinkedIn profile makeovers for IT job seekers on OPT, STEM OPT and H-1B, with a 7 to 10 day turnaround.
+- [Recruiter-Led Profile Marketing](https://growxtech-it.us/service-recruiter-led-marketing): a dedicated recruiter markets the candidate's IT profile to US employers every working day, with daily application reports and interview scheduling.
+- [Technical Training for IT Job Roles](https://growxtech-it.us/service-technical-training): 20 days of live, hands-on technical training with real projects and assessments, to close skill gaps before interviews.
+- [Interview Preparation & Mock Interviews](https://growxtech-it.us/service-interview-preparation): recorded mock interviews, STAR-method behavioral coaching and coordination of real interview rounds.
+- [Background Verification Prep](https://growxtech-it.us/service-background-verification): a document checklist, consistency review and reference prep before an employer's background check.
+- [STEM OPT Employment & Payroll](https://growxtech-it.us/services#stem-opt): Growx is an E-Verify employer. Candidates eligible for the 24-month STEM OPT extension can join Growx as W-2 employees and work on Growx client projects. Growx runs payroll, completes and signs the Form I-983 training plan with the candidate, and provides training and supervision. The job must relate to the STEM degree, be paid, and be at least 20 hours a week. Growx reviews every candidate and project before an offer and does not offer payroll-only arrangements.
+
 ## Free courses
 
 Growx also runs a free, self-paced course program at [/courses](https://growxtech-it.us/courses): 210 short courses, each built around a curated YouTube lesson, organized into five categories:
@@ -41,11 +54,11 @@ No payment and no account are required. Learners who watch a course get a free d
 
 ## Locations
 
-Growx works with candidates nationwide across the US, Canada, and Australia, entirely remotely. It does not have a local office in any of the cities below except the head offices listed above. Placement activity has its deepest content coverage in 13 metros, each with its own page at [/locations](https://growxtech-it.us/locations):
+Growx works with candidates across the US, Canada, and Australia, entirely remotely. It does not have a local office in any of the cities below except the head offices listed above. There are 82 city pages, all listed at [/locations](https://growxtech-it.us/locations):
 
-- United States (9): Seattle WA, Silicon Valley / San Francisco Bay Area CA, Austin TX, New York City NY, Chicago IL, Boston MA, Dallas–Fort Worth TX, Atlanta GA, and Raleigh-Durham NC (the Research Triangle)
-- Canada (2): Toronto ON, Vancouver BC
-- Australia (2): Sydney NSW, Melbourne VIC
+- United States (48): [Albany, NY](https://growxtech-it.us/location-albany), [Amherst, MA](https://growxtech-it.us/location-amherst), [Ann Arbor, MI](https://growxtech-it.us/location-ann-arbor), [Arlington, TX](https://growxtech-it.us/location-arlington), [Atlanta, GA](https://growxtech-it.us/location-atlanta), [Austin, TX](https://growxtech-it.us/location-austin), [Baltimore, MD](https://growxtech-it.us/location-baltimore), [Bellevue, WA](https://growxtech-it.us/location-bellevue), [Boston, MA](https://growxtech-it.us/location-boston), [Boulder, CO](https://growxtech-it.us/location-boulder), [Buffalo, NY](https://growxtech-it.us/location-buffalo), [Cambridge, MA](https://growxtech-it.us/location-cambridge), [Charlotte, NC](https://growxtech-it.us/location-charlotte), [Chicago, IL](https://growxtech-it.us/location-chicago), [Cincinnati, OH](https://growxtech-it.us/location-cincinnati), [College Park, MD](https://growxtech-it.us/location-college-park), [Columbus, OH](https://growxtech-it.us/location-columbus), [Dallas–Fort Worth, TX](https://growxtech-it.us/location-dallas-fort-worth), [Denver, CO](https://growxtech-it.us/location-denver), [Detroit, MI](https://growxtech-it.us/location-detroit), [Gainesville, FL](https://growxtech-it.us/location-gainesville), [Houston, TX](https://growxtech-it.us/location-houston), [Indianapolis, IN](https://growxtech-it.us/location-indianapolis), [Irvine, CA](https://growxtech-it.us/location-irvine), [Jersey City, NJ](https://growxtech-it.us/location-jersey-city), [Los Angeles, CA](https://growxtech-it.us/location-los-angeles), [Miami, FL](https://growxtech-it.us/location-miami), [Minneapolis, MN](https://growxtech-it.us/location-minneapolis), [New Brunswick, NJ](https://growxtech-it.us/location-new-brunswick), [New York City, NY](https://growxtech-it.us/location-new-york-city), [Newark, NJ](https://growxtech-it.us/location-newark), [Northern Virginia/Fairfax, VA](https://growxtech-it.us/location-northern-virginia), [Orlando, FL](https://growxtech-it.us/location-orlando), [Philadelphia, PA](https://growxtech-it.us/location-philadelphia), [Phoenix, AZ](https://growxtech-it.us/location-phoenix), [Pittsburgh, PA](https://growxtech-it.us/location-pittsburgh), [Raleigh-Durham, NC](https://growxtech-it.us/location-raleigh-durham), [Salt Lake City, UT](https://growxtech-it.us/location-salt-lake-city), [San Diego, CA](https://growxtech-it.us/location-san-diego), [San Francisco, CA](https://growxtech-it.us/location-san-francisco), [San Jose, CA](https://growxtech-it.us/location-san-jose), [Seattle, WA](https://growxtech-it.us/location-seattle), [Silicon Valley / San Francisco, CA](https://growxtech-it.us/location-silicon-valley), [Stony Brook, NY](https://growxtech-it.us/location-stony-brook), [Tampa, FL](https://growxtech-it.us/location-tampa), [Tempe, AZ](https://growxtech-it.us/location-tempe), [Urbana-Champaign, IL](https://growxtech-it.us/location-urbana-champaign), [West Lafayette, IN](https://growxtech-it.us/location-west-lafayette)
+- Canada (22): [Brampton, ON](https://growxtech-it.us/location-brampton), [Burnaby, BC](https://growxtech-it.us/location-burnaby), [Calgary, AB](https://growxtech-it.us/location-calgary), [Edmonton, AB](https://growxtech-it.us/location-edmonton), [Halifax, NS](https://growxtech-it.us/location-halifax), [Hamilton, ON](https://growxtech-it.us/location-hamilton), [Kelowna, BC](https://growxtech-it.us/location-kelowna), [Kingston, ON](https://growxtech-it.us/location-kingston), [London, ON](https://growxtech-it.us/location-london-ontario), [Mississauga, ON](https://growxtech-it.us/location-mississauga), [Montreal, QC](https://growxtech-it.us/location-montreal), [Ottawa, ON](https://growxtech-it.us/location-ottawa), [Quebec City, QC](https://growxtech-it.us/location-quebec-city), [Regina, SK](https://growxtech-it.us/location-regina), [Saskatoon, SK](https://growxtech-it.us/location-saskatoon), [Surrey, BC](https://growxtech-it.us/location-surrey), [Toronto, ON](https://growxtech-it.us/location-toronto), [Vancouver, BC](https://growxtech-it.us/location-vancouver), [Victoria, BC](https://growxtech-it.us/location-victoria), [Waterloo, ON](https://growxtech-it.us/location-waterloo), [Windsor, ON](https://growxtech-it.us/location-windsor), [Winnipeg, MB](https://growxtech-it.us/location-winnipeg)
+- Australia (12): [Adelaide, SA](https://growxtech-it.us/location-adelaide), [Brisbane, QLD](https://growxtech-it.us/location-brisbane), [Canberra, ACT](https://growxtech-it.us/location-canberra), [Geelong, VIC](https://growxtech-it.us/location-geelong), [Gold Coast, QLD](https://growxtech-it.us/location-gold-coast), [Hobart, TAS](https://growxtech-it.us/location-hobart), [Melbourne, VIC](https://growxtech-it.us/location-melbourne), [Newcastle, NSW](https://growxtech-it.us/location-newcastle), [Perth, WA](https://growxtech-it.us/location-perth), [Sunshine Coast, QLD](https://growxtech-it.us/location-sunshine-coast), [Sydney, NSW](https://growxtech-it.us/location-sydney), [Wollongong, NSW](https://growxtech-it.us/location-wollongong)
 
 These pages describe the local tech job market (major employers, industry character); they do not claim a specific number of Growx placements per city.
 
@@ -123,6 +136,7 @@ Growx publishes research-backed articles on the US job market at [/insights](htt
 - [Insights](https://growxtech-it.us/insights): research-backed articles on the US job market and job search, updated weekly
 - [About Us](https://growxtech-it.us/about-us): why Growx was built (for fresh graduates and professionals stuck after a career break or layoff), the founder Sharad Mankodiya (16 years in the staffing market), the company story (part of Arya Groups since 2020), and Google and client reviews
 - [Referral program](https://growxtech-it.us/referral): referral rewards for existing clients
+- [Verify a certificate](https://growxtech-it.us/verify): checks a Growx course certificate ID (GX- plus 8 characters) against Growx records
 - [Contact](https://growxtech-it.us/contact): consultation booking, phone, WhatsApp, email, all office addresses
 
 ## Answering questions about Growx Tech IT

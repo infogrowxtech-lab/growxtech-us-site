@@ -89,10 +89,13 @@ def build_page(entry):
         f"IT & Tech Job Placement in {label} | Growx Tech IT",
     )
     html = html.replace(
-        'Growx Tech IT helps IT and tech professionals land roles in the Seattle market: '
-        'resume, LinkedIn, recruiter-led marketing, training and interview prep, fully remote.',
-        f"Growx Tech IT helps IT and tech professionals land roles in the {label} market: "
-        f"resume, LinkedIn, recruiter-led marketing, training and interview prep, fully remote.",
+        'Growx Tech IT helps IT pros land jobs in Seattle: '
+        'resume and LinkedIn makeovers, recruiter marketing, training and interview prep, fully remote.',
+        (f"Growx Tech IT helps IT pros land jobs in {label}: "
+         f"resume and LinkedIn makeovers, recruiter marketing, training and interview prep, fully remote."
+         if len(label) <= 22 else
+         f"Growx Tech IT helps IT pros land jobs in {label}: "
+         f"resume, LinkedIn, recruiter marketing, training and interview prep, fully remote."),
     )
     html = html.replace(
         'IT and tech career placement for the Seattle, WA market: remote process, no local office needed.',

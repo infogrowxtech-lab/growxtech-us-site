@@ -129,7 +129,7 @@ PAGE = f'''<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{total} Free Career &amp; IT Courses with Certificates | Growx Tech IT</title>
-<meta name="description" content="{total} free, self-paced courses across career skills, job search strategy, IT technical skills, certifications overviews and 10+ industries. No payment, free certificate on completion.">
+<meta name="description" content="{total} free, self-paced courses in career skills, job search, IT skills, certifications and 10+ industries. No payment, and a free certificate on completion.">
 <link rel="canonical" href="https://growxtech-it.us/courses">
   <link rel="alternate" hreflang="en-us" href="https://growxtech-it.us/courses">
   <link rel="alternate" hreflang="en-ca" href="https://growxtech-it.us/courses">

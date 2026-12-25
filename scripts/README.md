@@ -98,6 +98,13 @@ needs to add 3 posts and redeploy without losing anything.
 - `update_feed.py` — regenerates `feed.xml` (RSS 2.0, newest 25 posts) for LinkedIn auto-posting.
 - `validate.py` — the pre-deploy validation suite.
 
+## SEO / AI-search upkeep (run with any change, and in the weekly check)
+
+- `python3 scripts/update_llms_locations.py` regenerates the `## Locations` section of `llms.txt` from the location pages that exist and sets its `Last updated:` date.
+- `python3 scripts/sitemap_lastmod.py` sets each sitemap `<lastmod>` to the page's real last-change date (today for uncommitted edits, otherwise its last git commit). Run it just before committing.
+- Keep meta descriptions at 160 characters or less and titles unique. `validate.py` checks duplicates; the weekly checklist covers length.
+- Edit a standalone page's `<head>` in `design/heads/<page>.html` and in the built page itself: rebuilding a page body with `node design/build.js` can differ from the live page, so only rebuild when you changed its design.
+
 ## Service page FAQs
 
 `python3 scripts/service_faq.py` adds the FAQ block and the Service and
