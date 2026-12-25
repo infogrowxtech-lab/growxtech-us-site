@@ -511,6 +511,20 @@ GX.Courses = (function () {
         issueErr.textContent = '';
         if (submitBtn) { submitBtn.disabled = true; submitBtn.textContent = 'Issuing…'; }
 
+        // Send the lead first, so a learner's details reach Growx even if the
+        // certificate step below fails.
+        if (window.GX && GX.submitLead) {
+          GX.submitLead({
+            type: 'course-certificate',
+            name: name,
+            email: email,
+            phone: phone,
+            target: course.title,
+            note: 'Completed free course "' + course.title + '" and asked for the certificate',
+            _hp: hp
+          });
+        }
+
         var issued = null;
         // The certificate ID is issued and recorded by the server, so anyone
         // can check it later at /verify.
@@ -544,18 +558,6 @@ GX.Courses = (function () {
           var certOpts = { name: issued.name, course: course.title, date: issued.date, id: id,
             verifyUrl: 'https://growxtech-it.us/verify?id=' + encodeURIComponent(id) };
           if (classicLoaded) drawClassic(certCanvas, certOpts); else drawCertificate(certCanvas, certOpts);
-
-          if (window.GX && GX.submitLead) {
-            GX.submitLead({
-              type: 'course-certificate',
-              name: name,
-              email: email,
-              phone: phone,
-              target: course.title,
-              note: 'Completed free course "' + course.title + '", certificate ' + id,
-              _hp: hp
-            });
-          }
 
           certForm.hidden = true;
           certCanvas.hidden = false;

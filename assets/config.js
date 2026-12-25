@@ -58,5 +58,8 @@ GX.submitLead = function (payload) {
 
   try { localStorage.setItem('gx_last_lead', JSON.stringify(payload)); } catch (e) {}
 
+  // Count every lead in Google Analytics (key event: generate_lead).
+  try { if (window.gtag && !payload._hp) gtag('event', 'generate_lead', { lead_type: payload.type || 'enquiry', page_path: payload.page }); } catch (e) {}
+
   return Promise.all(jobs);
 };

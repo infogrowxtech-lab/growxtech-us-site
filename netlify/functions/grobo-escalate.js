@@ -16,7 +16,7 @@
    breaks for a customer because Teams isn't wired up yet.
    ========================================================================== */
 
-const { getStore } = require('@netlify/blobs');
+const { getStore, connectLambda } = require('@netlify/blobs');
 
 const TICKET_TTL_MS = 30 * 60 * 1000; // 30 minutes - after this a ticket is stale
 
@@ -35,6 +35,9 @@ function json(status, body) {
 }
 
 exports.handler = async function (event) {
+  // Lambda-style functions must hand Netlify's Blobs credentials to the
+  // client first, or getStore() throws MissingBlobsEnvironmentError.
+  try { connectLambda(event); } catch (e) {}
   if (event.httpMethod === 'OPTIONS') return json(204, {});
   if (event.httpMethod !== 'POST') return json(405, { ok: false, error: 'method' });
 

@@ -5,7 +5,7 @@
    second open tab) can't deliver the same reply twice.
    ========================================================================== */
 
-const { getStore } = require('@netlify/blobs');
+const { getStore, connectLambda } = require('@netlify/blobs');
 
 const TICKET_TTL_MS = 30 * 60 * 1000; // 30 minutes
 
@@ -22,6 +22,9 @@ function json(status, body) {
 }
 
 exports.handler = async function (event) {
+  // Lambda-style functions must hand Netlify's Blobs credentials to the
+  // client first, or getStore() throws MissingBlobsEnvironmentError.
+  try { connectLambda(event); } catch (e) {}
   if (event.httpMethod !== 'GET') return json(405, { ok: false, error: 'method' });
 
   const sessionId = String((event.queryStringParameters || {}).sessionId || '').slice(0, 80).trim();

@@ -18,7 +18,7 @@
    ========================================================================== */
 
 const crypto = require('crypto');
-const { getStore } = require('@netlify/blobs');
+const { getStore, connectLambda } = require('@netlify/blobs');
 const COURSES = require('../../scripts/courses_registry.json');
 
 const TITLES = {};
@@ -54,6 +54,9 @@ function cleanName(v) {
 }
 
 exports.handler = async function (event) {
+  // Lambda-style functions must hand Netlify's Blobs credentials to the
+  // client first, or getStore() throws MissingBlobsEnvironmentError.
+  try { connectLambda(event); } catch (e) {}
   if (event.httpMethod === 'OPTIONS') return json(204, {});
   const store = getStore('certificates');
 
