@@ -66,6 +66,13 @@ needs to add 3 posts and redeploy without losing anything.
 8. **Update sitemap.xml:** `python3 scripts/update_sitemap.py`
 9. **Update llms.txt:** `python3 scripts/update_llms.py`
    - **Update RSS feed:** `python3 scripts/update_feed.py` (regenerates `feed.xml`; Zapier watches it to auto-share new posts to the LinkedIn company page — never change an existing post's slug, or it gets re-shared)
+9b. **Internal links and search titles:** `python3 scripts/internal_links.py`
+    (topic-related "Keep reading" cards, city guide links on location pages,
+    free-tool lines on OPT/visa and resume posts), then
+    `python3 scripts/seo_titles.py` (short " | Growx Tech IT" post titles and
+    the query-matched titles/descriptions in `scripts/seo_overrides.json`).
+    Both are safe to re-run. Add a new city guide's location page to
+    `CITY_POSTS` in `internal_links.py`.
 10. **Validate everything:** `python3 scripts/validate.py` — must print
     `ALL CHECKS PASSED` before continuing. Fix anything it flags.
 11. **Zip the deploy set** — every file at the repo root and in `assets/`
@@ -97,6 +104,8 @@ needs to add 3 posts and redeploy without losing anything.
 - `update_llms.py` — regenerates the `## Blog` section of `llms.txt`.
 - `update_feed.py` — regenerates `feed.xml` (RSS 2.0, newest 25 posts) for LinkedIn auto-posting.
 - `validate.py` — the pre-deploy validation suite.
+- `internal_links.py` — related-post cards, city guide links, free-tool lines (step 9b).
+- `seo_titles.py` + `seo_overrides.json` — search-result titles and descriptions (step 9b).
 
 ## SEO / AI-search upkeep (run with any change, and in the weekly check)
 

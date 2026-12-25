@@ -67,7 +67,7 @@ function insightsUrls(s) {
   s = s.replace(/(["'(=]|growxtech-it\.us)\/blog(?:\.html)?(?=["'#?)<\s])/g, (m, pre) => pre + '/insights');
   s = s.replace(/("name": ?")Blog(")/g, '$1Insights$2');
   s = s.replace(/>Blog<\/a>/g, '>Insights</a>');
-  s = s.replace(/\| Growx Tech IT Blog\b/g, '| Growx Tech IT Insights');
+  s = s.replace(/\| Growx Tech IT (Blog|Insights)(?=["<])/g, '| Growx Tech IT');
   s = s.replace(/>More from the blog</g, '>More from Insights<');
   return s;
 }

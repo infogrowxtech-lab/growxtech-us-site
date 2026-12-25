@@ -1,0 +1,75 @@
+{
+  "_note": "Search-result titles and descriptions picked from Search Console queries (Dec 2026). Only the <title>, og/twitter title and description tags change; the H1, registry title and RSS feed stay as written. Applied by scripts/seo_titles.py.",
+  "insights/h1b-perm-suspension-explained-november-2026.html": {
+    "title": "PERM Suspension at Microsoft, Infosys & 6 Firms: H-1B Impact",
+    "description": "On October 8, 2026, the Labor Department suspended Microsoft, Adobe and six IT outsourcing firms, including Infosys, from PERM. What it means if you're on H-1B."
+  },
+  "insights/opt-90-day-unemployment-rule-explained.html": {
+    "title": "OPT Unemployment Days: The 90-Day and 150-Day Rule (2026)",
+    "description": "OPT gives you 90 unemployment days; STEM OPT adds 60 for 150 in total. When the clock starts, what counts against it, and a free calculator to track your days."
+  },
+  "insights/october-2026-jobs-report-layoffs-explained.html": {
+    "title": "October 2026 Jobs Report Explained: Payrolls, Layoffs and Tech",
+    "description": "October's jobs report beat expectations and layoffs hit a 3-year low, but Challenger data shows tech layoffs up 21% year-to-date. What it means for your search."
+  },
+  "insights/september-2026-jobs-report-tech-job-seekers.html": {
+    "title": "September 2026 Jobs Report Explained for Tech Job Seekers"
+  },
+  "insights/november-2026-jobs-report-layoffs-explained.html": {
+    "title": "November 2026 Jobs Report Explained: 4.0% Unemployment, Layoffs"
+  },
+  "insights/ai-layoffs-challenger-report.html": {
+    "title": "AI Layoffs: Challenger Report Shows AI Led 5 Straight Months"
+  },
+  "insights/ai-layoffs-cooled-august-restructuring.html": {
+    "title": "AI Layoffs Cooled in August 2026 as Restructuring Took Over"
+  },
+  "insights/it-job-sydney-australia-2026.html": {
+    "title": "IT Jobs in Sydney 2026: Australia's Tech Job Market Explained",
+    "description": "What Australia's IT job market looks like in 2026: a tech workforce near 1 million, software engineering roles up 7% a year, and how to get hired in Sydney."
+  },
+  "insights/it-job-melbourne-australia-2026.html": {
+    "title": "IT Jobs in Melbourne 2026: Job Market and How to Get Hired"
+  },
+  "insights/it-job-new-york-city-recent-graduate-2026.html": {
+    "title": "IT Jobs in NYC for Recent Grads: How to Get Hired in 2026"
+  },
+  "insights/tech-job-seattle-recent-graduate-2026.html": {
+    "title": "Tech Jobs in Seattle for Recent Grads: 2026 Guide"
+  },
+  "insights/it-job-atlanta-georgia-2026.html": {
+    "title": "IT Jobs in Atlanta 2026: Job Market and How to Get Hired"
+  },
+  "insights/sponsorship-question-opt-candidates-resume.html": {
+    "title": "\"Will You Require Sponsorship?\" How to Answer on OPT"
+  },
+  "insights/day1-cpt-vs-opt.html": {
+    "title": "CPT vs OPT: Key Differences, Day-1 CPT and the Real Risk",
+    "description": "CPT vs OPT explained: Day-1 CPT lets you work from the start of your program, but a year of full-time CPT (over 20 hours a week) ends your OPT eligibility."
+  },
+  "insights/stem-opt-extension-cap-gap-explained.html": {
+    "title": "STEM OPT to H-1B: Extension and Cap-Gap Explained (2026)"
+  },
+  "insights/canada-low-wage-lmia-two-year-permits-november-2026.html": {
+    "title": "Low-Wage LMIA Work Permits Now Last 2 Years: Canada's New Rule"
+  },
+  "insights/duration-of-status-rule-vacated-november-2026.html": {
+    "title": "Duration of Status Rule Vacated: What It Means for F-1 Students"
+  },
+  "course-scrum-master-certification.html": {
+    "title": "Free Scrum Master (CSM) Course with Certificate",
+    "description": "Free, self-paced Scrum Master course: what the Certified Scrum Master (CSM) credential covers and how to prepare, with a free Growx certificate of completion."
+  },
+  "course-jenkins-cicd-basics.html": {
+    "description": "Free beginner course on Jenkins and CI/CD pipelines: automate builds, tests and deployments, with a free certificate when you finish the lesson."
+  },
+  "course-it-help-desk-fundamentals.html": {
+    "title": "Free IT Help Desk Course with Certificate"
+  },
+  "course-selenium-test-automation.html": {
+    "description": "Free beginner course on Selenium QA automation: automate browser testing and build your first automated test scripts, with a free certificate on completion."
+  },
+  "courses.html": {
+    "title": "Free IT Courses with Certificates: 210 Self-Paced Courses"
+  }
+}

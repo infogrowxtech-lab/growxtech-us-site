@@ -13,11 +13,11 @@ PAGE = '''<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{title_tag} | Growx Tech IT Insights</title>
+<title>{title_tag} | Growx Tech IT</title>
 <meta name="description" content="{meta_desc}">
 <link rel="canonical" href="https://growxtech-it.us/{slug}">
 <meta property="og:type" content="article">
-<meta property="og:title" content="{title_tag} | Growx Tech IT Insights">
+<meta property="og:title" content="{title_tag} | Growx Tech IT">
 <meta property="og:description" content="{og_desc}">
 <meta property="og:url" content="https://growxtech-it.us/{slug}">
 <meta property="og:site_name" content="Growx Tech IT">
